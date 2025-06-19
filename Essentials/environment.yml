@@ -1,0 +1,12 @@
+name: padh_lo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pillow
+  - opencv
+  - poppler
+  - pip
+  - pip:
+      - pytesseract
+      - pdf2image

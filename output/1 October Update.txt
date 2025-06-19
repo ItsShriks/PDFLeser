@@ -1,0 +1,574 @@
+R&D October Update
+
+Topic - LIDAR Point Cloud Terrain Segmentation
+
+Shrikar Nakhye
+
+Advisors:
+
+Prof. Dr. Sebastian Houben
+Ahmad Drak
+
+Max Johenneken
+
+o ule
+Bonn-Rhein-Sieg
+University of Applied Sciences
+
+Bonn-Aachen
+
+October 2024
+
+Project Milestones
+
+STEP IV
+Classification
+STEPV
+STEP III - K-Means unge
+STEPI STEP II - Segment in different regions Validation
+LiDAR [x, y, zZ] Feature Extraction Unsupervised Learning i Densa Regions - IntraCluster Distance
+u . . . j - Silhouette Coefficient
+.pcd Data —>_ Remove Outliers —>_ Density — Cylindrical Density + Height - Truınıks —— - Hierarchical Group =—_ Average Similarity Ratio
+: Circular Curvature + Height - Stumps - Overlapping Local Regions . .
+- Normalize data - Curvature Density High + Height Similar - Terrain - Cloth Simulation Filter - Davies-Bouldin Index
+- Height yrmg 9 , - Between Cluster + Within Cluster
+Open3D Open3D, PointNet . . - Base Extraction Dispersion
+' PointClustering, DBScan - PointNet++ 0.
+-Calinski Harbasz Index
+- On each group
+- PyTorch
+
+- Auxilary Tasks
+
+1. Data Collection and Filtration herature Study
+
+Data Acquisition
+
+Identification of key features and patterns
+
+F T r = T r T , N Extract relevant features
+ca U e X ac | O Model implementation and Training
+Categorize into classes using Clustering Algorithms
+
+Retrain and optimize the Machine Learning Model
+
+Evaluation
+
+Optimization
+
+© | ass fi cat | @) N Project Report and Troubleshooting
+
+2.
+3. Unsupervised Learning Model Post Procssing and Smeating 01 Date
+A
+9.
+
+Buffer
+I
+
+Y x x {y\) v/ıyvy\ vv !s\\\v oo oo {oo \o fo\o [O9 \uaı u
+
+XS IS] N ISIS IS IN N SS IS IN ISSN | N ISIS N
+
+X 8.1 1 81 8] SS 1] > I NS 88 |” I Ss I 81T NS INS | NSS
+
+u u oO © 1r| r-IrIoS IS | N 011117 | I] 21919 09
+alldatıon Ss S SI5/|s|s|s|s|s S SISIS|S|S|IS|S S
+u N u u N Be de ed Bed ee
+
+- "7 "10100 |) 00] oo )|)©o |)]|c©o © Oo |IO I X I|O|)| "IN I 99 09
+
+- SS 9 \rT)]ISı\mDJ)J tn-’_.\,.:nn\.)„,L1]_9&öao _ _r\N)J OO \r) COoO\O)n-
+
+[|
+Hochschule h
+B -Rhein-Sie anatonal
+onn 9 nun International Center for
+
+University of Applied Sciences Information Technology
+
+07/04/25
+10/04/25
+
+WEEK 1/WEEK 2
+
+07 October - 20 October
+
+. System Setup
+. Data Study
+e Examine Open3D
+
+e Examine DBScan
+
+-Opens3D
+
+WEEK 3
+
+21 October - 28 October
+
+e Removal of Noise Points
+
+ Normalisation of the Plane
+
+e Conversion of .bin to .ply
+
+°e Rectify NaN and InF points
+
+° CGlustering Attempts with
+DBScan (Only with density
+based method)
+
+. Finalised a Region of Interest
+
+
+WEEK 3
+
+« Clustering #1 Global Map.ply
+° No. Of Clusters O
+
+« CGlustering #2 Global Map.ply
+° No. Of Clusters 847
+
+« CGlustering #3 Final.ply
+° No. Of Clusters 201 PEEREREDE 5
+
+. Eps - 0.05
+
+. Min Samples - 10
+
+Height based Visualisation Density Based Clustering
+
+International Center for
+University of Applied Sciences Information Technology >
+
+OÖ ® Hochschule n Bonn-Aachen
+Bonn-Rhein-Sieg u T
+
+Raw Dataset
+
+. Removal of Noise Points
+ Normalisation of the Plane
+e Conversion of .bin to .ply
+°e Rectify NaN and InF points
+
+e CGlustering Attempts with
+DBScan (Only with density
+based method)
+
+To Finalise a Region of Interest
+
+
+November Update
+
+°e Data needs to be cropped inside the Frame !
+e Removal of NaN and InF points is NOT RECOMMENDED
+°e Turns out after cropping the data there are not InF and NaN values
+e How/Why did you perform the normalisation ?
+. Why 0.5 ifthe points are normalizedto0O - 1 ?
+° It is 0.05 and the dataset is normalized to O - 1
+
+Hochschule _. h it Bonn-Aachen Advancing SD Point Cloud Understanding through Deep Transfer Learning: A
+ıe nternational Center for = .
+University of Applied Sciences u Information Technelogy 7 Comprehensive Survey - Yassin et al.
+
+December
+
+° DBsScan Trials
+Number of clusters (excluding noise): 631
+° Point 1 - [-2.294216, 36.315838, -1.263460]
+° Point 2 - [16.956844, -44.380180, 3.154053]
+° Point 3 - [65.558228, 32.719646, -3.185380]
+
+° Point 4 - [65.664795, 26.725346, -2.709546]
+
+Black = Terrain and others
+
+° Point 5 - [50.484165, -21.520457, 0.632474] Blue = Terrain and others
+
+®) ® Hochschule h . Bonn-Aachen
+Bonn-Rhein-Sieg zu T '
+University of Applied Sciences Information . - - - „ -
+
+A Density Based Algorithm for Discovering Clusters in Large Spatial
+
+December
+
+DBSCAN Clustered Point Cloud
+
+Clusters
+Cluster O
+Cluster 1
+Cluster 2
+Cluster 3
+Cluster 4
+Cluster 5
+Cluster 6
+Cluster 7
+Cluster 8
+
+n r Cluster 9
+
+Number of clusters (excluding noise): 631 Cluster 10
+Cluster 12
+n Cluster 13
+
+® B BS T | Cluster 14
+
+can L a Cluster 15
+
+Cluster 16
+
+Cluster 17
+
+Cluster 18
+
+Cluster 19
+
+Cluster 20
+
+Cluster 21
+
+u - Cluster 22
+
+° PointNet Trials (Unsuccessful) Custer 23
+uster
+
+Cluster 25
+
+Cluster 26
+
+Cluster 27
+
+Cluster 28
+
+e Cluster 29
+
+e Cluster 30
+
+e Cluster 31
+
+r = 150 mm h= 150 mm
+
+e DBScan Trials
+
+° CGylinder Shape Model - 140 Clusters
+
+®) ® Hochschule oc b it Bonn-hachen A Density Based Algorithm for Discovering Clusters in Large Spatial
+Information Technelogy 9 Databases with Noise - Martin et al.
+
+University of Applied Sciences Information Technology
+
+lerrain!
+
+So that i can have better ways to segment individual objects
+
+|
+oT b-it =... 1 October 2024
+
+e
+Universit yofAppledSceenrnes ERW | NH X information Technology
+
+Terrain Segmentation
+SOTA
+
+« RANSAC (Random Sample Consensus)}
+. \Well-suited for planar surface segmentation.
+°e Exhibits lower precision when classifying non-ground points.
+e CSF (Cloth Simulation Filter)
+° More effective for uneven terrain.
+e Provides higher accuracy and precision in distinguishing non-ground points.
+« Dataset Considerations
+ Acquired using a UAV, resulting in minimal sub-surface or underground points.
+. CSF isa more suitable choice for terrain classification and ground segmentation.
+
+u
+(®) ® Hochschule Bonn-Aachen
+Bonn-Rhein-Sieg m Internat ional
+
+University of Applied Sciences
+
+Center for 11
+Information Technology
+
+Terrain Segmentation
+RANSAC
+
+RANSAC
+
+
+Terrain Segmentation
+RANSAC
+
+. Grid Step - 0.15
+e Min Points - 25 per component
+
+e Glusters - 136
+
+Green = Non-Ground, Red = Ground RANSAC and DBScan
+
+13
+
+Terrain Segmentation
+CSF
+
+° Grid Step - 0.08
+e Min Points - 100 per component
+
+e Glusters - 122
+
+CSF
+
+14
+
+Terrain Segmentation
+CSF
+
+. Grid Step - 0.3
+e Min Points - 50 per component
+
+e Glusters - 133
+
+CSF
+
+15
+
+oO®
+
+Features
+LIDAR Dataset
+
+° nx, ny, nz > Normal vectors at each point, representing surface orientation.
+
+° curvature > A measure of local surface variation (how “curved” a point’s
+neighborhood is).
+
+e density > Number of neighboring points within a certain radius (point cloud density).
+
+. 74815 Rows
+
+7.866991519927 6.025453209877 4.442357040135 | 9.834513847707 | 2.
+978516e+00 4198-01 014160e-01 -1.44E-01 -8.84E-01 655466e-01 200551e-02
+
+[)
+Hochschule h
+Bo Rhein" Sie sonn-Aachen
+onn- g nun Internationa | Center for 1 6
+of Applied Sciences Information Technology
+
+Terrain Segmentation
+
+RANSAC v/s CSF
+CSF v/s DIM
+
+Elevation Comparison Summary
+
+- DTM Loaded: 62,728,806 points
+
+- PLY Loaded: 181,417
+
+Elevation Difference (DTM - PLY)
+
+- Mean Difference: -12,494.94 meters
+
+- Standard Deviation: 16,209.94 meters
+
+- Root Mean Square Error (RMSE): 20,466.69 meters
+- Minimum Difference: -32,763.48 meters
+
+- Maximum Difference: 471.92 meters
+
+RANSAC v/s DIM
+
+Elevation Difference Analysis
+
+- DTM Loaded: 62,728,806 points
+
+- PLY Loaded: 260,724 points
+
+Elevation Comparison (DTM - PLY):
+
+- Mean Difference: -12,740.53 m
+
+- Standard Deviation: 16,263.38 m
+
+- Root Mean Square Error (RMSE): 20,659.59 m
+
+- Minimum Difference: -32,763.15 m
+
+- Maximum Difference: 472.28 m
+
+CSF Ground v/s
+RANSAC Non-
+Ground
+
+Found 106348
+overlapping points.
+
+3D View 1
+
+Grids
+
+2.9m X 2.5m
+
+635m
+SO m
+
+Total Grids = 603
+
+|
+OÖ ® Hochschule Bonn-Aachen
+Bonn-Rhein-Sieg num International Center for 18
+
+University of Applied Sciences Information Technology
+
+Traın - Test - Valıdate
+PointNet++
+
+- Dataset Requirements:
+
+PointNet++ requires input datasets to be in multiples of 1024 points. To meet this requirement, the dataset was padded to 4096 points for
+each grid.
+
+- Padding Method:
+
+Padding was applied to ensure that each grid contains 4096 rows, maintaining consistency across all data points.
+- Train-Test-Validation Split:
+
+After padding, the dataset was randomly split into three sets:
+
+- 70% for training
+
+- 15% for testing
+
+- 15% for validation
+
+|
+Hochschule h
+B -Rhein-Sie anal
+onn g nun International Center for
+Info
+
+University of Applied Sciences
+
+Implement PointNet++
+Jupyter Notebook/MATLAB
+
+° Current Status:
+e Dubugging CUDA Compilation Errors
+e GPU Not usable by Tensorflow
+
+Report First Draft for review
+
+|
+OÖ ® Hochsc schule ule Bonn-Aachen
+Bonn-R ein-Sie eg au International Center for
+
+Next Steps
+
+Current Status
+
+RGB-D Dataset: Properly mapped to a known coordinate system.
+° LIDAR Dataset: Lacks an inherent coordinate system.
+
+°e Alignment: A transformation matrix obtained via ICP fine-tuning enables
+precise translation and alignment of LIDAR data with the RGB-D dataset.
+
+e Integration: Once photogrammetry and LIDAR datasets are aligned, 2D
+annotations of stumps and vegetation can be leveraged Tor model training.
+
+
+Next Steps
+
+PointNet
+
+Preparing the Dataset for PointNet Training
+e Dataset Alignment:
+
+The LiDAR dataset lacks a coordinate system, whereas the RGB-D dataset is properly
+mapped.
+
+. Using an ICP fine-tuned transformation matrix, the LIDAR point cloud is aligned with the
+RGB-D dataset to ensure a unified coordinate system.
+
+Feature Augmentation:
+. RGB values from the photogrammetry dataset are mapped to corresponding LiDAR points.
+
+. 2D stump labels from annotated photogrammetry data are projected onto the 3D point cloud
+to enhance feature representation.
+
+|
+Hochschule h
+B -Rhein-Sie Don achen
+onn 9 mm u | internationa | Center for
+Information
+
+University of Applied Sciences 22
+
+Next Steps
+
+PointNet Format
+
+PointNet requires structured inputs, typically in the form of point clouds with labels.
+
+The dataset is converted into structured CSV or HDF5 formats, ensuring each point
+includes:
+
+° (x, Y, Z): 3D coordinates
+
+°e (nx, ny, nz): Normal vectors
+
+° (r, 9, b): RGB color features
+
+. Gurvature & Density: Surface properties
+
+e Semantic Labels: Stump, vegetation, ground, etc.
+O® Bonn-Khein-Sig h - it en nero
+
+nivers ity of Applied Sciences Information Technology 23
+
+Next Steps
+
+|
+OÖ ® Hochschule Bonn-Aachen
+Bonn-Rhein-Sieg zum International Center for
+
+University of Applied Sciences Information Technology 24
+
+Next Steps
+
+. Examine PointNet++
+
+°e Shape and Density based Clustering
+e Detect Overlapping Regions
+
+° Apply Cloth Simulation Filter
+
+e Discuss about the Annotation Techniques
+
+o ule
+Bonn-Rhein-Sieg
+University of Applied Sciences
+
+Ihank You
+
+Open for Questions
+
+|
+b Bonn-Aachen
+gun Internat ional Center for
+Informat ion Technology 26
+
+October 2024
+
+Next Steps
+
+e Get inside the fence
+e Removal of NaN and InF points is NOT RECOMMENDED
+e How/\Why did you perform the normalisation ?
+
+. Why 0.5 ifthe points are normalized to 0 - 1
+
+|
+OÖ ® Hochsc schule ule Bonn-Aachen
+Bonn-R ein-Sie eg zu International Center for
+
