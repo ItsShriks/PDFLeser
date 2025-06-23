@@ -4,139 +4,259 @@ Lohnsteuerbescheinigung 2024
 
 ID: 2024-LST-27284325196-03060506-1130060450008-11626126436-20240708-202406001
 
+ZenJob SE
+Stromstr. 15 * 10551 Berlin
+
+Herrn
+
+Shrikar Nakhye
+Oppelner Straße 47
+53119 Bonn
+
+Datum:
+
+Identifikationsnummer: 27284325196
+
+Personalnummer: 11626/126436
+
+Geburtsdatum: 30.08.2000
+
+Transferticket: <Transfer nicht bestätigt>
+
+Dem Lohnsteuerabzug wurde zugrunde gelegt:
+
+Steuerklasse / Faktor gültig ab
+1 / 0,000 3.06.
+
+Zahl der Kinderfreibeträge gültig ab
+
+0,0 3.06.
+Jahres-Freibetrag gültig ab
+0 3.06.
+
+Hinzurechnungsbetrag gültig ab
+0 3.06.
+
+Kirchensteuermerkmale gültig ab
+-- / -- 3.06.
+
+Ina}
+
+Arbeitgeber: ZenJob SI
+Stromstr. 15
+10551 Berlin
+
+Steuernummer: 3060450008
+
+Sachbearbeiter:
+Telefon:
+
+Berlin, 9.07.2024
+
+1. Dauer des Dienstverhältnisses
+
 vom - bis
 
-1. Dauer des Dienstverhältnisses 03.06. - 05.06.
+03.06. -
 
-2. Zeiträume ohne Anspruch auf
-Arbeitslohn Anzahl "U": 0
+05.0
+
+6.
+
+. Zeiträume ohne Anspruch auf
+
+Arbeitslohn
+
+Anzahl "U":
+
+0
 
 Großbuchstaben (S, M, F, FR)
 
-3. Bruttoarbeitslohn einschl.
-Sachbezüge ohne 9. und 10. 110/40
+ct
 
-ZenJob SE -
-Stromstr. 15 * 10551 Berlin 4. Einbohal ene Lohnsteuer nn __
+. Bruttoarbeitslohn einschl.
 
-5. Einbehaltener Solidaritätszuschlag
+Sachbezüge ohne 9. und 10.
+
+40
+
+. Einbehaltene Lohnsteuer
+
 von 3.
 
-6. Einbehaltene Kirchensteuer des
+. Einbehaltener Solidaritätszuschlag
+
+von 3.
+
+. Einbehaltene Kirchensteuer des
+
 Arbeitnehmers von 3.
 
-7. Einbehaltene Kirchensteuer des Ehegatten
+. Einbehaltene Kirchensteuer des Ehegatten
+
 von 3. (nur bei konfess.versch. Ehe)
 
-8. In 3. enthaltene Versorgungsbezüge
+. In 3. enthaltene Versorgungsbezüge
 
-Herm 9. Ermäßigt besteuerte Versorgungsbezüge
-Shrikar Nakhye für mehrere Kalenderjahre
+. Ermäßigt besteuerte Versorgungsbezüge
 
-Oppelner Straße 47 10. Ermäßigt besteuerter Arbeitslohn für
+für mehrere Kalenderjahre
+
+10.
+
+Ermäßigt besteuerter Arbeitslohn für
 mehrere Kalenderjahre (ohne 9.)
-53119 Bonn und ermäßigt besteuerte Entschädigungen
+und ermäßigt besteuerte Entschädigungen
 
-11. Einbehaltene Lohnsteuer
+11.
+
+Einbehaltene Lohnsteuer
 von 9. und 10.
 
-12. Einbehaltener Solidaritätszuschlag
+12.
+
+Einbehaltener Solidaritätszuschlag
 von 9. und 10.
 
-13. Einbehaltene Kirchensteuer des
+13.
+
+Einbehaltene Kirchensteuer des
 Arbeitnehmers von 9. und 10.
 
-14. Einbehaltene Kirchensteuer des Ehegatten
+14.
+
+Einbehaltene Kirchensteuer des Ehegatten
 von 9. und 10. (nur bei konfess.versch. Ehe)
 
-Datum: 15. Kurzarbeitergeld, Zuschuss zum Mutterschaftsgeld,
-. . i Verdienstausfallentschädigung (Infektionsschutz-
-Identifikationsnummer: 27284325196 gesetzt), Aufstockungsbetrag und Altersteilzeit-
+15.
 
-Personalnummer: 11626/126436 zuschlag
+Kurzarbeitergeld, Zuschuss zum Mutterschaftsgeld,
+Verdienstausfallentschädigung (Infektionsschutz-
+gesetzt), Aufstockungsbetrag und Altersteilzeit-
+zuschlag
+
+16.
+
 a) Doppelbesteuerungs-
-Geburtsdatum: 30.08.2000 16. Steuerfreier abkommen
+Steuerfreier abkommen
 
-Transferticket: <Transfer nicht bestätigt> Arbeitslohn nach D) Auslandistätigkeits-
-erilass
+Arbeitslohn nach b) Auslandstätigkeits-
+erlass
 
-17. Steuerfreie Arbeitgeberleistungen, die auf die
+17.
+
+Steuerfreie Arbeitgeberleistungen, die auf die
 Entfernungspauschale anzurechnen sind
 
-. 18. Pauschal mit 15 % besteuerte Arbeitgeberleistungen für
-Dem Lohnsteuerabzug wu rde zugrunde gelegt: Fahrten zwischen Wohnung und erster Tätigkeitsstätte
+18.
 
-ung: 19. Steuerpflichtige Entschädigungen und Arbeitslohn
-Steuerklasse / Faktor gültig ab für mehrere Kalenderjahre, die nicht ermäßigt
+Pauschal mit 15 % besteuerte Arbeitgeberleistungen für
+Fahrten zwischen Wohnung und erster Tätigkeitsstätte
 
-1 / 0,000 3.06. besteuert wurden - in 3. enthalten
+19.
 
-20. Steuerfreie Verpflegungszuschüsse bei
+Steuerpflichtige Entschädigungen und Arbeitslohn
+für mehrere Kalenderjahre, die nicht ermäßigt
+besteuert wurden - in 3. enthalten
+
+20.
+
+Steuerfreie Verpflegungszuschüsse bei
 Auswärtstätigkeit
 
-21. Steuerfreie Arbeitgeberleistungen bei
+21.
+
+Steuerfreie Arbeitgeberleistungen bei
 doppelter Haushaltsführung
 
-Zahl der Kinderfreibeträge gültig ab 22. Arbeitgeber- a) zur gesetzlichen
-0,0 3.06 Anteil/ Rentenversicherung
+22.
+
+Arbeitgeber- a) zur gesetzlichen
+Anteil/ Rentenversicherung
 
 b) an berufsständische
 
 -Zuschuss
 Versorgungseinrichtungen
 
-a) zur gesetzlichen
-23. Arbeitnehmer- Rentenversicherung
-
-Jahres-Freibetrag gültig ab anteil b) an berufsständische
-) 3,06 Versorgungseinrichtungen
+23.
 
 a) zur gesetzlichen
-24. Steuerfreie Krankenversicherung
+Arbeitnehmer- Rentenversicherung
+
+anteil b) an berufsständische
+Versorgungseinrichtungen
+
+24.
+
+a) zur gesetzlichen
+Steuerfreie Krankenversicherung
 
 Arbeitgeber- b) zur privaten
 zuschüsse Krankenversicherung
 
-Hinzurechnungsbetrag gültig ab 6) zur gesetzlichen
-
-0 3.06 Pflegeversicherung
-" " 25. Arbeitnehmerbeiträge zur gesetzlichen
-Krankenversicherung
-
-26. Arbeitnehmerbeiträge zur sozialen
+c) zur gesetzlichen
 Pflegeversicherung
 
-Kirchensteuermerkmale gültig ab 27. Arbeitnehmerbeiträge zur
--- / -- 3.06 Arbeitslosenversicherung
+285.
 
-28. Beiträge zur privaten Kranken- und Pflege-Pflicht-
-versicherung oder Mindestvorsorgepauschale 13|23
+Arbeitnehmerbeiträge zur gesetzlichen
+Krankenversicherung
 
-29. Bemessungsgrundlage für den
+26.
+
+Arbeitnehmerbeiträge zur sozialen
+Pflegeversicherung
+
+27.
+
+Arbeitnehmerbeiträge zur
+Arbeitslosenversicherung
+
+28.
+
+Beiträge zur privaten Kranken- und Pflege-Pflicht-
+versicherung oder Mindestvorsorgepauschale
+
+13
+
+23
+
+29.
+
+Bemessungsgrundlage für den
 Versorgungsfreibetrag zu 8.
 
-30. Maßgebendes Kalenderjahr des
+30.
+
+Maßgebendes Kalenderjahr des
 Versorgungsbeginns zu 8. und/oder 9.
 
-31. Zu 8. bei unterjähriger Zahlung: Erster und letzter
+31.
+
+Zu 8. bei unterjähriger Zahlung: Erster und letzter
 Monat, für den Versorgungsbezüge gezahlt wurden
 
-na}
+32
 
-Arbeitgeber: ZenJob SI 32. Sterbegeld; Kapitalauszahlungen/Abfindungen
-Stromstr. 15 und Nachzahlungen von Versorgungsbezügen
+. Sterbegeld; Kapitalauszahlungen/Abfindungen
 
-j - in 3. und 8. enthalten
-10551 Berlin 33. unbesetzt —_
+und Nachzahlungen von Versorgungsbezügen
+- in 3. und 8. enthalten
 
-34. Freibetrag DBA Türkei
+33.
 
-Steuernummer: 3060450008
+unbesetzt
 
-Sachbearbeiter: Finanzamt, an das die Lohnsteuer abgeführt wurde (Name und dessen vierstellige Nummer)
-Telefon:
+34.
 
-für Kö haften IV 11
-Berlin, 9.07.2024 ur Körperschaften 30
+Freibetrag DBA Türkei
+
+Finanzamt, an das die Lohnsteuer abgeführt wurde (Name und dessen vierstellige Nummer)
+
+für Körperschaften IV
+
+130
 
 
