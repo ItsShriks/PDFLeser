@@ -1,15 +1,20 @@
 import os
 import sys
+import torch
 from doctr.models import ocr_predictor
 from doctr.io import DocumentFile
 
-def extract_text_from_pdf(pdf_path, output_dir="../output"):
-    model = ocr_predictor(pretrained=True)
+MODEL_PATH = "../models/fast_base.pt"
+
+def extract_text_from_pdf(pdf_path, output_dir="../output", model_path=MODEL_PATH):
+    model = ocr_predictor(pretrained=False)
+    model.load_state_dict(torch.load(model_path))
 
     doc = DocumentFile.from_pdf(pdf_path)
     base_name = os.path.splitext(os.path.basename(pdf_path))[0]
-    output_path = os.path.join(output_dir, f"{base_name}.txt")
+    output_path = os.path.join(output_dir, f"doctr_{base_name}.txt")
     os.makedirs(output_dir, exist_ok=True)
+
     result = model(doc)
 
     with open(output_path, "w", encoding="utf-8") as f:
