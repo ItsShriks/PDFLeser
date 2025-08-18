@@ -56,7 +56,7 @@ python src/doctr_model.py
 # Download a pretrained recognition model
 model = ocr_predictor(pretrained=True)
 
-On MacOS
+(On MacOS)
 ```bash
 pip uninstall numpy
 pip install numpy==1.25.2
