@@ -45,7 +45,8 @@ vcpkg install dlib
 8. BUILD_opencv_world=ON
 
 
-https://github.com/opencv/opencv/tree/4.7.0
+OpenCV = https://github.com/opencv/opencv/commit/725e440d278aca07d35a5e8963ef990572b07316 = 725e440
+OpenCV_contrib = https://github.com/opencv/opencv_contrib/commit/e247b680a6bd396f110274b6c214406a93171350 = e247b68
 
 
 ## Download a pretrained recognition model
@@ -71,4 +72,12 @@ cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local \
       -D PYTHON3_EXECUTABLE=$(which python) ..
 make -j$(sysctl -n hw.ncpu)
 make install
+```
+
+
+22.08.25, 12:40:56
+To use sample files make sure that you declared variables using =
+
+```bash
+example_dnn_scene_text_recognition -mp=path/to/crnn_cs.onnx -i=path/to/an/image -rgb=1 -vp=/path/to/alphabet_94.txt
 ```
