@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <title>Rechnung</title>
+        <style>
+            @page {{
+                size: A4;
+                margin: 20mm;
+            }}
+
+            .invoice-box {{
+                max-width: 900px;
+                margin: auto;
+                padding: 30px;
+                font-size: 12px;
+                line-height: 18px;
+                font-family: "Tahoma";
+                color: #555;
+            }}
+
+            .invoice-box h1 {{
+                font-size: 28px;
+                color: #333;
+                margin-bottom: 5px;
+            }}
+
+            .invoice-box .section {{
+                margin-bottom: 15px;
+            }}
+
+            .invoice-box .section p {{
+                margin: 2px 0;
+            }}
+
+            .invoice-box table {{
+                width: 100%;
+                line-height: inherit;
+                text-align: left;
+                border-collapse: collapse;
+                margin-bottom: 20px;
+            }}
+
+            .invoice-box table td,
+            .invoice-box table th {{
+                padding: 8px;
+                border: 1px solid #ccc;
+            }}
+
+            .invoice-box table td.right {{
+                text-align: right;
+            }}
+
+            .invoice-box table td.center {{
+                text-align: center;
+            }}
+
+            .invoice-box table tr.heading td {{
+                background: #eee;
+                font-weight: bold;
+            }}
+
+            .invoice-box table tr.item:nth-child(even) {{
+                background-color: #f9f9f9;
+            }}
+
+            .invoice-box table tr.total td {{
+                border-top: 2px solid #000;
+                font-weight: bold;
+            }}
+
+            div.divFooter {{
+                position: fixed;
+                height: 30px;
+                background-color: purple;
+                bottom: 0;
+                width: 100%;
+                left: 0;
+            }}
+        </style>
+    </head>
+    <body>
+        <div class="invoice-box">
+            <!-- Header -->
+            <div class="section">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/6/68/Früh_Kölsch_logo.png"
+                    style="height: 80px"
+                />
+                <h1>Rechnung</h1>
+                <p><b>Bestellnummer:</b> {invoice_number}</p>
+                <p><b>Datum:</b> {date}</p>
+            </div>
+
+            <!-- Company & Customer Info -->
+            <div class="section">
+                <p><b>Firma:</b> {company_name}</p>
+                <p><b>Adresse:</b> {company_address}</p>
+                <p><b>PLZ / Stadt:</b> {company_zip_city}</p>
+            </div>
+
+            <div class="section">
+                <p><b>Kunde:</b> {customer_name}</p>
+                <p><b>Kontakt:</b> {customer_contact}</p>
+                <p><b>Email:</b> {customer_email}</p>
+            </div>
+
+            <!-- Invoice Details -->
+            <div class="section">
+                <p>
+                    <b>Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):</b>
+                    {ust_id}
+                </p>
+                <p><b>Zeichen Nr.:</b> {zeichen_nr}</p>
+                <p><b>Bearbeiter:</b> {bearbeiter}</p>
+                <p><b>Telefon:</b> {telefon}</p>
+                <p><b>Telefax:</b> {telefax}</p>
+                <p><b>Lieferantennr:</b> {lieferant_nr}</p>
+                <p><b>Anlieferadresse:</b> {lieferadresse}</p>
+                <p><b>Rechnungsanschrift:</b> {rechnungsanschrift}</p>
+                <p><b>Lieferbedingung:</b> {lieferbedingung}</p>
+            </div>
+
+            <!-- Main invoice items table -->
+            <table cellpadding="0" cellspacing="0">
+                <tr class="heading">
+                    <td>Pos</td>
+                    <td>Material Bezeichnung</td>
+                    <td>Liefertermin</td>
+                    <td>Menge</td>
+                    <td>ME</td>
+                    <td class="right">Preis in €</td>
+                    <td class="right">Gesamtpreis</td>
+                    <td>PE</td>
+                </tr>
+                {items}
+                <tr class="total">
+                    <td colspan="6" class="right">
+                        <b>Gesamtnettowert ohne MwSt.</b>
+                    </td>
+                    <td class="right"><b>{total} €</b></td>
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="divFooter"></div>
+    </body>
+</html>

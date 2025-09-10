@@ -75,9 +75,43 @@ make install
 ```
 
 
-22.08.25, 12:40:56
+### 22.08.25, 12:40:56
 To use sample files make sure that you declared variables using =
 
 ```bash
 example_dnn_scene_text_recognition -mp=path/to/crnn_cs.onnx -i=path/to/an/image -rgb=1 -vp=/path/to/alphabet_94.txt
 ```
+
+### 01.09.25, 14:11:38
+
+WE can convert any model to onnx using the following command:
+```bash
+python src/convert_to_onnx.py --weights resnet18.pth --output resnet18.onnx --input_size 1 3 224 224
+```
+Breakdown
+	•	python src/convert_to_onnx.py
+Runs the Python script convert_to_onnx.py located inside the src/ directory.
+This script is responsible for converting a PyTorch model into the ONNX format.
+	•	--weights resnet18.pth
+Specifies the path to the trained model weights in PyTorch format (.pth).
+Here, it’s using a ResNet-18 checkpoint file called resnet18.pth.
+	•	--output resnet18.onnx
+Defines the name of the ONNX file to be saved.
+After conversion, the model will be stored as resnet18.onnx.
+	•	--input_size 1 3 224 224
+Defines the input tensor shape expected by the model:
+	•	1 → batch size (process one image at a time)
+	•	3 → number of channels (RGB image)
+	•	224 → height of the image in pixels
+	•	224 → width of the image in pixels
+
+In plain words
+
+This command converts a trained ResNet18 PyTorch model (resnet18.pth) into ONNX format (resnet18.onnx), assuming the model expects RGB images of size 224×224 as input, with a batch size of 1.
+
+### Model Comparison
+
+| Model Name | Link | Channels | German | Height | Width | Weights       | PyTorch |Detection/Recognition |
+|------------|------|----------|--------|--------|-------|---------------|---------|---------|
+| Tessaract OCR   | -    | 3        | ✅     | 224    | 224   | |      |D |
+| EasyOCR   | -    | 3        | ✅     | 224    | 224   | |      |D |
