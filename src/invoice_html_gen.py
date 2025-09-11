@@ -14,6 +14,7 @@ parser.add_argument("--template_folder", type=str, help="Folder containing HTML 
 parser.add_argument("--output_base_folder", type=str, default="../dataset", help="Folder to save generated PDFs")
 parser.add_argument("--num_invoices", type=int, default=10, help="Number of invoices to generate per template")
 parser.add_argument("--single_template_file", type=str, help="Single HTML template file to use (ignores template_folder if provided)")
+parser.add_argument("--zip_output", action="store_true", help="Zip all generated PDFs into a single file")
 
 args = parser.parse_args()
 
@@ -116,3 +117,14 @@ for template_file in html_files:
     print(f"{args.num_invoices} PDF invoices generated for template '{template_file.name}' in '{output_folder.resolve()}'")
 
 print(f"\nTotal PDF invoices generated across all templates: {total_generated}")
+
+if args.zip_output:
+    import zipfile
+
+    zip_file_path = output_base_folder / "invoices.zip"
+    with zipfile.ZipFile(zip_file_path, 'w', zipfile.ZIP_DEFLATED) as zipf:
+        for pdf_path in output_base_folder.rglob("*.pdf"):
+            # Add PDFs to zip with relative path
+            zipf.write(pdf_path, pdf_path.relative_to(output_base_folder))
+
+    print(f"All PDFs have been zipped into '{zip_file_path.resolve()}'")

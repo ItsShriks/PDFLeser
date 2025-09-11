@@ -1,6 +1,32 @@
 # Padh_Lo
 🚧 _This project is currently under active development._
 
+## Dummy Invoice Generation
+
+Python script designed to **automatically generate PDF invoices** from HTML templates. It allows you to create multiple invoices with randomized data for companies, customers, and materials, which is useful for testing, demos, or generating sample datasets.
+
+### Dependencies
+
+**Using conda:**
+```bash
+conda env create -f Essentials/environment.yml
+conda activate padh_lo_env
+```
+**Using pip:**
+```bash
+pip install -r Essentials/requirements.txt
+```
+
+### Example Usage
+
+Generate 10 invoices per template from a folder
+```bash
+python invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10
+```
+Save in a zip file
+```bash
+python invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10 --zip_output
+```
 ---
 
 ## 👨‍💻 Author
