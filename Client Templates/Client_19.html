@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <title>Rechnung</title>
+        <style>
+            @page {{
+                size: A4;
+                margin: 20mm;
+            }}
+
+            body {{
+                font-family: Calibri;
+                font-size: 12px;
+                line-height: 18px;
+                color: #222;
+            }}
+
+            .invoice-box {{
+                max-width: 850px;
+                margin: auto;
+                padding: 20px;
+            }}
+
+            .header {{
+                text-align: center;
+                margin-bottom: 20px;
+            }}
+
+            .header img {{
+                height: 70px;
+                margin-bottom: 10px;
+            }}
+
+            .header h1 {{
+                font-size: 24px;
+                margin: 0;
+            }}
+
+            .info {{
+                margin: 20px 0;
+                display: flex;
+                justify-content: space-between;
+            }}
+
+            .info div {{
+                width: 48%;
+            }}
+
+            table {{
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 15px;
+            }}
+
+            table th {{
+                border-bottom: 2px solid #000;
+                text-align: left;
+                padding: 6px 0;
+                font-size: 12px;
+            }}
+
+            table td {{
+                padding: 6px 0;
+                border-bottom: 1px solid #ddd;
+            }}
+
+            tr.total td {{
+                border-top: 2px solid #000;
+                font-weight: bold;
+            }}
+
+            .footer {{
+                margin-top: 40px;
+                text-align: center;
+                font-size: 10px;
+                color: #666;
+            }}
+        </style>
+    </head>
+    <body>
+        <div class="invoice-box">
+            <!-- Header -->
+            <div class="header">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/6/68/Früh_Kölsch_logo.png"
+                />
+                <h1>Rechnung</h1>
+                <div>Bestellnummer: {invoice_number} | Datum: {date}</div>
+            </div>
+
+            <!-- Info -->
+            <div class="info">
+                <div>
+                    <b>{company_name}</b><br />
+                    {company_address}<br />
+                    {company_zip_city}
+                </div>
+                <div>
+                    <b>{customer_name}</b><br />
+                    {customer_contact}<br />
+                    {customer_email}
+                </div>
+            </div>
+
+            <!-- Details -->
+            <table>
+                <tr>
+                    <th colspan="2">Rechnungsdetails</th>
+                </tr>
+                <tr>
+                    <td>Umsatzsteuer-IdNr.:</td>
+                    <td>{ust_id}</td>
+                </tr>
+                <tr>
+                    <td>Zeichen Nr.:</td>
+                    <td>{zeichen_nr}</td>
+                </tr>
+                <tr>
+                    <td>Bearbeiter:</td>
+                    <td>{bearbeiter}</td>
+                </tr>
+                <tr>
+                    <td>Telefon:</td>
+                    <td>{telefon}</td>
+                </tr>
+                <tr>
+                    <td>Telefax:</td>
+                    <td>{telefax}</td>
+                </tr>
+                <tr>
+                    <td>Lieferantennr:</td>
+                    <td>{lieferant_nr}</td>
+                </tr>
+                <tr>
+                    <td>Anlieferadresse:</td>
+                    <td>{lieferadresse}</td>
+                </tr>
+                <tr>
+                    <td>Rechnungsanschrift:</td>
+                    <td>{rechnungsanschrift}</td>
+                </tr>
+                <tr>
+                    <td>Lieferbedingung:</td>
+                    <td>{lieferbedingung}</td>
+                </tr>
+            </table>
+
+            <!-- Items -->
+            <table>
+                <tr>
+                    <th>Pos</th>
+                    <th>Material Bezeichnung</th>
+                    <th>Liefertermin</th>
+                    <th>Menge</th>
+                    <th>ME</th>
+                    <th style="text-align: right">Preis in €</th>
+                    <th style="text-align: right">Gesamtpreis</th>
+                    <th>PE</th>
+                </tr>
+                {items}
+                <tr class="total">
+                    <td colspan="6" style="text-align: right">
+                        Gesamtnettowert ohne MwSt.
+                    </td>
+                    <td style="text-align: right">{total} €</td>
+                    <td></td>
+                </tr>
+            </table>
+
+            <!-- Footer -->
+            <div class="footer">
+                Vielen Dank für Ihre Bestellung. <br />
+                Bitte bewahren Sie diese Rechnung sorgfältig auf.
+            </div>
+        </div>
+    </body>
+</html>

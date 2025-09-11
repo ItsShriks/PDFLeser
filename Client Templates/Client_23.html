@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <title>Rechnung</title>
+        <style>
+            @page {{
+              size: A4;
+              margin: 18mm;
+            }}
+
+            body {{
+              font-family: Tahoma;
+              font-size: 11px;
+              line-height: 17px;
+              color: #222;
+            }}
+
+            .invoice-box {{
+              max-width: 880px;
+              margin: auto;
+              padding: 20px;
+            }}
+
+            /* Header section */
+            .header {{
+              display: flex;
+              justify-content: space-between;
+              align-items: flex-start;
+              margin-bottom: 25px;
+            }}
+
+            .header-left {{
+              width: 55%;
+            }}
+
+            .header-left img {{
+              height: 60px;
+              margin-bottom: 10px;
+            }}
+
+            .header-left div {{
+              font-size: 13px;
+            }}
+
+            .header-right {{
+              width: 40%;
+              border: 1px solid #ccc;
+              border-radius: 6px;
+              padding: 10px;
+              background: #f7f7f7;
+              font-size: 12px;
+            }}
+
+            .title {{
+              text-align: center;
+              font-size: 22px;
+              font-weight: bold;
+              margin: 15px 0;
+            }}
+
+            /* Details grid */
+            .details-table {{
+              width: 100%;
+              margin-bottom: 20px;
+              border-collapse: collapse;
+            }}
+
+            .details-table td {{
+              padding: 6px 8px;
+              border-bottom: 1px dotted #bbb;
+            }}
+
+            .details-table td.label {{
+              width: 40%;
+              font-weight: bold;
+              background: #f9f9f9;
+            }}
+
+            /* Items */
+            table.items {{
+              width: 100%;
+              border-collapse: collapse;
+              margin-top: 15px;
+            }}
+
+            table.items th {{
+              background: #efefef;
+              border-bottom: 2px solid #aaa;
+              text-align: left;
+              padding: 6px;
+              font-size: 12px;
+            }}
+
+            table.items td {{
+              border-bottom: 1px solid #ddd;
+              padding: 6px;
+            }}
+
+            table.items tr:nth-child(even) td {{
+              background: #fafafa;
+            }}
+
+            tr.total td {{
+              border-top: 2px solid #000;
+              font-weight: bold;
+            }}
+
+            /* Footer */
+            .footer {{
+              margin-top: 35px;
+              text-align: center;
+              font-size: 10px;
+              color: #555;
+              border-top: 1px solid #ccc;
+              padding-top: 8px;
+            }}
+        </style>
+    </head>
+    <body>
+        <div class="invoice-box">
+            <!-- Header -->
+            <div class="header">
+                <div class="header-left">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/68/Früh_Kölsch_logo.png"
+                    />
+                    <div>
+                        <b>{company_name}</b><br />
+                        {company_address}<br />
+                        {company_zip_city}
+                    </div>
+                </div>
+                <div class="header-right">
+                    <b>Kunde:</b><br />
+                    {customer_name}<br />
+                    {customer_contact}<br />
+                    {customer_email}
+                </div>
+            </div>
+
+            <!-- Title -->
+            <div class="title">
+                Rechnung<br />
+                Bestellnummer: {invoice_number} | Datum: {date}
+            </div>
+
+            <!-- Details -->
+            <table class="details-table">
+                <tr>
+                    <td class="label">Umsatzsteuer-IdNr.</td>
+                    <td>{ust_id}</td>
+                </tr>
+                <tr>
+                    <td class="label">Zeichen Nr.</td>
+                    <td>{zeichen_nr}</td>
+                </tr>
+                <tr>
+                    <td class="label">Bearbeiter</td>
+                    <td>{bearbeiter}</td>
+                </tr>
+                <tr>
+                    <td class="label">Telefon</td>
+                    <td>{telefon}</td>
+                </tr>
+                <tr>
+                    <td class="label">Telefax</td>
+                    <td>{telefax}</td>
+                </tr>
+                <tr>
+                    <td class="label">Lieferantennr.</td>
+                    <td>{lieferant_nr}</td>
+                </tr>
+                <tr>
+                    <td class="label">Anlieferadresse</td>
+                    <td>{lieferadresse}</td>
+                </tr>
+                <tr>
+                    <td class="label">Rechnungsanschrift</td>
+                    <td>{rechnungsanschrift}</td>
+                </tr>
+                <tr>
+                    <td class="label">Lieferbedingung</td>
+                    <td>{lieferbedingung}</td>
+                </tr>
+            </table>
+
+            <!-- Items -->
+            <table class="items">
+                <tr>
+                    <th>Pos</th>
+                    <th>Material Bezeichnung</th>
+                    <th>Liefertermin</th>
+                    <th>Menge</th>
+                    <th>ME</th>
+                    <th style="text-align: right">Preis in €</th>
+                    <th style="text-align: right">Gesamtpreis</th>
+                    <th>PE</th>
+                </tr>
+                {items}
+                <tr class="total">
+                    <td colspan="6" style="text-align: right">
+                        Gesamtnettowert ohne MwSt.
+                    </td>
+                    <td style="text-align: right">{total} €</td>
+                    <td></td>
+                </tr>
+            </table>
+
+            <!-- Footer -->
+            <div class="footer">
+                {company_name} – {company_address} – Tel: {telefon} – Email:
+                {customer_email}
+            </div>
+        </div>
+    </body>
+</html>

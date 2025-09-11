@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <title>Rechnung</title>
+        <style>
+            @page {{
+                size: A4;
+                margin: 18mm;
+            }}
+
+            :root {{
+                --accent: #0073e6;
+                --light-accent: #e6f0ff;
+                --alt-accent: #004a99;
+            }}
+
+            body {{
+                font-family: "Times New Roman";
+                font-size: 12px;
+                color: #222;
+                margin: 0;
+                padding: 0;
+                background: #f4f4f4;
+            }}
+
+            .invoice-box {{
+                max-width: 900px;
+                margin: 20px auto;
+                padding: 0;
+                border: 1px solid #ccc;
+                border-radius: 10px;
+                overflow: hidden;
+                background: white;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            }}
+
+            /* Header with gradient and diagonal accent */
+            .header {{
+                position: relative;
+                background: linear-gradient(135deg, var(--accent), var(--alt-accent));
+                color: white;
+                padding: 30px 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+            }}
+
+            .header img {{
+                height: 60px;
+            }}
+
+            .header .info {{
+                font-size: 16px;
+                font-weight: bold;
+                text-align: right;
+            }}
+
+            .title {{
+                position: absolute;
+                top: 15px;
+                left: 20px;
+                font-size: 30px;
+                font-weight: bold;
+                color: white;
+                text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            }}
+
+            /* Company & Customer Info */
+            .info-box {{
+                display: flex;
+                justify-content: space-between;
+                margin: 25px 20px;
+                gap: 10px;
+            }}
+
+            .company-box, .customer-box {{
+                width: 48%;
+                padding: 15px;
+                border-radius: 8px;
+            }}
+
+            .company-box {{
+                background: var(--light-accent);
+                box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+            }}
+
+            .customer-box {{
+                background: #f7f7f7;
+                box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+            }}
+
+            /* Details Section */
+            .details-box {{
+                display: flex;
+                flex-wrap: wrap;
+                margin: 20px;
+                gap: 15px;
+            }}
+
+            .detail-item {{
+                width: 45%;
+                background: #f0f8ff;
+                padding: 10px;
+                border-radius: 6px;
+            }}
+
+            .detail-item span.label {{
+                font-weight: bold;
+            }}
+
+            /* Items Section */
+            .items-section {{
+                margin: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }}
+
+            .item-card {{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                background: #f7f7f7;
+                padding: 12px;
+                border-radius: 6px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            }}
+
+            .item-card div {{
+                width: 22%;
+                margin-bottom: 5px;
+            }}
+
+            .item-card div.price, .item-card div.total {{
+                text-align: right;
+            }}
+
+            /* Total Box */
+            .total-box {{
+                margin: 20px;
+                padding: 15px;
+                border-left: 6px solid var(--accent);
+                background: linear-gradient(to right, #e6f0ff, #f0f8ff);
+                font-weight: bold;
+                text-align: right;
+                font-size: 14px;
+                box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+            }}
+
+            /* Footer */
+            .footer {{
+                background: var(--light-accent);
+                color: #222;
+                text-align: center;
+                padding: 12px;
+                font-size: 10px;
+                border-top: 1px solid #ccc;
+            }}
+        </style>
+    </head>
+    <body>
+        <div class="invoice-box">
+            <!-- Header -->
+            <div class="header">
+                <div class="title">Rechnung</div>
+                <div class="info">
+                    Bestellnummer: {invoice_number}<br />
+                    Datum: {date}
+                </div>
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/6/68/Früh_Kölsch_logo.png"
+                />
+            </div>
+
+            <!-- Company & Customer Info -->
+            <div class="info-box">
+                <div class="company-box">
+                    <b>{company_name}</b><br />
+                    {company_address}<br />
+                    {company_zip_city}
+                </div>
+                <div class="customer-box">
+                    <b>{customer_name}</b><br />
+                    {customer_contact}<br />
+                    {customer_email}
+                </div>
+            </div>
+
+            <!-- Details Section -->
+            <div class="details-box">
+                <div class="detail-item">
+                    <span class="label">Umsatzsteuer-IdNr.:</span> {ust_id}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Zeichen Nr.:</span> {zeichen_nr}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Bearbeiter:</span> {bearbeiter}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Telefon:</span> {telefon}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Telefax:</span> {telefax}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Lieferantennr.:</span> {lieferant_nr}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Anlieferadresse:</span> {lieferadresse}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Rechnungsanschrift:</span>
+                    {rechnungsanschrift}
+                </div>
+                <div class="detail-item">
+                    <span class="label">Lieferbedingung:</span>
+                    {lieferbedingung}
+                </div>
+            </div>
+
+            <!-- Items Section -->
+            <div class="items-section">{items}</div>
+
+            <!-- Total -->
+            <div class="total-box">Gesamtnettowert ohne MwSt.: {total} €</div>
+
+            <!-- Footer -->
+            <div class="footer">
+                {company_name} – {company_address} – Tel: {telefon} – Email:
+                {customer_email}
+            </div>
+        </div>
+    </body>
+</html>
