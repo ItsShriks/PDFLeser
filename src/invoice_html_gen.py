@@ -11,7 +11,7 @@ from materials import materials
 # --- Argument parsing ---
 parser = argparse.ArgumentParser(description="Generate PDF invoices from HTML templates")
 parser.add_argument("--template_folder", type=str, help="Folder containing HTML templates")
-parser.add_argument("--output_base_folder", type=str, default="../dataset", help="Folder to save generated PDFs")
+parser.add_argument("--output_base_folder", type=str, default="dataset/", help="Folder to save generated PDFs")
 parser.add_argument("--num_invoices", type=int, default=10, help="Number of invoices to generate per template")
 parser.add_argument("--single_template_file", type=str, help="Single HTML template file to use (ignores template_folder if provided)")
 parser.add_argument("--zip_output", action="store_true", help="Zip all generated PDFs into a single file")

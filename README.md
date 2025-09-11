@@ -21,11 +21,11 @@ pip install -r Essentials/requirements.txt
 
 Generate 10 invoices per template from a folder
 ```bash
-python invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10
+python src/invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10
 ```
 Save in a zip file
 ```bash
-python invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10 --zip_output
+python src/invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10 --zip_output
 ```
 ---
 
