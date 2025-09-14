@@ -1,0 +1,7 @@
+path: ../datasets/Project
+train: images
+val: images
+
+names:
+  0: section
+  1: table
