@@ -194,5 +194,3 @@ cython_debug/
 .cursorindexingignore
 
 .DS_Store
-Essentials/Timesheet.md
-Dataset/Client*
