@@ -13,7 +13,7 @@ cache: false
 device: cpu
 workers: 8
 project: null
-name: template_v11
+name: template_v1116
 exist_ok: false
 pretrained: true
 optimizer: auto
@@ -103,4 +103,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: botsort.yaml
-save_dir: /Users/shrikar/Padh_Lo/runs/detect/template_v11
+save_dir: /Users/shrikar/Padh_Lo/src/runs/detect/template_v1116

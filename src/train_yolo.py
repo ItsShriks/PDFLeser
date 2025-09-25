@@ -1,19 +1,34 @@
+import argparse
 from ultralytics import YOLO
 
-# Load a pre-trained YOLOv11 model (nano version for fast training; use yolo11s.pt or yolo11l.pt for better accuracy)
-model = YOLO("yolo11n.pt")  # or "yolo11s.pt", "yolo11l.pt", etc.
+def main():
+    parser = argparse.ArgumentParser(description="Train YOLOv11 model",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter)
 
-# Train the model using custom dataset
-results = model.train(
-    data="/Users/shrikar/Padh_Lo/dataset/dataset/Project.yaml",
-    epochs=10,           # Number of epochs (increase for better results)
-    imgsz=640,           # Image size to train on
-    batch=4,             # Batch size (adjust to available GPU memory)
-    name="template_v11"
-)
+    parser.add_argument('--data', type=str,default='../dataset/dataset/Project.yaml', help="Path to dataset YAML file")
+    parser.add_argument('--weights', type=str, default='yolo11n.pt', help="Pretrained weights")
+    parser.add_argument('--epochs', type=int, default=10, help="Number of training epochs")
+    parser.add_argument('--batch_size', type=int, default=4, help="Batch size")
+    parser.add_argument('--imgsz', type=int, default=640, help="Image size for training")
+    parser.add_argument('--project', type=str, default='../output/runs/detect', help="Directory to save training runs")
 
-# Validate the model (optional, for evaluation report)
-metrics = model.val()
-print(metrics)
+    args = parser.parse_args()
 
-model.export(format='tf')  # 'tf' for TensorFlow SavedModel (.pb)
+    model = YOLO(args.weights)
+
+    results = model.train(
+        data=args.data,
+        epochs=args.epochs,
+        batch=args.batch_size,
+        imgsz=args.imgsz,
+        name="template_v11",
+        project=args.project
+    )
+
+    metrics = model.val()
+    print(metrics)
+
+    model.export(format='onnx')  # Export to TensorFlow SavedModel (.pb)
+
+if __name__ == "__main__":
+    main()
