@@ -115,3 +115,14 @@ This command converts a trained ResNet18 PyTorch model (resnet18.pth) into ONNX 
 |------------|------|----------|--------|--------|-------|---------------|---------|---------|
 | Tessaract OCR   | -    | 3        | ✅     | 224    | 224   | |      |D |
 | EasyOCR   | -    | 3        | ✅     | 224    | 224   | |      |D |
+
+
+### 25.09.25, 10:18:36
+
+### template_v11
+
+- Epochs - 10 (Higher the better)
+- Batch - 8 (Higher the better)
+- imgsz = 640 (Higher the better)
+- Optimizer - Adam AdamW(Stable) or SGD for better results but unstable
+- lr0 - (Auto-Tunes by Yolo)
