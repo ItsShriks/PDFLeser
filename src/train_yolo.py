@@ -15,3 +15,5 @@ results = model.train(
 # Validate the model (optional, for evaluation report)
 metrics = model.val()
 print(metrics)
+
+model.export(format='tf')  # 'tf' for TensorFlow SavedModel (.pb)
