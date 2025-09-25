@@ -18,14 +18,8 @@ pip install -r Essentials/requirements.txt
 ```
 
 ### Example Usage
-
-Generate 10 invoices per template from a folder
 ```bash
-python src/generate_invoices.py --template_folder templates --output_base_folder dataset --num_invoices 10
-```
-Save in a zip file
-```bash
-python src/invoice_html_gen.py --template_folder templates --output_base_folder dataset --num_invoices 10 --zip_output
+python src/generate_invoices.py -h
 ```
 ---
 
@@ -65,8 +59,7 @@ names: ['Class1', 'Class2', 'Class3', ...]  # class names
 3. Train
 
 ```bash
-cd src/
-python train_yolo.py
+python src/train_yolo.py -h
 ```
 
 4. Inference Script in Progress 🚧
