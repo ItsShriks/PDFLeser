@@ -1,0 +1,48 @@
+Deutsche
+9P
+Telekom
+Rechnung
+Bestellnummer: INV-1066
+Datum: 03.09.2025
+Firma: Innovate Tech UG
+Adresse: Hauptstraße 7
+PLZ
+Stadt: 04107 Leipzig
+Kunde: Marie Weber
+Kontakt: Weber AG
+Email: marie.weber@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE256822389
+Zeichen Nr : ZN-148
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 310910
+Telefax: +49 221 285871
+Lieferantennr: L-11198
+Anlieferadresse: 34 Lieferstraße, 37378 Stadt
+Rechnungsanschrift: 88 Rechnungsstraße, 36231 Stadt
+Lieferbedingung: DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Beratung
+01.10.2025
+Stunde
+191.41
+765.64
+Email Campaign
+23.09.2025
+Projekt
+473.64
+947.28
+App UI Design
+20.09.2025
+Projekt
+608.83
+1826.50
+Gesamtnettowert ohne MwSt.
+3539.42 €

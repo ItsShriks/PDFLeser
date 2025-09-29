@@ -1,0 +1,54 @@
+Rechnung
+[jajjpeod2z
+Bestellnummer: INV-1050
+Datum: 23.08.2025
+Tech Media UG
+Sarah Weber
+Weg 3
+Weber AG
+50678 Köln
+sarah.weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE777063023
+Zeichen Nr.
+ZN-503
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 991826
+Telefax:
++49 221 714853
+Lieferantennr:
+L-67500
+Anlieferadresse:
+5 Lieferstraße; 27790 Stadt
+Rechnungsanschrift:
+65 Rechnungsstraße; 69506 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Machine Learning Modell
+29.09.2025
+Projekt
+1101.26
+5506.31
+Domain
+Jahr)
+22.09.2025
+Jahr
+19.90
+99.51
+Gesamtnettowert ohne MwSt.
+5605.82 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf

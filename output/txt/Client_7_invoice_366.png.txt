@@ -1,0 +1,62 @@
+Rechnung
+K
+Bestellnummer: INV-1366
+Datum: 08.09.2025
+Beta Consulting AG
+Lena Schneider
+Hauptstraße 18
+Schneider AG
+10178 Berlin
+lena.schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE725861050
+Zeichen Nr::
+ZN-787
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 391025
+Telefax:
++49 221 122326
+Lieferantennr:
+L-68125
+Anlieferadresse:
+8 Lieferstraße, 58263 Stadt
+Rechnungsanschrift:
+53 Rechnungsstraße; 48932 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Server Einrichtung
+20.09.2025
+Projekt
+761.57
+1523.13
+Newsletter Setup
+18.09.2025
+Projekt
+347.23
+1041.68
+Drone Mapping
+20.09.2025
+Projekt
+1918.24
+9591.22
+Domain
+Jahr)
+25.09.2025
+Jahr
+6.59
+32.93
+Gesamtnettowert ohne MwSt.
+12188.96 €
+KÖLN

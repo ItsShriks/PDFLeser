@@ -1,0 +1,64 @@
+Rechnung
+Bestellnummer: INV-1359
+Datum: 08.09.2025
+Beta Tech AG
+Katharina Koch
+Hauptstraße 60
+Koch AG
+60316 Frankfurt
+katharina .koch@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE789814129
+Zeichen Nr:
+ZN-680
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 408405
+Telefax:
++49 221 525481
+Lieferantennr:
+L-20916
+Anlieferadresse:
+62 Lieferstraße, 55251 Stadt
+Rechnungsanschrift:
+12 Rechnungsstraße, 65069 Stadt
+Lieferbedingung
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Social Media
+04.10.2025
+Projekt
+757.53
+3030.13
+Kampagne
+Newsletter Setup
+28.09.2025
+Projekt
+463.36
+926.72
+AI Integration
+19.09.2025
+Projekt
+1265.31
+2530.62
+Fotografie
+29.09.2025
+Stk
+272.80
+818.39
+Gesamtnettowert ohne MwSt.
+7305.86 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+BURGER
+KNG

@@ -1,0 +1,45 @@
+{
+Rechnung
+Bestellnummer: INV-1135
+Datum: 23.08.2025
+Firma: Future Vision AG
+Adresse: Ring 22
+PLZ
+Stadt: 44135 Dortmund
+Kunde: Marvin Becker
+Kontakt: Becker GmbH
+Email: marvin becker@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE109494991
+Zeichen Nr .: ZN-221
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 885326
+Telefax: +49 221 672201
+Lieferantennr: L-81361
+Anlieferadresse: 67 Lieferstraße, 33726 Stadt
+Rechnungsanschrift: 98 Rechnungsstraße, 84699 Stadt
+Lieferbedingung: EXW
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Explainer
+17.09.2025
+Projekt
+869.91
+1739.81
+Video
+AI Modell
+26.09.2025
+Projekt
+2185.83
+10929.17
+Training
+Gesamtnettowert ohne MwSt.
+12668.98 €
+KKÖLN

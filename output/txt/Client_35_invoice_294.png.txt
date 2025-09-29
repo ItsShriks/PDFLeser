@@ -1,0 +1,67 @@
+Reahn 
+g
+Bestell
+IN'
+04.
+Baffproder
+Vision Solutions AG
+Sebastian Wagner
+24
+Wagner GmbH
+53115 Bonn
+scbastian.
+wagner@example.com
+Umsatzsteuer-IdNr::
+DE673838258
+Zeichen Nr::
+ZN-856
+Bearbeiter:
+Herr
+Müller
+Telefon:
++49 221 402488
+Telefax:
++49 221 574688
+Lieferantennr:
+L-68518
+Anlieferadresse:
+73 Lieferstraße; 56359 Stadt
+Rechnungsanschrift:
+49 Rechnungsstraße; 66205 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PH
+Beratung
+15.09.2025
+Stundc
+56.70
+283.48
+Social Media Kampagne
+03.10.2025
+Projekt
+1169.09
+4676.35
+Video Production
+17.09.2025
+Projekt
+768.43
+3073.73
+UX Design
+17.09.2025
+Projekt
+408.11
+1632.42
+Gesamtnettowert ohne MwSt.: 9665.98 €
+Vision Solutions AG
+Weg 24
+Tel: +49 221 402488
+Email: sebastian
+wagner@example.com
+Weg

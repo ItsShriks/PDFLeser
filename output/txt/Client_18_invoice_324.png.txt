@@ -1,0 +1,61 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1324
+Datum: 17.08.2025
+Beta Consulting AG
+Miriam Richter
+Hauptstraße 18
+Richter AG
+10178 Berlin
+miriam richter@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE390164815
+Zeichen Nr.
+ZN-697
+Bearbeiter:
+Frau Schmidt
+Telefon:
+449 221 883373
+Telefax:
++49 221 378658
+Lieferantennr:
+L-65116
+Anlieferadresse:
+8 Lieferstraße, 65212 Stadt
+Rechnungsanschrift:
+13 Rechnungsstraße, 24475 Stadt
+Lieferbedingung:
+EXW
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+UX Research
+01.10.2025
+Projekt
+1052.66
+4210.65
+Newsletter Setup
+21.09.2025
+Projekt
+381.14
+381.14
+Print Design
+25.09.2025
+Stk
+378.85
+378.85
+Drone Mapping
+04.10.2025
+Projekt
+403.90
+1615.61
+Gesamtnettowert ohne MwSt
+6586.25 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf:

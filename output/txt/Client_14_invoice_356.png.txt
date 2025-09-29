@@ -1,0 +1,58 @@
+Rechnung
+Bestellnummer: INV-1356
+Datum: 08.09.2025
+UNIVERSITÄT BONN
+Beta Tech Solutions AG
+Benjamin Bauer
+Hauptstraße 90
+Bauer GmbH
+10115 Berlin
+benjamin .bauer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE114728041
+Zeichen Nr:
+ZN-317
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 964897
+Telefax:
++49 221 963109
+Lieferantennr:
+L-67493
+Anlieferadresse:
+33 Lieferstraße, 61995 Stadt
+Rechnungsanschrift:
+75 Rechnungsstraße, 69041 Stadt
+Lieferbedingung
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Social Media
+29.09.2025
+Projekt
+912.76
+4563.78
+Kampagne
+Prototype Design
+18.09.2025
+Projekt
+592.37
+592.37
+UX Research
+15.09.2025
+Projekt
+666.32
+2665.27
+Gesamtnettowert ohne MwSt.
+7821.42 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

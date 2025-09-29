@@ -1,0 +1,55 @@
+Pechnun
+mm
+atum
+BOSCH
+Beta Tech AG
+Julia Schneider
+Hauptstraße 60
+Schneider AG
+60316 Frankfurt
+julia. schneider@example. com
+Umsatzsteuer-IdNr .:
+DE240859281
+Zeichen Nr
+ZN-401
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 189364
+Telefax:
++49 221 455359
+Lieferantennr.
+L-22607
+Anlieferadresse:
+95 Lieferstraße, 19609 Stadt
+Rechnungsanschrift:
+37 Rechnungsstraße, 59644 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Marketing Strategy
+16.09.2025
+Projekt
+961.54
+961.54
+Content Erstellung
+23.09.2025
+Stk
+101.72
+203.44
+App UI Design
+25.09.2025
+Projekt
+558.21
+2232.84
+Gesamtnettowert ohne MwSt.: 3397.82 €
+Beta Tech AG
+Hauptstraße 60
+Tel: +49 221 189364
+Email: julia.schneider@example com

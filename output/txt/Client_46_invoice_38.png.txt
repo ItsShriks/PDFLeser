@@ -1,0 +1,56 @@
+Bestellnummer: INV-1038
+Rechnung
+Datum: 09.09.2025
+Creative Vision GmbH
+Sina Müller
+Bahnhofstraße 41
+Müller AG
+40215 Düsseldorf
+sina.mueller@example.com
+Umsatzsteuer-IdNr.
+DE748886711
+Zeichen Nr.:
+ZN-471
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 567273
+Telefax:
++49 221 935197
+Lieferantennr.
+L-78886
+Anlieferadresse:
+93 Lieferstraße, 11467 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße; 57823 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Corporate Identity
+25.09.2025
+Projekt
+1475.32
+5901.30
+Grafikdesign
+18.09.2025
+Stk
+305.55
+611.11
+Ul Prototyping
+25.09.2025
+Projekt
+303.53
+1214.14
+Gesamtnettowert ohne MwSt.: 7726.55 €
+Creative Vision GmbH
+Bahnhofstraße 41
+Tel: +49 221 567273
+Email: sina.mueller@example.com
+"
+AIG

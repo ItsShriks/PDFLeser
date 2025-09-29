@@ -1,0 +1,52 @@
+Rechnr
+5
+Svaoeutsche
+Bestellnumme
+Jatu.n:
+eazofelekom
+Delta Solutions GmbH
+Fabian Bauer
+Bahnhofstraße 81
+Bauer GmbH
+53117 Bonn
+fabian bauer@example com
+Umsatzsteuer-IdNr.
+DE205456655
+Zeichen Nr::
+ZN-250
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 241648
+Telefax:
++49 221 274656
+Lieferantennr.
+L-92151
+Anlieferadresse:
+32 Lieferstraße; 47075 Stadt
+Rechnungsanschrift:
+99 Rechnungsstraße; 16852 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Fotografie
+19.09.2025
+Stk
+105.22
+315.66
+App UI Design
+27.09.2025
+Projekt
+1081.69
+5408.47
+Gesamtnettowert ohne MwSt.: 5724.13 €
+Delta Solutions GmbH
+Bahnhofstraße 81
+Tel: +49 221 241648
+Email: fabian bauer@example com

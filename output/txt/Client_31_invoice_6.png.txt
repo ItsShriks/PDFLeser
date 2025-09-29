@@ -1,0 +1,59 @@
+Rechnr
+5
+uv-ao eutsche
+Bestellnumme
+Jatu.n:
+4.29
+szsselekom
+Delta Tech GmbH
+Vanessa Richter
+Bahnhofstraße 33
+Richter AG
+40210 Düsseldorf
+vanessa richter@example com
+Umsatzsteuer-IdNr.
+DE690830800
+Zeichen Nr::
+ZN-527
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 173593
+Telefax:
++49 221 617472
+Lieferantennr.
+L-97272
+Anlieferadresse:
+98 Lieferstraße; 26485 Stadt
+Rechnungsanschrift:
+43 Rechnungsstraße; 88783 Stadt
+Lieferbedingung:
+Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Video Production
+01.10.2025
+Projekt
+316.87
+316.87
+Prototype Testing
+27.09.2025
+Projekt
+264.40
+793.19
+Drone Mapping
+16.09.2025
+Projekt
+895.98
+2687.95
+Gesamtnettowert ohne MwSt.: 3798.01 €
+Delta Tech GmbH
+Bahnhofstraße 33
+Tel: +49 221 173593
+Email: vanessa richter@example com
+Frei

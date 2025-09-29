@@ -126,3 +126,62 @@ This command converts a trained ResNet18 PyTorch model (resnet18.pth) into ONNX 
 - imgsz = 640 (Higher the better)
 - Optimizer - Adam AdamW(Stable) or SGD for better results but unstable
 - lr0 - (Auto-Tunes by Yolo)
+
+### template_v1
+- Epochs - 60 (Higher the better)
+- Batch - 8 (Higher the better)
+- imgsz = 640 (Higher the better)
+- Optimizer - AdamW
+- lr0 - 0.001
+
+## EasyOCR Train My Own Model
+
+I need
+- yourmodel.pth
+- yourmodel.yaml
+  ```bash
+  network_params:
+    input_channel: 1
+    output_channel: 256
+    hidden_size: 256
+  imgH: 64
+  lang_list:
+           - 'en'
+  character_list: 0123456789!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~ €ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+  ```
+- yourmodel.py
+
+- .jpg files
+- labels.csv
+```bash
+  - filename: 1.jpg
+  - words:
+```
+
+
+### yourmodel.py
+1. Input Requirements
+- Prefferably Grayscale_images ```channels=1``` (_RGB also suppported_)
+- Input height should be divisible by 16 and ≥ 32 to avoid collapsing dimensions - _**32px = 2.71mm at 300DPI**_
+
+2. Feature Extraction(CNN)
+- Purpose: Extract visual features from raw images
+
+3. Sequence Modeling(BiLSTM)
+- Purpose: Model sequential letters in a word along the width
+- Input shape: ```[batch_size, seq_len, feature_size]```
+
+4. Prediction Layer
+- Purpose: Map each feature vector to a character
+- Output: ```[batch_size, seq_len, num_classes]```
+
+5. Pooling and Reshaping
+- Purpose: Adaptive pooling converts CNN output to a sequence-friendly shape
+
+6. Loss Function
+- Purpose: Calculate the loss between predicted and ground truth labels
+- CTC Loss Function - 0.0001
+
+7. Data Augmentation
+- Purpose: Enhance model robustness by introducing variations in training data
+- Techniques: rotate, warp, blur

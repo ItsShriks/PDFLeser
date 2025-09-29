@@ -1,0 +1,61 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1183
+Datum: 06.09.2025
+Alpha Media GmbH
+Sophia Schneider
+Platz 3
+Schneider AG
+80333 München
+sophia.schneider2@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE278224930
+Zcichen Nr::
+ZN-409
+Bcarbeiter:
+Herr Mcicr
+Telefon:
++49 221 633621
+Teletax:
++49 221 446304
+Lieferantennr:
+L-73993
+Anlicferadresse:
+94 Lieferstraße; 30213 Stadt
+Rechnungsanschrift:
+Rechnungsstraße, 24535 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Content Management
+02.10.2025
+Monat
+768.48
+768.48
+Marketing Setup
+17.09.2025
+Projekt
+568.76
+2843.82
+E-Mail Marketing
+27.09.2025
+Projekt
+635.34
+3176.70
+Product Photography
+15.09.2025
+Stk
+307.01
+307.01
+Gesamtnettowert ohne MwSt.
+7096.01 €
+Vielen Dank fur Ihre
+Bestellung:
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

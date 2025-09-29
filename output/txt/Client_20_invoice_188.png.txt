@@ -1,0 +1,62 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1188
+Datum: 20.08.2025
+Beta Solutions AG
+Katharina Koch
+Bahnhofstraße 23
+Koch AG
+20095 Hamburg
+katharina koch@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE763942852
+Zcichen Nr::
+ZN-714
+Bcarbeiter:
+Herr Mcicr
+Telefon:
++49 221 962300
+Teletax:
++49 221 891201
+Lieferantennr:
+L-34964
+Anlicferadresse:
+48 Lieferstraße; 30544 Stadt
+Rechnungsanschrift:
+99
+Rechnungsstraße; 70401 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Beratung
+15.09.2025
+Stunde
+160.58
+642.32
+Drone Mapping
+20.09.2025
+Projekt
+626.59
+3132.96
+Server Setup
+27.09.2025
+Projekt
+467.85
+1871.40
+Webseitengestaltung
+29.09.2025
+Stk
+252.86
+1264.32
+Gesamtnettowert ohne MwSt.
+6911.00 €
+Vielen Dank fur Ihre
+Bestellung:
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

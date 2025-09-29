@@ -1,0 +1,51 @@
+Rechnung
+Bestellnummer: INV-1065
+Datum: 24.08.2025
+Firma: Next Solutions OHG
+Adresse: Gasse 11
+PLZ
+Stadt: 60311 Frankfurt
+Kunde: Daniel Wagner
+Kontakt: Wagner GmbH
+Email: daniel.wagner@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE156998480
+Zeichen Nr : ZN-826
+Bearbeiter: Herr Meier
+Telefon: +49 221 420425
+Telefax: +49 221 825678
+Lieferantennr: L-42419
+Anlieferadresse: 13 Lieferstraße, 97593 Stadt
+Rechnungsanschrift: 64 Rechnungsstraße, 20505 Stadt
+Lieferbedingung: EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Email Campaign
+22.09.2025
+Projekt
+356.19
+1780.95
+Video Production
+22.09.2025
+Projekt
+1150.88
+5754.41
+Webseitengestaltung
+30.09.2025
+Stk
+258.77
+776.30
+Data Reporting
+16.09.2025
+Projekt
+247.03
+494.06
+Gesamtnettowert ohne MwSt.
+8805.72 €
+(Gufs 

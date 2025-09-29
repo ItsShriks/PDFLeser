@@ -1,0 +1,54 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1178
+Datum: 29.08.2025
+Delta Vision GmbH
+Claudia Schneider
+Bahnhofstraße 65
+Schneider AG
+50676 Köln
+claudia schneider@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE531222157
+Zeichen Nr:
+ZN-621
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 161364
+Telefax:
++49 221 690184
+Lieferantennr:
+L-22701
+Anlieferadresse:
+43 Lieferstral
+61161 Stadt
+Rechnungsanschrift:
+56 Rechnungsstraße, 81145 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Drohnenaufnahmen
+04.10.2025
+Stunde
+195.31
+976.55
+Product
+02.10.2025
+Stk
+468.54
+468.54
+Photography
+Gesamtnettowert ohne MwSt.
+1445.09 €
+Be,

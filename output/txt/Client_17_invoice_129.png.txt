@@ -1,0 +1,55 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1129
+Datum: 18.08.2025
+Delta Solutions GmbH
+Lena Schneider
+Bahnhofstraße 81
+Schneider AG
+53117 Bonn
+lena schneider@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE438715620
+Zeichen Nr::
+ZN-152
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 502852
+Telefax:
++49 221 491819
+Lieferantennr:
+L-29769
+Anlieferadresse:
+41 Lieferstraße; 42707 Stadt
+Rechnungsanschrift:
+75 Rechnungsstraße; 36752 Stadt
+Lieferbedingung:
+EXW
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Wartung
+26.09.2025
+Monat
+165.75
+497.26
+Newsletter Setup
+25.09.2025
+Projekt
+147.98
+591.91
+Fotografie
+25.09.2025
+Stk
+557.88
+2231.51
+Gesamtnettowert ohne MwSt.
+3320.68 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese
+Rechnung sorgfältig auf.

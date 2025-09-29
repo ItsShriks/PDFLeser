@@ -1,0 +1,41 @@
+Rechnung
+Bestellnummer: INV-1056
+Datum: 05.09.2025
+Firma: Creative Tech GmbH
+Adresse: Bahnhofstraße 12
+PLZ / Stadt: 53120 Bonn
+Kunde: Tim Fischer
+Kontakt: Fischer GmbH
+Email: tim fischer@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE693507492
+Zeichen Nr: ZN-966
+Bearbeiter: Herr Müller
+Telefon: +49 221 601890
+Telefax: +49 221 705493
+Lieferantennr: L-17558
+Anlieferadresse: 62 Lieferstraße; 89785 Stadt
+Rechnungsanschrift: 54 Rechnungsstraße; 81725 Stadt
+Lieferbedingung: DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Social Media
+24.09.2025
+Projekt
+629.20
+1258.41
+Kampagne
+Datenanalyse
+01.10.2025
+Projekt
+1011.32
+4045.28
+Gesamtnettowert ohne MwSt.
+5303.69 €
+(Gufs 

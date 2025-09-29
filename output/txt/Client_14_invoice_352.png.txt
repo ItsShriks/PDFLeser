@@ -1,0 +1,64 @@
+Deutsche
+Rechnung
+'
+Bestellnummer: INV-1352
+Telekom
+Datum: 17.08.2025
+Tech Prime UG
+Leon Bauer
+Weg 91
+Bauer GmbH
+40212 Düsseldorf
+leon. bauer@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE209542369
+Zeichen Nr:
+ZN-728
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 496892
+Telefax:
++49 221 676750
+Lieferantennr:
+L-92032
+Anlieferadresse:
+26 Lieferstraße, 23057 Stadt
+Rechnungsanschrift:
+31 Rechnungsstraße, 66355 Stadt
+Lieferbedingung
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+UI Prototyping
+22.09.2025
+Projekt
+573.34
+1146.68
+Prototype Testing
+21.09.2025
+Projekt
+296.46
+296.46
+SEO Audit
+20.09.2025
+Stk
+327.02
+654.04
+Grafikdesign
+19.09.2025
+Stk
+226.12
+226.12
+Gesamtnettowert ohne MwSt.
+2323.30 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

@@ -1,0 +1,61 @@
+Rechnung
+K
+Bestellnummer: INV-1368
+Datum: 10.09.2025
+Beta Tech Solutions AG
+Claudia Schneider
+Hauptstraße 90
+Schneider AG
+10115 Berlin
+claudia.schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE445707995
+Zeichen Nr::
+ZN-857
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 215623
+Telefax:
++49 221 994014
+Lieferantennr:
+L-72305
+Anlieferadresse:
+78 Lieferstraße, 73055 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße; 16887 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Ul Prototyping
+15.09.2025
+Projekt
+274.88
+274.88
+UX Research
+17.09.2025
+Projekt
+905.61
+1811.22
+Beratung
+15.09.2025
+Stunde
+88.12
+440.62
+UX Design
+19.09.2025
+Projekt
+609.96
+2439.85
+Gesamtnettowert ohne MwSt.
+4966.57 €
+KÖLN
+Pos

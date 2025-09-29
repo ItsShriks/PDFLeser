@@ -1,0 +1,65 @@
+Rechnung
+Bestellnummer: INV-1045
+Datum: 28.08.2025
+UNIVERSITÄT BONN
+Next Tech GmbH
+Claudia Schneider
+Platz 33
+Schneider AG
+80335 München
+claudia.schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE340862138
+Zeichen Nr.
+ZN-710
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 387479
+Telefax:
++49 221 153862
+Lieferantennr:
+L-26198
+Anlieferadresse:
+29 Lieferstraße; 22839 Stadt
+Rechnungsanschrift:
+96 Rechnungsstraße; 24408 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Grafikdesign
+21.09.2025
+Stk
+238.95
+955.79
+Webseitengestaltung
+22.09.2025
+Stk
+439.85
+1759.38
+Al Integration
+23.09.2025
+Projekt
+968.44
+2905.33
+Marketing Setup
+17.09.2025
+Projekt
+632.24
+1264.49
+Gesamtnettowert ohne MwSt.
+6884.99 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie
+Rechnung für Ihre Unterlagen
+diese
+auf

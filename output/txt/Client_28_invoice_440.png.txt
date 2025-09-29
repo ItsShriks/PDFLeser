@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1440
+Datum: 17.08.2025
+UNIVERSITÄT BONN
+Rechnung
+Smart Solutions GmbH
+Johanna Koch
+Allee 15
+Koch AG
+50670 Köln
+johanna.koch@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE980314296
+Zeichen Nr: 
+ZN-196
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 498133
+Telefax:
++49 221 393873
+Lieferantennr::
+L-25493
+Anlieferadresse:
+79 Lieferstraße, 53203 Stadt
+Rechnungsanschrift:
+Rechnungsstraße, 12739 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Grafikdesign
+03.10.2025
+Stk
+325.81
+1303.22
+Brand Design
+29.09.2025
+Projekt
+1238.45
+1238.45
+Content Management
+25.09.2025
+Monat
+714.33
+2857.33
+Prototype Design
+30.09.2025
+Projekt
+435.26
+1741.03
+Gesamtnettowert ohne MwSt.: 7140.03 €
+Smart Solutions GmbH
+Allee 15 - Tel: +49 221 498133
+Email: johanna koch@example com

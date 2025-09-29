@@ -1,0 +1,58 @@
+(&
+Rechnung
+Bestcllnummer: INV-1077
+Datum: 09.09.2025
+Beta
+Consulting AG
+David Becker
+Hauptstraße 18
+Becker GmbH
+10178 Berlin
+davidbecker@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE420567416
+Zcichen Nr:
+ZN-973
+Bcarbeiter:
+Frau
+Schmidt
+Telefon:
++49 221 183664
+Telefax:
++49 221 140849
+Licferantennr:
+L-16210
+Anlieferadresse:
+87 Lieferstraße; 13952 Stadt
+Rechnungsanschrift:
+63 Rechnungsstraße, 68757 Stadt
+Licferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+AI Modell Training
+16.09.2025
+Projekt
+1268.81
+1268.81
+Social Ads Management
+26.09.2025
+Monat
+658.87
+1317.74
+Drone Inspection
+16.09.2025
+Projekt
+1518.48
+4555.43
+Gesamtnettowert ohne MwSt.
+7141.98 €
+GEr)
+<gis
+Menge

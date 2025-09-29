@@ -1,0 +1,53 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1182
+Datum: 24.08.2025
+Delta Tech GmbH
+Jonas Becker
+Bahnhofstraße 33
+Becker GmbH
+40210 Düsseldorf
+jonas.becker@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE815108755
+Zcichen Nr::
+ZN-790
+Bcarbeiter:
+Frau Schmidt
+Telefon:
++49 221 972849
+Teletax:
++49 221 686233
+Lieferantennr:
+L-31674
+Anlicferadresse:
+75 Lieferstraße, 23851 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 55972 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+App Entwicklung
+19.09.2025
+Projekt
+1555.53
+3111.06
+Logo Erstellung
+15.09.2025
+Stk
+680,44
+1360.89
+Gesamtnettowert ohne MwSt.
+4471.95 €
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sic dicsc
+Rechnung sorgfältig auf.

@@ -1,0 +1,63 @@
+Rccknung
+cr
+mer:
+Im:
+zOSCh
+Beta Solutions AG
+Anna Beispiel
+Bahnhofstraße 23
+Beispiel GmbH
+20095 Hamburg
+anna@beispiel.de
+Umsatzsteuer-IdNr::
+DE192622595
+Zeichen Nr::
+ZN-937
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 198939
+Telefax:
+449 221 869751
+Lieferantennr: =
+L-68520
+Anlieferadresse:
+73 Lieferstraße, 91702 Stadt
+Rechnungsanschrift:
+75 Rechnungsstraße; 95916 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+AI Modell Training
+19.09.2025
+Projekt
+1134.15
+2268.30
+Content Erste
+20.09.2025
+Stk
+403.90
+1615.59
+Brand
+Design
+26.09.2025
+Projekt
+1821.37
+3642.75
+Machine Lcarning Modell
+16.09.2025
+Projekt
+957.62
+4788.12
+Gesamtnettowert ohne MwSt.: 12314.76 €
+Beta Solutions AG
+Bahnhofstraße 23
+Tel: +49 221 198939
+Email: anna@beispiel.de
+Ilung

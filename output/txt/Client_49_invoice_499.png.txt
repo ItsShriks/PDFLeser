@@ -1,0 +1,57 @@
+Bestellnummer: INV-1499
+Rechnung
+Datum: 03.09.2025
+Next Tech GmbH
+Sophia Schneider
+Platz 33
+Schneider AG
+80335 München
+sophia.schneiderZ@example.com
+Umsatzsteuer-IdNr.:
+DE793464098
+Zeichen Nr.=
+ZN-111
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 865829
+Telefax:
++49 221 880780
+Lieferantennr.=
+L-31161
+Anlieferadresse:
+35 Lieferstraße, 63870 Stadt
+Rechnungsanschrift:
+97 Rechnungsstraße, 89325 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+Bezeichnung
+IT Support
+15.09.2025
+Monat
+262.66
+1313.30
+Marketing Setup
+28.09.2025
+Projekt
+366.82
+1100.45
+UX Design
+27.09.2025
+Projekt
+308.59
+1234.37
+Gesamtnettowert ohne MwSt.: 3648.12 €
+Next Tech GmbH
+Platz 33
+Tel: +49 221 865829
+Email: sophia.schneider2@example. com
+TG
+KKÖLN

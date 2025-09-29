@@ -1,0 +1,59 @@
+Deutsche
+Rechnung
+'
+Bestellnummer: INV-1408
+Telekom
+Datum: 22.08.2025
+Future Solutions AG
+Philipp Fischer
+Ring 50
+Fischer GmbH
+44143 Dortmund
+philipp fischer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE161991688
+Zeichen Nr.
+ZN-322
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 395557
+Telefax:
++49 221 311767
+Lieferantennr:
+L-55698
+Anlieferadresse:
+80
+Lieferstraße, 18596 Stadt
+Rechnungsanschrift:
+96 Rechnungsstraße, 79416 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Drohnenaufnahmen
+02.10.2025
+Stunde
+740.46
+3702.31
+IT Wartung
+30.09.2025
+Monat
+321.66
+1608.29
+Product Photography
+28.09.2025
+Stk
+484.44
+2422.20
+Gesamtnettowert ohne MwSt.
+7732.80 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

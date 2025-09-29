@@ -1,0 +1,51 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1370
+Datum: 13.09.2025
+Beta Consulting AG
+Julia Schneider
+Hauptstraße 18
+Schneider AG
+10178 Berlin
+julia.schneider@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE619780267
+Zeichen Nr::
+ZN-550
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 493325
+Telefax:
++49 221 835669
+Lieferantennr:
+L-79532
+Anlieferadresse:
+20 Lieferstraße, 87897 Stadt
+Rechnungsanschrift:
+59 Rechnungsstraße; 36861 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Hosting
+3 Monate)
+22.09.2025
+Pauschal
+62.86
+251.44
+IT Support
+24.09.2025
+Monat
+494.79
+989.57
+Gesamtnettowert ohne MwSt.
+1241.01 €

@@ -1,0 +1,59 @@
+früh
+Rechnung
+Bestellnummer: INV-1328
+Datum: 12.09.2025
+Meine Firma GmbH
+Oliver Bauer
+Musterstraße 1
+Bauer GmbH
+12345 Musterstadt
+oliver bauer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE503727276
+Zeichen Nr.
+ZN-322
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 710532
+Telefax:
++49 221 145153
+Lieferantennr:
+L-79369
+Anlieferadresse:
+19 Lieferstraße, 18982 Stadt
+Rechnungsanschrift:
+93 Rechnungsstraße; 42845 Stadt
+Lieferbedingung:
+EXW
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+SEO Optimierung
+18.09.2025
+Stk
+170.74
+341.49
+Newsletter Setup
+02.10.2025
+Projekt
+205.66
+411.31
+Drone Inspection
+29.09.2025
+Projekt
+1955.10
+7820.40
+Webseitengestaltung
+02.10.2025
+Stk
+244.06
+976.24
+Gesamtnettowert ohne MwSt
+9549.44 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf:

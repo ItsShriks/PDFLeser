@@ -1,0 +1,64 @@
+Kunde:
+Tim Fischer
+Fischer GmbH
+tim fischer@example.com
+Delta Tech GmbH
+Bahnhofstraße 33
+40210 Düsseldorf
+Bestellnummer: INV-1383
+20.08.2025
+Umsatzsteucr-IdNr:
+DE597717691
+Zeichen Nr.
+ZN-551
+Bearbeiter
+Herr Meier
+Telefon
++49 221 498886
+Telefax
++49 221 236695
+Lieferantennr:
+L-73858
+Anlieferadresse
+25 Licferstraße, 21563 Stadt
+Rechnungsanschrift
+43 Rechnungsstraße, 25447 Stadt
+Lieferbedingung
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Hosting (3 Monate)
+27.09.2025
+Pauschal
+82.73
+330.90
+Bcratung
+23.09.2025
+Stunde
+173.34
+520.01
+AI Modell Training
+25.09.2025
+Projekt
+913.49
+3653.98
+Server Sctup
+02.10.2025
+Projekt
+682.30
+3411.50
+Gesamtnettowert ohne MwSt.
+7916.39 €
+Delta Tech GmbH
+Bahnhofstraße 33
+Tel: +49 221 498886
+Email: tim fischer@example.com
+Grer)
+@4
+Rechgggnatum:
+Menge

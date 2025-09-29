@@ -1,0 +1,30 @@
+Rechnung
+un
+nerety-Iz21sche universität
+Dati m:
+2208 2025and
+22.08
+Beta Tech AG
+Marc Schmidt
+Hauptstraße 60
+Schmidt GmbH
+60316 Frankfurt
+marc.schmidt@example.com
+Umsatzsteuer-IdNr.
+DE849072795
+Zeichen Nr : ZN-266
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 483982
+Telefax: +49 221 223119
+Lieferantennr : L-30492
+Anlieferadresse: 38 Lieferstraße; 18620 Stadt
+Rechnungsanschrift: 60 Rechnungsstraße, 90951
+Stadt
+Lieferbedingung: DDP
+Prototype Testing 24.09.2025 4 Projekt 955.50 3822.02
+2 Brand Design 29.09.2025 4 Projekt 1712.55 6850.21
+Gesamtnettowert ohne MwSt.: 10672.23 €
+Beta Tech AG
+Hauptstraße 60
+Tel: +49 221 483982
+Email: marc.schmidt@example.com

@@ -1,0 +1,54 @@
+Deutsche
+Kunde:
+F
+Lukas Schmidt
+Schmidt GmbH
+Telekom
+lukas.schmidt@example com
+Prime Design AG
+Weg 78
+40213 Düsseldorf
+Bestellnummer:
+INBefbgu %atum: 14.09.2025
+Umsatzsteuer-IdNr.
+DE877209138
+Zeichen Nr.
+ZN-731
+Bearbeiter
+Herr Müller
+Telefon
++49 221 531536
+Telefax
++49 221 597336
+Lieferantennr
+L-83948
+Anlieferadresse
+24 Lieferstraße, 64331 Stadt
+Rechnungsanschrift
+10 Rechnungsstraße; 61749 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+IT Support
+18.09.2025
+Monat
+122.07
+610.34
+System Support
+28.09.2025
+Monat
+275.47
+550.95
+Gesamtnettowert ohne MwSt.
+1161.29 €
+Prime Design AG
+Weg 78
+Tel: +49 221 531536
+Email: lukas.schmidt@example. com

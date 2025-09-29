@@ -1,0 +1,65 @@
+Rechnung
+[afjzeod2z
+Bestellnummer: INV-1422
+Datum: 05.09.2025
+Rechnung
+Smart Media GmbH
+Fabian Bauer
+Allee 8
+Bauer GmbH
+60318 Frankfurt
+fabian bauer@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE592374724
+Zeichen Nr.=
+ZN-138
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 621346
+Telefax:
++49 221 853341
+Lieferantennr
+L-43752
+Anlieferadresse:
+96 Lieferstraße, 48882 Stadt
+Rechnungsanschrift:
+42 Rechnungsstra
+88310 Stadt
+Lieferbedingung
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Prototype Testing
+19.09.2025
+Projekt
+620.27
+2481.09
+Marketing Setup
+27.09.2025
+Projekt
+500.40
+1000.80
+Social Ads Management
+18.09.2025
+Monat
+503.35
+1006.70
+UX Research
+21.09.2025
+Projekt
+493.61
+2468.03
+Gesamtnettowert ohne MwSt.: 6956.62 €
+Smart Media GmbH
+Allee 8
+Tel: +49 221 621346
+Email: fabian bauer@example com
+Be,

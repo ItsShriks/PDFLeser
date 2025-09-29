@@ -1,0 +1,51 @@
+Rohmeng
+mer: INV-1147
+lum: 06.09.2025
+Creative Tech GmbH
+Marc Schmidt
+Bahnhofstraße 12
+Schmidt GmbH
+53120 Bonn
+marc.schmidt@example. com
+Umsatzsteuer-IdNr.
+DE267659824
+Zeichen Nr::
+ZN-813
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 781208
+Telefax:
++49 221 457270
+Lieferantennr::
+L-94835
+Anlieferadresse:
+76 Lieferstraße; 18774 Stadt
+Rechnungsanschrift:
+92 Rechnungsstraße; 43326 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Modell Training
+19.09.2025
+Projekt
+2299.64
+898.92
+Drone Mapping
+02.10.2025
+Projekt
+1818.31
+3636.61
+Gesamtnettowert ohne MwSt.: 10535.53 €
+Creative Tech GmbH
+Bahnhofstraße 12
+Tel: +49 221 781208
+Email: marc. schmidt@example.com
+wcis
+Frau

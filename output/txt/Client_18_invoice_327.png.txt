@@ -1,0 +1,60 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1327 | Datum: 01.09.2025
+Prime Vision GmbH
+Claudia Schneider
+Allee 90
+Schneider AG
+60313 Frankfurt
+claudia schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE458801497
+Zeichen Nr.
+ZN-757
+Bearbeiter:
+Frau Schmidt
+Telefon:
+449 221 388430
+Telefax:
++49 221 485530
+Lieferantennr:
+L-17222
+Anlieferadresse:
+14 Lieferstraße, 98057 Stadt
+Rechnungsanschrift:
+28 Rechnungsstraße, 35701 Stadt
+Lieferbedingung:
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+AI Integration
+17.09.2025
+Projekt
+1666.68
+1666.68
+Hosting (3 Monate)
+24.09.2025
+Pauschal
+84.87
+254.61
+Datenanalyse
+27.09.2025
+Projekt
+1169.59
+2339.17
+Domain (1 Jahr)
+03.10.2025
+Jahr
+19.13
+76.53
+Gesamtnettowert ohne MwSt.
+4336.99 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf

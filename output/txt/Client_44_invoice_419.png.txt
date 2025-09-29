@@ -1,0 +1,30 @@
+0 BOSCH
+322
+Jamm
+Tech Prime UG
+Fabian Bauer
+Weg 91
+Bauer GmbH
+40212 Düsseldorf
+fabian bauer@example com
+Umsatzsteuer-IdNr.: DE329290517
+Zeichen Nr.: ZN-695
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 835466
+Telefax: +49 221 429710
+Lieferantennr.=
+L-59800
+Anlieferadresse: 92 Lieferstraße, 46432
+Rechnungsanschrift: 3 Rechnungsstraße,
+Stadt
+89029 Stadt
+Lieferbedingung: EXW
+1 UI Prototyping 23.09.2025 5 Projekt 555.51 2777.54
+Prototype Testing 15.09.2025 2 Projekt
+537.77 1075.54
+Gesamtnettowert ohne MwSt.: 3853.08 €
+Tech Prime UG
+91
+Tel: +49 221 835466
+Email: fabian bauer@example com
+Weg

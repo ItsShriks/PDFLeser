@@ -1,0 +1,58 @@
+Rechnung
+früh
+Bestellnummer: INV-1041
+Datum: 10.09.2025
+Innovate Tech UG
+Daniel Wagner
+Hauptstraße 7
+Wagner GmbH
+04107 Leipzig
+daniel.wagner@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE213218506
+Zeichen Nr.
+ZN-524
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 338356
+Telefax:
++49 221 182111
+Lieferantennr:
+L-46710
+Anlieferadresse:
+72 Lieferstraße; 41488 Stadt
+Rechnungsanschrift:
+49 Rechnungsstraße; 21645 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Server Setup
+16.09.2025
+Projekt
+1052.74
+2105.49
+App UI Design
+15.09.2025
+Projekt
+639.47
+639.47
+Logo Erstellung
+26.09.2025
+Stk
+458.78
+1835.13
+Gesamtnettowert ohne MwSt.
+4580.09 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf

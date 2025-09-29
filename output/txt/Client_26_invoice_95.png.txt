@@ -1,0 +1,54 @@
+Rechnung
+Bestellnummer: INV-1095
+Datum: 06.09.2025
+Rechnung
+Future Media AG
+Isabel Müller
+Ring 6
+Müller AG
+80332 München
+isabel.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE496845285
+Zeichen Nr:
+ZN-798
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 423830
+Telefax:
++49 221 853746
+Lieferantennr:
+L-99698
+Anlieferadresse:
+32 Lieferstraße, 82397 Stadt
+Rechnungsanschrift:
+46 Rechnungsstraße; 66954 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+UX Research
+20.09.2025
+Projekt
+1056.43
+4225.72
+Newsletter Setup
+27.09.2025
+Projekt
+440.98
+881.96
+Gesamtnettowert ohne MwSt.: 5107.68 €
+Future Media AG
+Ring 6
+Tel: +49 221 423830
+Email: isabel mueller@example com
+1
+L

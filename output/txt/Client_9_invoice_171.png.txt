@@ -1,0 +1,59 @@
+Rechnung
+Bestellnummer: INV-1171
+Datum: 22.08.2025
+Prime Media GmbH
+Lukas Schmidt
+Allee 21
+Schmidt GmbH
+04111 Leipzig
+lukas. schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE852686905
+Zeichen Nr:
+ZN-402
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 886050
+Telefax:
++49 221 957917
+Lieferantennr:
+L-26758
+Anlieferadresse:
+56 Lieferstra
+43331 Stadt
+Rechnungsanschrift:
+22 Rechnungsstraße  28647 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+UX Research
+26.09.2025
+Projekt
+1014.77
+3044.31
+Fotografie
+01.10.2025
+Stk
+154.52
+618.06
+App
+16.09.2025
+Projekt
+1459.03
+5836.11
+Entwicklung
+Gesamtnettowert ohne MwSt.
+9498.48 €
+(us 
+Be,

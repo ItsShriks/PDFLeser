@@ -1,0 +1,44 @@
+{
+Rechnung
+Bestellnummer: INV-1133
+Datum: 27.08.2025
+Firma: Tech Nova UG
+Adresse: Weg
+PLZ
+Stadt: 20099 Hamburg
+Kunde: Sophie Schneider
+Kontakt: Schneider AG
+Email: sophie.schneider@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE738201501
+Zeichen Nr .: ZN-881
+Bearbeiter: Herr Müller
+Telefon: +49 221 465012
+Telefax: +49 221 876623
+Lieferantennr: L-36374
+Anlieferadresse: 73 Lieferstraße, 30290 Stadt
+Rechnungsanschrift: 71 Rechnungsstraße, 34329 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Analytics
+20.09.2025
+Projekt
+743.38
+2973.54
+Report
+Beratung
+23.09.2025
+Stunde
+174.71
+698.85
+Gesamtnettowert ohne MwSt.
+3672.39 €
+KKÖLN

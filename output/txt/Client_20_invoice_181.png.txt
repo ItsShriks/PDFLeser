@@ -1,0 +1,62 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1181
+Datum: 21.08.2025
+Innovate Media KG
+Carina Weber
+Hauptstraße 5
+Weber AG
+53113 Bonn
+carina.weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE560101989
+Zcichen Nr::
+ZN-716
+Bcarbeiter:
+Herr Müller
+Telefon:
++49 221 255386
+Teletax:
++49 221 588562
+Lieferantennr:
+L-98895
+Anlicferadresse:
+40 Lieferstraße, 93364 Stadt
+Rechnungsanschrift:
+54 Rechnungsstraße; 99124 Stadt
+Lieferbedingung:
+Frci Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Print
+23.09.2025
+Stk
+110.17
+330.52
+Brand Design
+02.10.2025
+Projekt
+971.07
+971.07
+Content Management
+29.09.2025
+Monat
+766.76
+3067.03
+Video Production
+02.10.2025
+Projekt
+700.03
+700.03
+Gesamtnettowert ohne MwSt.
+5068.65 €
+Vielen Dank fur Ihre
+Bestellung:
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Design

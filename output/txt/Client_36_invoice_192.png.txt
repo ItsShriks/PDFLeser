@@ -1,0 +1,57 @@
+Rechnun
+Bestellnummer:
+Datum: 28
+UNIVERSITÄT BONN
+Future Vision AG
+Isabel Müller
+22
+Müller AG
+44135 Dortmund
+isabel.mueller@example.com
+Umsatzsteuer-IdNr.
+DE591480977
+Zeichen Nr.
+ZN-290
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 549098
+Telefax:
++49 221 199003
+Lieferantennr.
+L-34331
+Anlieferadresse:
+57 Lieferstraße; 87023 Stadt
+Rechnungsanschrift:
+31 Rechnungsstraße; 12075 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Corporate Identity
+15.09.2025
+Projekt
+1733.34
+1733.34
+Brand Design
+19.09.2025
+Projekt
+1190.37
+4761.49
+UX Consultation
+28.09.2025
+Stunde
+248.19
+56
+Gesamtnettowert ohne MwSt.: 7239.39 €
+Future Vision AG
+Ring 22
+Tel: +49 221 549098
+Email: isabel.mueller@example com
+Ring
+744.

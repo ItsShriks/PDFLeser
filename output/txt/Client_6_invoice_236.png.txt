@@ -1,0 +1,51 @@
+Rechnung
+K
+Bestellnummer: INV-1236
+Datum: 19.08.2025
+Tech Solutions AG
+Florian Schmidt
+Technikweg
+Schmidt GmbH
+54321 Berlin
+florian.schmidt@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
+DE191567687
+Zeichen Nr:
+ZN-736
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 756634
+Telefax:
++49 221 947092
+Lieferantennr:
+L-65318
+Anlieferadresse:
+95 Lieferstraße; 83478 Stadt
+Rechnungsanschrift:
+58 Rechnungsstraße; 90077 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Analytics Report
+02.10.2025
+Projekt
+229.82
+1149.11
+Marketing Setup
+16.09.2025
+Projekt
+146.53
+732.63
+Gesamtnettowert ohne MwSt
+1881.74 €
+KÖLN

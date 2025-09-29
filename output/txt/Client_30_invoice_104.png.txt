@@ -1,0 +1,57 @@
+Deutsche
+Rechnung
+2 "
+Bestellnummer: INV-1104
+Telekom
+Datum: 10.09.2025
+Rechnung
+Future Vision AG
+Sophie Schneider
+22
+Schneider AG
+44135 Dortmund
+sophie .schneider@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr :
+DE636739830
+Zeichen
+ZN-136
+Bearbeiter:
+Frau Schmidt
+Tclefon:
+449 221 680043
+Telefax:
++49 221 980494
+Lieferantennr.
+L-30486
+Anlicferadresse:
+89 Lieferstraße, 44706 Stadt
+Rechnungsanschrift:
+55 Rechnungsstraße, 18773 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Analytics Report
+18.09.2025
+Projekt
+838.22
+3352.89
+Print Design
+20.09.2025
+Stk
+185.77
+743.08
+Gesamtnettowert ohne MwSt.: 4095.97 €
+Future Vision AG
+Ring 22
+Tel: +49 221 680043
+Email: sophie schneider@example com
+Ring 3
+Nr:

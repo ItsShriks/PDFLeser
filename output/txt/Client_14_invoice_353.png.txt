@@ -1,0 +1,58 @@
+Rechnung
+Bestellnummer: INV-1353
+Datum: 21.08.2025
+Smart Media GmbH
+Vanessa Richter
+Allee 8
+Richter AG
+60318 Frankfurt
+vanessa .richter@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE364694162
+Zeichen Nr:
+ZN-189
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 985824
+Telefax:
++49 221 178225
+Lieferantennr:
+L-79927
+Anlieferadresse:
+91 Lieferstraße, 54361 Stadt
+Rechnungsanschrift:
+21 Rechnungsstraße, 17969 Stadt
+Lieferbedingung
+Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Drohnenaufnahmen
+23.09.2025
+Stunde
+797.26
+3189.03
+Online Marketing
+16.09.2025
+Stk
+450.24
+2251.18
+Marketing Strategy
+27.09.2025
+Projekt
+916.14
+2748.43
+Gesamtnettowert ohne MwSt.
+8188.64 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Ase

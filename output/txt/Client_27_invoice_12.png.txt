@@ -1,0 +1,57 @@
+Rechnung
+früh
+Bestellnummer; 409.2022
+Rechnung
+Beta Solutions AG
+Felix Fischer
+Bahnhofstraße 23
+Fischer GmbH
+20095 Hamburg
+felix .fischer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE964419200
+Zeichen Nr.
+ZN-296
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 654601
+Telefax:
++49 221 837172
+Lieferantennr:
+L-14250
+Anlieferadresse:
+64 Lieferstraße, 61126 Stadt
+Rechnungsanschrift:
+11
+Rechnungsstraße; 93125 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Explainer Video
+04.10.2025
+Projekt
+472.12
+944.24
+UX Design
+27.09.2025
+Projekt
+543.66
+543.66
+Content Management
+19.09.2025
+Monat
+365.17
+730.35
+Gesamtnettowert ohne MwSt : 2218.25 €
+Beta Solutions AG - Bahnhofstraße 23
+Tel: +49 221 654601
+Email: felix fischer@example.com

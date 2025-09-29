@@ -1,0 +1,55 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1274
+Datum: 29.08.2025
+Creative Tech GmbH
+Sina Müller
+Bahnhofstraße 12
+Müller AG
+53120 Bonn
+sina.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE294766402
+Zeichen Nr:
+ZN-794
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 489352
+Telefax:
++49 221 499835
+Lieferantennr:
+L-74544
+Anlieferadresse:
+84 Lieferstraße, 24805 Stadt
+Rechnungsanschrift:
+Rechnungsstraße, 87795 Stadt
+Lieferbedingung
+DDP
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Product Photography
+26.09.2025
+Stk
+318.77
+318.77
+UI Prototyping
+23.09.2025
+Projekt 926.32
+4631.58
+SEO Optimierung
+20.09.2025
+Stk
+264.29
+792.86
+Gesamtnettowert ohne MwSt.
+5743.21 €
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

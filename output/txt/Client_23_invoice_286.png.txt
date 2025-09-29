@@ -1,0 +1,63 @@
+Kunde:
+7G
+Julia Schneider
+Schneider AG
+julia schneider@example.com
+Beta Tech AG
+Hauptstraße 60
+60316 Frankfurt
+Bestellnummer:
+INBefbgg %atum: 15.08.2025
+Umsatzsteuer-IdNr.
+DE113216132
+Zeichen Nr.
+ZN-628
+Bearbeiter
+Herr Meier
+Telefon
++49 221 406220
+Telefax
++49 221 231127
+Lieferantennr
+L-38147
+Anlieferadresse
+64 Lieferstraße, 86766 Stadt
+Rechnungsanschrift
+23 Rechnungsstraße, 16213 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+System Support
+30.09.2025
+Monat
+328.61
+985.83
+Product Photography
+19.09.2025
+Stk
+453.66
+1814.65
+Prototype Testing
+29.09.2025
+Projekt
+755.59
+3777.94
+Webseitengestaltung
+29.09.2025
+Stk
+202.38
+404.76
+Gesamtnettowert ohne MwSt.
+6983.18 €
+Beta Tech AG
+Hauptstraße 60
+Tel: +49 221 406220
+Email: julia schneider@example com
+KÖLN

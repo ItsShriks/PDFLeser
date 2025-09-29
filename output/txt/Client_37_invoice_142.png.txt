@@ -1,0 +1,58 @@
+Rechn:: 
+Bestellnumme
+INV-1=
+Qeutsche
+Datun:
+2.38
+2elekom
+Tech Media UG
+Clara Koch
+Weg 3
+Koch AG
+50678 Köln
+clara. koch@example.com
+Umsatzsteuer-IdNr.
+DE877589202
+Zeichen Nr::
+ZN-178
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 161611
+Telefax:
++49 221 443443
+Lieferantennr::
+L-77872
+Anlieferadresse:
+37 Lieferstraße; 44832 Stadt
+Rechnungsanschrift:
+71 Rechnungsstraße; 93634 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Grafikdesign
+21.09.2025
+Stk
+151.56
+303.12
+Email Campaign
+17.09.2025
+Projekt
+442.64
+2213.22
+SEO Optimierung
+16.09.2025
+Stk
+203.92
+815.68
+Gesamtnettowert ohne MwSt.: 3332.02 €
+Tech Media UG
+Tel: +49 221 161611
+Email: clara.koch@example.com
+Weg

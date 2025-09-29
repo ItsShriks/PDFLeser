@@ -1,0 +1,58 @@
+Rechnung
+Bestellnummer: INV-1403
+Datum: 06.09.2025
+Vision IT GmbH
+Miriam Richter
+Platz 56
+Richter AG
+70173 Stuttgart
+miriam richter@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE908049619
+Zeichen Nr.
+ZN-425
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 127994
+Telefax:
++49 221 579518
+Lieferantennr:
+L-92477
+Anlieferadresse:
+41
+Lieferstraße, 12768 Stadt
+Rechnungsanschrift:
+52 Rechnungsstraße, 55379 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+UX Consultation
+20.09.2025
+Stunde
+144.34
+288.68
+Product Photography
+17.09.2025
+Stk
+392.89
+392.89
+Server Einrichtung
+28.09.2025
+Projekt
+1409.05
+5636.21
+Gesamtnettowert ohne MwSt.
+6317.78 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+GAER) 
+@a

@@ -1,0 +1,61 @@
+KOLN
+Rechnung
+Bestellnummer: INV-1214
+Datum: 12.09.2025
+Nova Vision UG
+Kevin Becker
+39
+Becker GmbH
+44139 Dortmund
+kevin becker@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE971890740
+Zeichen Nr.
+ZN-774
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 699451
+Telefax:
++49 221 852390
+Lieferantennr:
+L-81330
+Anlieferadresse:
+44 Lieferstraße; 41718 Stadt
+Rechnungsanschrift:
+78 Rechnungsstraße; 50704 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Brand Design
+03.10.2025
+Projekt
+1784.52
+8922.61
+Grafikdesign
+02.10.2025
+Stk
+187.99
+563.96
+Logo Erstellung
+19.09.2025
+Stk
+668.41
+2673.64
+Prototype Testing
+02.10.2025
+Projekt
+385.34
+385.34
+Gesamtnettowert ohne MwSt.
+12545.55 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Ring

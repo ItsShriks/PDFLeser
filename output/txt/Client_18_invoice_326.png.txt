@@ -1,0 +1,55 @@
+Rechnung
+Bestellnummer: INV-1326
+Datum: 15.08.2025
+Next Solutions OHG
+Florian Schmidt
+Gasse 11
+Schmidt GmbH
+60311 Frankfurt
+florian schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE362359002
+Zeichen Nr.
+ZN-902
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 849739
+Telefax:
++49 221 442964
+Lieferantennr:
+L-15985
+Anlieferadresse:
+34 Lieferstraße, 62312 Stadt
+Rechnungsanschrift:
+52 Rechnungsstraße; 49239 Stadt
+Lieferbedingung:
+DDP
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Content Erstellung
+04.10.2025
+Stk
+449.65
+1348.96
+Brand Design
+16.09.2025
+Projekt
+309.56
+928.67
+UX Design
+24.09.2025
+Projekt
+1021.08
+4084.34
+Gesamtnettowert ohne MwSt
+6361.97 €
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Grer)
+<ci

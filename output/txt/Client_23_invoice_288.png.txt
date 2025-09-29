@@ -1,0 +1,51 @@
+'unde:
+BOSCH
+larvin Becker
+ecker GmbH
+marvin becker@example com
+Future Vision AG
+Ring 22
+44135 Dortmund
+Bestellnummer:
+INBefbgyn%atum: 11.09.2025
+Umsatzsteuer-IdNr.
+DE691569745
+Zeichen Nr.
+ZN-993
+Bearbeiter
+Frau Schmidt
+Telefon
++49 221 247664
+Telefax
++49 221 365721
+Lieferantennr
+L-73225
+Anlieferadresse
+29 Lieferstraße, 85592 Stadt
+Rechnungsanschrift
+10 Rechnungsstraße, 89157 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+UX Design
+19.09.2025
+Projekt
+910.85
+3643.39
+Beratung
+23.09.2025
+Stunde
+93.27
+186.54
+Gesamtnettowert ohne MwSt.
+3829.93 €
+Future Vision AG
+Ring 22 = Tel: +49 221 247664
+Email: marvin becker@example.com

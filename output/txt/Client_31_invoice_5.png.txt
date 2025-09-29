@@ -1,0 +1,60 @@
+Rechnunc
+Bestellnummer:
+Datum: 31
+UNIVERSITÄT BONN
+Tech Vision UG
+Nina Richter
+Weg 37
+Richter AG
+53119 Bonn
+nina. richter@example com
+Umsatzsteuer-IdNr.
+DE420449548
+Zeichen Nr::
+ZN-336
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 101845
+Telefax:
++49 221 585828
+Lieferantennr.
+L-45190
+Anlieferadresse:
+38 Lieferstraße; 85906 Stadt
+Rechnungsanschrift:
+72 Rechnungsstraße; 58975 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Drohnenaufnahmen
+22.09.2025
+Stunde
+633.59
+1900.76
+Prototype Testing
+22.09.2025
+Projekt
+213.22
+1066.12
+Ul Prototyping
+22.09.2025
+Projekt
+808.27
+3233.09
+E-Mail Marketing
+01.10.2025
+Projekt
+286.72
+573.45
+Gesamtnettowert ohne MwSt.: 6773.42 €
+Tech Vision UG
+Weg 37
+Tel: +49 221 101845
+Email: nina richter@example.com

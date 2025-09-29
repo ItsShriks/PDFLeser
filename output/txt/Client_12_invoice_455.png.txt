@@ -1,0 +1,62 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1455
+Datum: 06.09.2025
+Beta Media AG
+Florian Schmidt
+Hauptstraße 22
+Schmidt GmbH
+04113 Leipzig
+florian.schmidt@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE691665818
+Zeichen Nr:
+ZN-218
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 252740
+Telefax:
++49 221 918081
+Lieferantennr:
+L-85895
+Anlieferadresse:
+33 Lieferstraße; 22321 Stadt
+Rechnungsanschrift:
+85 Rechnungsstraße; 25310 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Photography Session
+04.10.2025
+Stk
+289.43
+1447.17
+Drone Mapping
+26.09.2025
+Projekt
+1692.66
+6770.62
+Server Setup
+15.09.2025
+Projekt
+748.98
+3744.89
+App UI Design
+26.09.2025
+Projekt
+1460.03
+2920.06
+Gesamtnettowert ohne MwSt.
+14882.74 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf.

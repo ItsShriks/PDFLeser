@@ -1,0 +1,40 @@
+früh
+Rechnung
+Bestellnummer: INV-1205
+Datum: 17.08.2025
+Firma: Crcative Solutions GmbH
+Adresse: Bahnhofstraße 17
+PLZ
+Stadt: 50668 Köln
+Kunde: Mia Weber
+Kontakt: Weber AG
+Email: mia weber@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE397114998
+Zeichen Nr:: ZN-631
+Bearbeiter: Herr Müller
+Telefon: +49 221 130134
+Telefax: +49 221 663190
+Lieferantennr: L-35156
+Anlieferadresse: 85 Lieferstraße;, 90000 Stadt
+Rechnungsanschrift: 43 Rechnungsstraße; 25063 Stadt
+Lieferbedingung: Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+UX Research
+28.09.2025
+Projekt
+1010.05
+5050.23
+Photography Session
+21.09.2025
+Stk
+382.88
+1914.42
+Gesamtnettowert ohne MwSt.
+6964.65 €
+Menge

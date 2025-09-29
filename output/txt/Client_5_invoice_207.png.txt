@@ -1,0 +1,41 @@
+{
+Rechnung
+Bestellnummer: INV-1207
+Datum: 13.09.2025
+Firma: Beta Consulting AG
+Adresse: Hauptstraße 18
+PLZ
+Stadt: 10178 Berlin
+Kunde: Fabian Bauer
+Kontakt: Baucr GmbH
+Email: fabian bauer@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE712408077
+Zeichen Nr:: ZN-375
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 348143
+Telefax: +49 221 873403
+Lieferantennr: L-38923
+Anlieferadresse: 65 Lieferstraße;, 47620 Stadt
+Rechnungsanschrift: 33 Rechnungsstraße; 94097 Stadt
+Lieferbedingung: DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Media Kampagne
+20.09.2025
+Projekt
+582.27
+1746.81
+UX Consultation
+18.09.2025
+Stunde
+198.05
+198.,05
+Gesamtnettowert ohne MwSt.
+1944.86 €
+KKÖLN
+Menge

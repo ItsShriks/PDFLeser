@@ -1,0 +1,62 @@
+Kunde:
+Miriam Richter
+Richter AG
+miriam richter@example com
+Creative Tech GmbH
+Bahnhofstraße 12
+53120 Bonn
+Bestellnummer:
+INBsfbgyn%atum: 31.08.2025
+Umsatzsteuer-IdNr.
+DE827785612
+Zeichen Nr.
+ZN-131
+Bearbeiter
+Herr Meier
+Telefon
++49 221 603373
+Telefax
++49 221 752574
+Lieferantennr
+L-23631
+Anlieferadresse
+28 Lieferstraße, 88490 Stadt
+Rechnungsanschrift
+Rechnungsstraße; 47670 Stadt
+Lieferbedingung
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Drone Mapping
+19.09.2025
+Projekt
+1240.35
+6201.75
+Hosting
+Monate)
+28.09.2025
+Pauschal
+52.77
+52.77
+Server Setup
+02.10.2025
+Projekt
+600.36
+3001.81
+Data Reporting
+30.09.2025
+Projekt
+326.82
+326.82
+Gesamtnettowert ohne MwSt.
+9583.15 €
+Creative Tech GmbH
+Bahnhofstraße 12 = Tel: +49 221 603373
+Email: miriam richter@example.com
+(GuRs 

@@ -1,0 +1,60 @@
+Rechnuna
+2
+nmers
+um:
+2{a SCu
+Vision Media AG
+Nina Richter
+Weg 44
+Richter AG
+40216 Düsseldorf
+nina.richter@example.com
+Umsatzsteuer-IdNr.
+DE143757890
+Zeichen Nr::
+ZN-744
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 832633
+Telefax:
++49 221 326821
+Lieferantennr::
+L-92540
+Anlieferadresse:
+67 Lieferstraße; 60233 Stadt
+Rechnungsanschrift:
+47 Rechnungsstraße; 98653 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Drohnenaufnahmen
+23.09.2025
+Stunde
+396.09
+1188.28
+Logo Erstellung
+01.10.2025
+Stk
+168.75
+506.24
+UX Consultation
+24.09.2025
+Stunde
+287.66
+862.99
+SEO Optimierung
+27.09.2025
+Stk
+153.92
+461.75
+Gesamtnettowert ohne MwSt.: 3019.26 €
+Vision Media AG
+Weg 44 - Tel: +49 221 832633 _
+Email: nina richter@example.com

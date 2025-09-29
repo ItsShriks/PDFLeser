@@ -1,0 +1,56 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1321
+Datum: 20.08.2025
+Delta Solutions GmbH
+Jonas Becker
+Bahnhofstraße 81
+Becker GmbH
+53117 Bonn
+jonas becker2@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE161302614
+Zeichen Nr.
+ZN-303
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 652598
+Telefax:
++49 221 521893
+Lieferantennr:
+L-83232
+Anlieferadresse:
+86 Lieferstraße, 86216 Stadt
+Rechnungsanschrift:
+83 Rechnungsstraße, 95350 Stadt
+Lieferbedingung:
+DDP
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Drone Mapping
+01.10.2025
+Projekt
+1048.64
+3145.91
+Corporate Identity
+30.09.2025
+Projekt
+605.34
+3026.71
+Video Editing
+15.09.2025
+Projekt
+291.75
+1167.02
+Gesamtnettowert ohne MwSt
+7339.64 €
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

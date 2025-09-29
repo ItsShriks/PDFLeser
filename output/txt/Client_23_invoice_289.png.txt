@@ -1,0 +1,61 @@
+Kunde:
+Falecöder
+'Kohanna Koch
+johanna koch@example.com
+Delta Vision GmbH
+Bahnhofstraße 65
+50676 Köln
+Bestellnummer:
+INBefbggn%atum: 03.09.2025
+Umsatzsteuer-IdNr.
+DE331544338
+Zeichen Nr.
+ZN-335
+Bearbeiter
+Herr Meier
+Telefon
++49 221 285414
+Telefax
++49 221 982390
+Lieferantennr
+L-24931
+Anlieferadresse
+43 Lieferstraße, 75984 Stadt
+Rechnungsanschrift
+98 Rechnungsstraße, 96479 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Video Production
+17.09.2025
+Projekt
+411.33
+1645.32
+Wartung
+30.09.2025
+Monat
+163.14
+489.43
+Print Design
+01.10.2025
+Stk
+354.62
+709.24
+SEO Optimierung
+28.09.2025
+Stk
+283.72
+567.45
+Gesamtnettowert ohne MwSt.
+3411.44 €
+Delta Vision GmbH
+Bahnhofstraße 65
+Tel: +49 221 285414
+Email: johanna koch@example.com

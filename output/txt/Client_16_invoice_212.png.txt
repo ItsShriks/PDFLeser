@@ -1,0 +1,55 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1212
+Datum: 14.09.2025
+Beta Tech AG
+Nina Richter
+Hauptstraße 60
+Richter AG
+60316 Frankfurt
+nina.richter@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE754498974
+Zeichen Nr.
+ZN-637
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 816795
+Telefax:
++49 221 251463
+Lieferantennr:
+L-33009
+Anlieferadresse:
+13 Lieferstraße; 43744 Stadt
+Rechnungsanschrift:
+30 Rechnungsstraße; 90206 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Content Erstellung
+22.09.2025
+Stk
+69.27
+277.06
+Social Ads Management
+30.09.2025
+Monat
+497.01
+2485.03
+Online Marketing
+22.09.2025
+Stk
+659.30
+2637.20
+Gesamtnettowert ohne MwSt.
+5399.29 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

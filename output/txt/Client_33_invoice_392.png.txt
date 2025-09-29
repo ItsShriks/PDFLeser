@@ -1,0 +1,58 @@
+Pecsnuns
+Jrme'
+3*s SCH
+Future Solutions AG
+Johanna Koch
+Ring 50
+Koch AG
+44143 Dortmund
+johanna koch@example.com
+Umsatzsteuer-IdNr .
+DE957839846
+Zeichen Nr_
+ZN-893
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 670074
+Telefax:
++49 221 420707
+Lieferantennr.-
+L-46975
+Anlieferadresse:
+31 Lieferstraße, 63013 Stadt
+Rechnungsanschrift:
+Rechnungsstraße, 48307 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Beratung
+18.09.2025
+Stunde
+155.10
+775.49
+UX Research
+15.09.2025
+Projekt
+340.34
+1021.03
+IT Support
+17.09.2025
+Monat
+249.19
+996.74
+Data Reporting
+27.09.2025
+Projekt
+677.97
+1355.94
+Gesamtnettowert ohne MwSt. : 4149.20 €
+Future Solutions AG
+Ring 50 = Tel: +49 221 670074
+Email: johanna.koch@example com

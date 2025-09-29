@@ -1,0 +1,60 @@
+Rechnung
+Bestellnummer: INV-1363
+Datum: 24.08.2025
+Next Tech GmbH
+Paul Wagner
+Platz 33
+Wagner GmbH
+80335 München
+paul.wagner@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE527505708
+Zeichen Nr::
+ZN-749
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 405001
+Telefax:
++49 221 912608
+Lieferantennr:
+L-99119
+Anlieferadresse:
+5 Lieferstraße, 63479 Stadt
+Rechnungsanschrift:
+19 Rechnungsstraße; 26693 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Data Reporting
+01.10.2025
+Projekt
+584.86
+1169.72
+UX Design
+01.10.2025
+Projekt
+727.27
+3636.37
+Newsletter Setup
+23.09.2025
+Projekt
+171.36
+514.08
+Online Marketing
+21.09.2025
+Stk
+151.55
+454.66
+Gesamtnettowert ohne MwSt.
+5774.83 €
+(uRs8

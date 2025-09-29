@@ -1,0 +1,29 @@
+Rechn :" 
+Bestellnumme
+#v-ieutsche
+Datunn:
+3.88.
+2elekom
+Delta Vision GmbH
+Jonas Becker
+Bahnhofstraße 65
+Becker GmbH
+50676 Köln
+jonas becker@example.com
+Umsatzsteuer-IdNr: : DE237085582
+Zeichen Nr:: ZN-521
+Bearbeiter: Herr Meier
+Telefon: +49 221 640328
+Telefax: +49 221 222844
+Lieferantennr : L-32747
+Anlieferadresse: 38 Lieferstraße; 80170 Stadt
+Rechnungsanschrift: 21 Rechnungsstraße; 58592
+Stadt
+Lieferbedingung: EXW
+Video Editing 28.09.2025 2 Projekt 745.96 1491.92
+Marketing Setup 02.10.2025 5 Projekt 236.25 1181.27
+Gesamtnettowert ohne MwSt.: 2673.19 €
+Delta Vision GmbH
+Bahnhofstraße 65
+Tel: +49 221 640328
+Email: jonas becker@example. com

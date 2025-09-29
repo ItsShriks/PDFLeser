@@ -1,0 +1,60 @@
+Rechnung
+FC
+Bestellnummer: INV-1249
+Datum: 06.09.2025
+Creative Tech GmbH
+Clara Koch
+Bahnhofstraße 12
+Koch AG
+53120 Bonn
+clara koch@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE531221955
+Zeichen Nr.=
+ZN-215
+Bcarbeiter:
+Schmidt
+Telefon:
++49 221 194694
+Telefax:
++49 221 246265
+Licfcrantennr:
+L-10302
+Anlieferadresse:
+49 Lieferstraße; 33973 Stadt
+Rechnungsanschrift:
+18 Rechnungsstraße; 76460 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+App Entwicklung
+01.10.2025
+Projekt
+973.37
+2920.12
+Social Ads Management
+16.09.2025
+Monat
+549.68
+1099.36
+Corporate Identity
+01.10.2025
+Projekt
+336.24
+1344.95
+Gesamtnettowert ohne MwSt.
+5364.43 €
+Vielen Dank fur Ihren
+Bitte bewahren Sie diese Rechnung für Ihre
+Unterlagen auf.
+ÖLN
+Frau
+Auftrag

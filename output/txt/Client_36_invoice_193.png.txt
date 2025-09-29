@@ -1,0 +1,56 @@
+Bestellnumme
+Rechnne ?v-ieutsche
+atuz
+8.-8.
+2elekom
+Innovate Tech UG
+Marvin Becker
+Hauptstraße
+Becker GmbH
+04107 Leipzig
+marvin becker@example.com
+Umsatzsteuer-IdNr.
+DE623680333
+Zeichen Nr.
+ZN-429
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 744759
+Telefax:
++49 221 177138
+Lieferantennr.
+L-41906
+Anlieferadresse:
+33 Lieferstraße; 49069 Stadt
+Rechnungsanschrift:
+52 Rechnungsstraße; 49170 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Drone Inspection
+19.09.2025
+Projekt
+1753.61
+8768.05
+Marketing Setup
+27.09.2025
+Projekt
+431.46
+2157.28
+SEO Audit
+29.09.2025
+Stk
+103.84
+103.84
+Gesamtnettowert ohne MwSt.: 11029.17 €
+Innovate Tech UG
+Hauptstraße 7
+Tel: +49 221 744759
+Email: marvin becker@example.com

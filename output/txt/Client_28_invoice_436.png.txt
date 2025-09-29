@@ -1,0 +1,54 @@
+Rechnung
+Bestellnummer: INV-1436
+Datum: 27.08.2025
+Rechnung
+Nova Tech UG
+Marvin Becker
+Ring 28
+Becker GmbH
+80336 München
+marvin becker@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr: =
+DE821188699
+Zeichen Nr: 
+ZN-911
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 696184
+Telefax:
++49 221 491933
+Lieferantennr::
+L-56496
+Anlieferadresse:
+94 Lieferstraße, 52151 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße, 42801 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Fotografie
+02.10.2025
+Stk
+340.16
+1700.80
+Domain (1 Jahr)
+25.09.2025
+Jahr
+11.99
+35.97
+Gesamtnettowert ohne MwSt.: 1736.77 €
+Nova Tech UG
+Ring 28 ~
+Tel: +49 221 696184
+Email: marvin becker@example com
+Ic
+KÖLN

@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1186
+Datum: 08.09.2025
+Prime Media GmbH
+Patrick Fischer
+Allee 21
+Fischer GmbH
+04111 Leipzig
+patrick fischer@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE775987956
+Zcichen Nr::
+ZN-261
+Bcarbeiter:
+Frau Schmidt
+Telefon:
++49 221 572075
+Teletax:
++49 221 370937
+Lieferantennr:
+L-64546
+Anlicferadresse:
+96 Lieferstraße, 99378 Stadt
+Rechnungsanschrift:
+26 Rechnungsstraße; 60251 Stadt
+Lieferbedingung:
+Frci Haus
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Grafikdesign
+03.10.2025
+Stk
+330.54
+1652.71
+Hosting
+Monate)
+23.09.2025
+Pauschal
+77.47
+154.93
+Machine Learning Modell
+01.10.2025
+Projekt
+1382.54
+5530.18
+AI
+Integration
+23.09.2025
+Projekt
+1009.55
+5047.77
+Gesamtnettowert ohne MwSt.
+12385.59 €
+Vielen Dank fur Ihre
+Bestellung:
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+(uRs8

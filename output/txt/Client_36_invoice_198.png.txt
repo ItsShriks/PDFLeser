@@ -1,0 +1,63 @@
+Bestellnumme
+Rechn  na
+INV-1=
+%eutsche
+atuz
+0.-8.
+2elekom
+Smart Solutions GmbH
+Benjamin Bauer
+Allee 15
+Bauer GmbH
+50670 Köln
+benjamin bauer@example.com
+Umsatzsteuer-IdNr.
+DE689386106
+Zeichen Nr.
+ZN-537
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 594846
+Telefax:
++49 221 233216
+Lieferantennr.
+L-10741
+Anlieferadresse:
+26 Lieferstraße; 81252 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 36569 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+SEO Audit
+15.09.2025
+Stk
+275.18
+825.54
+UX Research
+30.09.2025
+Projekt
+896.16
+4480.82
+Email Campaign
+15.09.2025
+Projekt
+133.67
+401.00
+Machine Learning Modell
+27.09.2025
+Projekt
+1289.19
+2578.38
+Gesamtnettowert ohne MwSt.: 8285.74 €
+Smart Solutions GmbH
+Allee 15
+Tel: +49 221 594846
+Email: benjamin bauer@example com

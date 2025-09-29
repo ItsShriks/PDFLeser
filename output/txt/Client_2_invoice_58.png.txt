@@ -1,0 +1,45 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1058
+Datum: 05.09.2025
+Firma: Vision IT GmbH
+Adresse: Platz 56
+PLZ / Stadt: 70173 Stuttgart
+Kunde: Isabel Müller
+Kontakt: Müller AG
+Email: isabel mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE948893996
+Zeichen Nr: ZN-663
+Bearbeiter: Herr Meier
+Telefon: +49 221 181851
+Telefax: +49 221 162581
+Lieferantennr: L-93953
+Anlieferadresse: 31 Lieferstraße; 79159 Stadt
+Rechnungsanschrift: 29 Rechnungsstraße; 92081 Stadt
+Lieferbedingung: EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+App UI Design
+20.09.2025
+Projekt
+1036.97
+3110.91
+UX Consultation
+20.09.2025
+Stunde
+257.49
+772.47
+Brand Design
+21.09.2025
+Projekt
+1075.44
+1075.44
+Gesamtnettowert ohne MwSt.
+4958.82 €

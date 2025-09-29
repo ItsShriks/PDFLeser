@@ -1,0 +1,65 @@
+Rechnung
+früh
+Bestellnummer: INV-1043
+Datum: 26.08.2025
+Beta Consulting AG
+Sophia Schneider
+Hauptstraße 18
+Schneider AG
+10178 Berlin
+sophia.schneider2 @example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE993279139
+Zeichen Nr.
+ZN-616
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 795353
+Telefax:
++49 221 559502
+Lieferantennr:
+L-89563
+Anlieferadresse:
+Lieferstraße, 66547 Stadt
+Rechnungsanschrift:
+55 Rechnungsstraße; 41837 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+23.09.2025
+Stk
+236.21
+1181.03
+Social Media Kampagne
+21.09.2025
+Projekt
+347.95
+347.95
+IT Wartung
+19.09.2025
+Monat
+374.61
+1873.05
+Online Marketing
+04.10.2025
+Stk
+548.00
+2740.02
+Gesamtnettowert ohne MwSt.
+6142.05 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie
+Rechnung für Ihre Unterlagen
+diese
+auf

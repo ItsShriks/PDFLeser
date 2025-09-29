@@ -1,0 +1,60 @@
+Rechnung
+Bestellnummer: INV-1170
+Datum: 11.09.2025
+Alpha Tech GmbH
+Clara Koch
+Hauptstraße 12
+Koch AG
+10117 Berlin
+clara koch@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE662426589
+Zeichen Nr:
+ZN-539
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 131667
+Telefax:
++49 221 578919
+Lieferantennr:
+L-68528
+Anlieferadresse:
+31 Lieferstraße, 31368 Stadt
+Rechnungsanschrift:
+70 Rechnungsstraße, 60399 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Drone Mapping
+28.09.2025
+Projekt
+1909.04
+1909.04
+Analytics Report
+18.09.2025
+Projekt
+505.95
+2529.74
+Server Einrichtung
+03.10.2025
+Projekt
+653.46
+3267.30
+Video Production
+27.09.2025
+Projekt
+710.27
+2130.81
+Gesamtnettowert ohne MwSt.
+9836.89 €
+(uRs8

@@ -1,0 +1,65 @@
+Kunde:
+Lea Weber
+Weber AG
+lea.weber@example com
+Beta Consulting AG
+Hauptstraße 18
+10178 Berlin
+Bestellnummer:
+INBefhggn$atum:
+25.08.2025
+Umsatzsteuer-IdNr.
+DE510123915
+Zeichen
+Nr.
+ZN-718
+Bearbeiter
+Herr Meier
+Telefon
++49 221 459693
+Telefax
++49 221 793049
+Lieferantennr.
+L-47980
+Anlieferadresse
+40 Lieferstraße, 71096 Stadt
+Rechnungsanschrift
+Rechnungsstraße 18050 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Webseitengestaltung
+30.09.2025
+Stk
+370.69
+1482.75
+Analytics Report
+26.09.2025
+Projekt
+653.11
+653.11
+UX Research
+21.09.2025
+Projekt
+979.98
+1959.96
+Corporate Identity
+03.10.2025
+Projekt
+1945.63
+7782.51
+Gesamtnettowert ohne MwSt
+11878.33 €
+Beta Consulting AG
+Hauptstraße 18
+Tel: +49 221 459693
+Email: lea.weber@example. com
+Grer)
+@a

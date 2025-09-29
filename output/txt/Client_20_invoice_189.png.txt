@@ -1,0 +1,57 @@
+früh
+Rechnung
+Bestellnummer: INV-1189
+Datum: 25.08.2025
+Alpha Media GmbH
+Laura Müller
+Platz 3
+Müller AG
+80333 München
+laura.
+mueller@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE426463439
+Zcichen Nr::
+ZN-519
+Bcarbeiter:
+Herr Müller
+Telefon:
++49 221 823319
+Teletax:
++49 221 625856
+Lieferantennr:
+L-64843
+Anlicferadresse:
+32 Lieferstraße, 12775 Stadt
+Rechnungsanschrift:
+72 Rechnungsstraße; 54090 Stadt
+Lieferbedingung:
+Frci Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+AI Modell Training
+29.09.2025
+Projekt
+2263.67
+6791.01
+Drone Mapping
+16.09.2025
+Projekt
+1952.87
+1952.87
+Product Photography
+26.09.2025
+Stk
+368.33
+736.66
+Gesamtnettowert ohne MwSt.
+9480.54 €
+Viclen Dank für Ihre Bestcllung
+Bitte bewahren Sic dicsc
+Rechnung sorgfältig auf.

@@ -4,11 +4,11 @@ from ultralytics import YOLO
 def main():
     parser = argparse.ArgumentParser(description="YOLOv11 Inference Script", formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     parser.add_argument(
-        '--model', type=str, default='output/runs/detect/template_v1116/weights/best.pb',
+        '--model', type=str, default='/Users/shrikar/Padh_Lo/output/runs/detect/template_v1/weights/best.pt',
         help="Path to trained YOLO model weights (.pt/.pb)"
     )
     parser.add_argument(
-        '--image', type=str, default='dataset/images/train/Client_1_invoice_461.png',
+        '--image', type=str, default='dataset/navy-invoice-template-centered-en.jpg',
         help="Path to input image for inference"
     )
     parser.add_argument(

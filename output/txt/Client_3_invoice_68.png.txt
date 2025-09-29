@@ -1,0 +1,51 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1068
+Datum: 10.09.2025
+Firma: Next Consulting GmbH
+Adresse: Platz 7
+PLZ
+Stadt: 70179 Stuttgart
+Kunde: Eva Müller
+Kontakt: Müller AG
+Email: eva.mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE271712804
+Zeichen Nr : ZN-219
+Bearbeiter: Herr Müller
+Telefon: +49 221 541171
+Telefax: +49 221 562638
+Lieferantennr: L-76606
+Anlieferadresse: 10 Lieferstraße, 69641 Stadt
+Rechnungsanschrift: 72 Rechnungsstraße, 90791 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Data Reporting
+24.09.2025
+Projekt
+247.06
+1235.31
+SEO Audit
+28.09.2025
+Stk
+301.18
+602.37
+Video Editing
+01.10.2025
+Projekt
+369.17
+369.17
+Drone Mapping
+20.09.2025
+Projekt
+1658.08
+4974.24
+Gesamtnettowert ohne MwSt
+7181.09 €

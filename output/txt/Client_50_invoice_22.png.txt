@@ -1,0 +1,62 @@
+Deutsche_
+Bestellnummer:
+2
+Telekom Rechnung
+Datum: 2148.2025
+Smart Solutions GmbH
+Anna Beispiel
+Allce 15
+Beispiel GmbH
+50670 Köln
+anna
+@beispiel.de
+Umsatzsteuer-IdNr::
+DE513228310
+Zeichen Nr::
+ZN-471
+Bearbeiter:
+Herr Mcicr
+Telefon:
++49 221 223310
+Telefax:
+449 221 765601
+Lieferantennr: =
+L-96713
+Anlieferadresse:
+18 Lieferstraße, 22035 Stadt
+Rechnungsanschrift:
+29 Rechnungsstraße, 17360 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Content Management
+24.09.2025
+Monat
+448.95
+897.91
+Machine Lcarning Modell
+28.09.2025
+Projckt
+744.28
+744.28
+Hosting (3 Monate)
+24.09.2025
+Pauschal
+87.56
+175.11
+Cloud Hosting
+26.09.2025
+Monat
+224.89
+449.77
+Gesamtnettowert ohne MwSt.: 2267.07 €
+Smart Solutions GmbH
+Allce 15
+Tel: +49 221 223310
+Email: anna@beispicl.de

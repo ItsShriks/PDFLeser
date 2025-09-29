@@ -1,0 +1,56 @@
+früh
+Rechnung
+Bestellnummer: INV-1125
+Datum: 05.09.2025
+Delta Solutions GmbH
+Marc Schmidt
+Bahnhofstraße 81
+Schmidt GmbH
+53117 Bonn
+marc schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE504407536
+Zeichen Nr::
+ZN-138
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 658928
+Telefax:
++49 221 876311
+Lieferantennr:
+L-66740
+Anlieferadresse:
+29 Lieferstraße; 46116 Stadt
+Rechnungsanschrift:
+69 Rechnungsstraße; 65213 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Beratung
+23.09.2025
+Stunde
+213.60
+427.19
+Server Setup
+21.09.2025
+Projekt
+1394.27
+4182.82
+Webseitengestaltung
+17.09.2025
+Stk
+367.10
+367.10
+Gesamtnettowert ohne MwSt.
+4977.11 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese
+Rechnung sorgfältig auf.

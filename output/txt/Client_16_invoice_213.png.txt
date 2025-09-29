@@ -1,0 +1,55 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1213
+Datum: 20.08.2025
+Alpha Consulting GmbH
+Leon Bauer
+Platz 27
+Bauer GmbH
+70176 Stuttgart
+leon.bauer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE465679748
+Zeichen Nr.
+ZN-919
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 594930
+Telefax:
++49 221 793031
+Lieferantennr:
+L-65766
+Anlieferadresse:
+15 Lieferstraße; 35678 Stadt
+Rechnungsanschrift:
+73 Rechnungsstraße; 52819 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Product Photography
+20.09.2025
+Stk
+228.21
+912.83
+Explainer Video
+21.09.2025
+Projekt
+466.07
+1398.20
+Grafikdesign
+02.10.2025
+Stk
+171.77
+687.07
+Gesamtnettowert ohne MwSt.
+2998.10 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

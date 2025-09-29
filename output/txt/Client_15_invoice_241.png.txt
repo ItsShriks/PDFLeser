@@ -1,0 +1,53 @@
+Rechnung
+[jajjpeod2z
+Bestellnummer: INV-1241
+Datum: 29.08.2025
+Delta Solutions GmbH
+Tobias Schmidt
+Bahnhofstraße 81
+Schmidt GmbH
+53117 Bonn
+tobias schmidt@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE530140303
+Zeichen Nr.=
+ZN-523
+Bcarbeiter:
+Herr Müller
+Telefon:
++49 221 700157
+Telefax:
++49 221 395020
+Licfcrantennr:
+L-63007
+Anlieferadresse:
+82 Lieferstraße; 85777 Stadt
+Rechnungsanschrift:
+26 Rechnungsstraße; 24171 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Ads Management
+25.09.2025
+Monat
+605.59
+3027.96
+Datenanalyse
+24.09.2025
+Projekt
+824.08
+824,.08
+Gesamtnettowert ohne MwSt.
+3852.04 €
+Vielen Dank fur Ihren
+Bitte bewahren Sie diese Rechnung für Ihre
+Unterlagen auf.
+Auftrag

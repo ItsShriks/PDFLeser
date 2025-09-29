@@ -1,0 +1,61 @@
+P
+INV-1472
+aium: 05.09.2025
+Alpha Tech GmbH
+Marie Weber
+Hauptstraße 12
+Weber AG
+10117 Berlin
+marie.weber@example.com
+Umsatzsteuer-IdNr::
+DE627558442
+Zeichen Nr::
+ZN-913
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 645626
+Telefax:
++49 221 387548
+Lieferantennr:
+L-79683
+Anlieferadresse:
+10 Lieferstraße, 14292 Stadt
+Rechnungsanschrift:
+41 Rechnungsstraße; 67080 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Al Modell Training
+16.09.2025
+Projekt
+2495.28
+12476.40
+Webseitengestaltung
+18.09.2025
+Stk
+456.71
+2283.53
+UX Research
+23.09.2025
+Projekt
+491.30
+2456.48
+Social Ads Management
+18.09.2025
+Monat
+229.85
+229.85
+Gesamtnettowert ohne MwSt.: 17446.26 €
+Alpha Tech GmbH
+Hauptstraße 12 - Tel: +49 221 645626
+Email: marie.weber@example. com
+Psphnung
+Lammer:
+Frau

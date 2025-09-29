@@ -1,0 +1,58 @@
+Rechnung
+um
+ner;eä-Ia7esche universität
+Dati
+m:
+d7o8.2025und
+Vision Media AG
+Lukas Schmidt
+Weg 44
+Schmidt GmbH
+40216 Düsseldorf
+lukas. schmidt@example.com
+Umsatzsteuer-IdNr::
+DE787428132
+Zeichen Nr::
+ZN-998
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 252141
+Telefax:
++49 221 941985
+Lieferantennr:
+L-96181
+Anlieferadresse:
+25 Lieferstraße, 26286 Stadt
+Rechnungsanschrift:
+42 Rechnungsstraße; 12417 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+System Support
+22.09.2025
+Monat
+472.70
+1890.82
+Photography Session
+19.09.2025
+Stk
+265.08
+265.08
+Grafikdesign
+23.09.2025
+Stk
+352.67
+1763.37
+Gesamtnettowert ohne MwSt.: 3919.27 €
+Vision Media AG
+Weg 44
+Tel: +49 221 252141
+Email: lukas.schmidt@exampl
+com

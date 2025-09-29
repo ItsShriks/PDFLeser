@@ -1,0 +1,51 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1202
+Datum: 02.09.2025
+Firma: Crcative Tech GmbH
+Adresse: Bahnhofstraße 12
+PLZ
+Stadt: 53120 Bonn
+Kunde: Sebastian Wagner
+Kontakt:
+Wagner GmbH
+Email: sebastian.wagner@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE419935263
+Zeichen Nr:: ZN-855
+Bearbeiter: Herr Meier
+Telefon: +49 221 551380
+Telefax: +49 221 146313
+Lieferantennr: L-71773
+Anlieferadresse: 89 Lieferstraße; 96198 Stadt
+Rechnungsanschrift: 95 Rechnungsstraße; 80437 Stadt
+Lieferbedingung: Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+App UI Design
+16.09.2025
+Projekt
+1398.39
+6991.96
+Cloud Hosting
+22.09.2025
+Monat
+56.76
+170.28
+Beratung
+04.10.2025
+Stunde
+71.02
+213.07
+Drone Inspection
+02.10.2025
+Projekt
+1688.37
+3376.74
+Gesamtnettowert ohne MwSt
+10752.05 €
+Menge

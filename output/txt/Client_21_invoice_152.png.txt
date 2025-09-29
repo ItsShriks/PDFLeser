@@ -1,0 +1,63 @@
+unde:
+BOSCH
+m Fischer
+ischer GmbH
+tim fischer@example.com
+Prime Media GmbH
+Allee 21
+04111 Leipzig
+Bestellnummer:
+IReqBu Batum: 
+31.08.2025
+Umsatzsteuer-IdNr.
+DE988752968
+Zeichen Nr.
+ZN-515
+Bearbeiter
+Frau Schmidt
+Telefon
++49 221 550581
+Telefax
++49 221 625238
+Lieferantennr.
+L-68044
+Anlieferadresse
+68 Lieferstraße; 55083 Stadt
+Rechnungsanschrift
+Rechnungsstraße, 54473 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+IT Wartung
+18.09.2025
+Monat
+346.03
+692.05
+Photography Session
+19.09.2025
+Stk
+121.99
+365.97
+Print Design
+04.10.2025
+Stk
+267.98
+1071.92
+Datenanalyse
+27.09.2025
+Projekt
+645.57
+2582.29
+Gesamtnettowert ohne MwSt.
+4712.23 €
+Prime Media GmbH
+Allee 21
+Tel: +49 221 550581
+Email: tim fischer@example com

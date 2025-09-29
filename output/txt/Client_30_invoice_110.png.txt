@@ -1,0 +1,62 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1110
+dortmund
+Datum: 21.08.2025
+Rechnung
+Smart Solutions GmbH
+Lea Weber
+Allee 15
+Weber AG
+50670 Köln
+lea.weber@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr::
+DE934542945
+Zeichen
+ZN-242
+Bearbeiter:
+Herr Müller
+Tclefon:
+449 221 390636
+Telefax:
++49 221 214798
+Lieferantennr.
+L-68605
+Anlicferadresse:
+57 Lieferstraße, 68536 Stadt
+Rechnungsanschrift:
+86 Rechnungsstraße, 14740 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Vidco
+Editing
+03.10.2025
+Projekt
+724.30
+1448.60
+Drone Inspection
+03.10.2025
+Projekt
+1265.27
+6326.37
+Marketing Setup
+19.09.2025
+Projekt
+439.51
+1758.02
+Gesamtnettowert ohne MwSt.: 9532.99 €
+Smart Solutions GmbH
+Allcc 15 _
+Tel: +49 221 390636
+Email: lca weber@example com
+Nr:

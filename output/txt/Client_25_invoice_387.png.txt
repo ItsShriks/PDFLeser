@@ -1,0 +1,60 @@
+Deutsche
+Kunde:
+F
+Peter Kunde
+Kunde AG
+Telekom
+peter@kunde.de
+Smart Vision GmbH
+Allee 44
+10119 Berlin
+Bestellnummer:
+IMvggungatum:
+21.08.2025
+Umsatzsteucr-IdNr:
+DE321041136
+Zeichen Nr.
+ZN-123
+Bearbeiter
+Herr Müller
+Telefon
++49 221 779694
+Telefax
++49 221 446895
+Lieferantennr:
+L-62121
+Anlieferadresse
+Lieferstraße; 92885 Stadt
+Rechnungsanschrift
+64 Rechnungsstraße; 63020 Stadt
+Lieferbedingung
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Drohnenaufnahmen
+01.10.2025
+Stunde
+544.41
+2722.05
+Explaincr Vidco
+28.09.2025
+Projekt
+317.26
+317.26
+App Entwicklung
+18.09.2025
+Projekt
+542.05
+2168.20
+Gesamtnettowert ohne MwSt.
+5207.51 €
+Smart Vision GmbH
+Allee 44
+Tel: +49 221 779694
+Email: peter@kunde de
+Menge

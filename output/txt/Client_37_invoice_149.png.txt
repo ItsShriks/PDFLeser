@@ -1,0 +1,50 @@
+Rohmeng
+amer: INV-1149
+lum: 15.08.2025
+Vision Solutions AG
+Mia Weber
+Weg 24
+Weber AG
+53115 Bonn
+mia.weber@example.com
+Umsatzsteuer-IdNr.
+DE430396962
+Zeichen Nr::
+ZN-875
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 643462
+Telefax:
++49 221 705844
+Lieferantennr::
+L-35854
+Anlieferadresse:
+47 Lieferstraße; 67140 Stadt
+Rechnungsanschrift:
+17 Rechnungsstraße; 66390 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Drone Inspection
+27.09.2025
+Projekt
+1278.23
+6391.14
+Webseitengestaltung
+26.09.2025
+Stk
+210.66
+842.64
+Gesamtnettowert ohne MwSt.: 7233.78 €
+Vision Solutions AG
+24 = Tel: +49 221 643462
+Email: mia. weber@example com
+wcis
+Weg

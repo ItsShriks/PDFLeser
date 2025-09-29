@@ -1,0 +1,58 @@
+Rechnung
+Bestellnummer: INV-1433
+Datum: 25.08.2025
+Rechnung
+Meine Firma GmbH
+Felix Fischer
+Musterstraße 1
+Fischer GmbH
+12345 Musterstadt
+felix fischer@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE278729930
+Zeichen Nr: 
+ZN-324
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 444258
+Telefax:
++49 221 672099
+Lieferantennr::
+L-72969
+Anlieferadresse:
+2 Lieferstraße; 89714 Stadt
+Rechnungsanschrift:
+12 Rechnungsstraße, 78296 Stadt
+Lieferbedingung
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+SEO Audit
+30.09.2025
+Stk
+342.56
+1712.79
+Content Erstellung
+02.10.2025
+Stk
+235.30
+941.19
+System Support
+02.10.2025
+Monat
+438.01
+438.01
+Gesamtnettowert ohne MwSt. : 3091.99 €
+Meine Firma GmbH
+Musterstraße 1 - Tel: +49 221 444258
+Email: felix fischer@example com
+Ic
+KÖLN

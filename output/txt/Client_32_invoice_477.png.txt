@@ -1,0 +1,54 @@
+früh
+2025
+Design & Co
+Marie Weber
+Kreativstraße 9
+Weber AG
+10115 Hamburg
+marie.weber@example.com
+Umsatzsteuer-IdNr::
+DE355878556
+Zeichen Nr::
+ZN-672
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 959876
+Telefax:
++49 221 680872
+Lieferantennr:
+L-46690
+Anlieferadresse:
+Lieferstraße, 56055 Stadt
+Rechnungsanschrift:
+33 Rechnungsstraße; 43387 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Ul Prototyping
+27.09.2025
+Projekt
+651.71
+3258.54
+Grafikdesign
+30.09.2025
+Stk
+289.53
+289.53
+Product Photography
+18.09.2025
+Stk
+146.44
+439.33
+Gesamtnettowert ohne MwSt.: 3987.40 €
+Design & Co
+Kreativstraße 9
+Tel: +49 221 959876
+Email: marie.weber@example com
+Frau

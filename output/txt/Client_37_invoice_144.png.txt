@@ -1,0 +1,57 @@
+Rech
+In
+Beste
+m: 0 ~
+{Jjajfzcod2z
+Prime Vision GmbH
+Sarah Weber
+Allee 90
+Weber AG
+60313 Frankfurt
+sarah.weber@example.com
+Umsatzsteuer-IdNr.
+DE362618532
+Zeichen Nr::
+ZN-911
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 726006
+Telefax:
++49 221 794023
+Lieferantennr::
+L-13332
+Anlieferadresse:
+63 Lieferstraße; 48538 Stadt
+Rechnungsanschrift:
+35 Rechnungsstraße; 77874 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Support
+24.09.2025
+Monat
+136.17
+680.85
+Print Design
+18.09.2025
+Stk
+389.51
+389.51
+Social Ads Management
+20.09.2025
+Monat
+482.95
+2414.75
+Gesamtnettowert ohne MwSt.: 3485.11 €
+Prime Vision GmbH
+Allee 90
+Tel: +49 221 726006
+Email: sarah.weber@example.com
+Frau

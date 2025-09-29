@@ -1,0 +1,59 @@
+Rechnung
+FC
+Bestellnummer: INV-1048
+Datum: 09.09.2025
+Alpha Tech GmbH
+Maximilian Wagner
+Hauptstraße 12
+Wagner GmbH
+10117 Berlin
+maximilian.wagner@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE669555292
+Zeichen Nr.
+ZN-932
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 762006
+Telefax:
++49 221 784637
+Lieferantennr:
+L-96499
+Anlieferadresse:
+59 Lieferstraße; 50332 Stadt
+Rechnungsanschrift:
+12 Rechnungsstraße; 54450 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Ul Prototyping
+15.09.2025
+Projekt
+515.15
+515.15
+Social Media Kampagne
+21.09.2025
+Projekt
+1436.96
+5747.83
+SEO Optimierung
+03.10.2025
+Stk
+230.67
+1153.34
+Gesamtnettowert ohne MwSt.
+7416.32 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+KÖLN
+auf

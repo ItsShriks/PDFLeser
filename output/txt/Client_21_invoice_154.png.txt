@@ -1,0 +1,63 @@
+Kunde:
+Florian Schmidt
+Schmidt GmbH
+UNIVERSITÄT BONN~
+florian schmidt@example com
+Delta Tech GmbH
+Bahnhofstraße 33
+40210 Düsseldorf
+Bestellnummer:
+18qh84 Batum:
+11.09.2025
+Umsatzsteuer-IdNr.
+DE481503656
+Zeichen Nr.
+ZN-574
+Bearbeiter
+Herr Meier
+Telefon
++49 221 330742
+Telefax
++49 221 883819
+Lieferantennr.
+L-84139
+Anlieferadresse
+83 Lieferstraße; 30777 Stadt
+Rechnungsanschrift
+11 Rechnungsstraße; 64071 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Media Kampagne
+18.09.2025
+Projekt
+285.55
+1427.77
+Marketing Setup
+20.09.2025
+Projekt
+256.69
+770.08
+Drone Mapping
+15.09.2025
+Projekt
+1157.46
+3472.38
+Integration
+02.10.2025
+Projekt
+2486.64
+9946.56
+Gesamtnettowert ohne MwSt.
+15616.79 €
+Delta Tech GmbH
+Bahnhofstraße 33
+Tel: +49 221 330742
+Email: florian schmidt@example com

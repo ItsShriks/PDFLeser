@@ -1,0 +1,53 @@
+tu
+technische universktdecker
+Becker GmbH
+dortmund
+jonas becker@example.com
+Alpha Tech GmbH
+Hauptstraße 12
+10117 Berlin
+Bestellnummer:
+1Meq'94 %atum:
+19.08.2025
+Umsatzsteuer-IdNr:
+DE247044727
+Zeichen Nr.
+ZN-907
+Bearbeiter
+Herr Meier
+Telefon
++49 221 871324
+Telefax
++49 221 234454
+Lieferantennr:
+L-83558
+Anlieferadresse
+68 Lieferstraße; 77296 Stadt
+Rechnungsanschrift
+97 Rechnungsstraße, 92507 Stadt
+Lieferbedingung
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Photography Session
+02.10.2025
+Stk
+221.25
+221.25
+Corporate Identity
+30.09.2025
+Projekt
+810.49
+3241.95
+Gesamtnettowert ohne MwSt.
+3463.20 €
+Alpha Tech GmbH
+Hauptstraße 12
+Tel: +49 221 871324
+Email: jonas becker@example com

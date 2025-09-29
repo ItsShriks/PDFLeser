@@ -1,0 +1,56 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1139
+Datum: 09.09.2025
+Firma: Vision Solutions AG
+Adresse: Weg 24
+PLZ
+Stadt: 53115 Bonn
+Kunde: Sina Müller
+Kontakt: Müller AG
+Email: sina.mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE710213686
+Zeichen Nr .: ZN-258
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 344730
+Telefax: +49 221 750765
+Lieferantennr: L-68074
+Anlieferadresse: 50 Lieferstraße, 81528 Stadt
+Rechnungsanschrift: 15 Rechnungsstraße, 74502 Stadt
+Lieferbedingung: DDP
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Content
+19.09.2025
+Monat
+660.43
+1320.87
+Management
+Beratung
+30.09.2025
+Stunde
+59.12
+177.37
+Marketing
+20.09.2025
+Projekt
+545.83
+2729.14
+Setup
+Server Setup
+20.09.2025
+Projekt
+1126.79
+5633.93
+Gesamtnettowert ohne MwSt.
+9861.31 €

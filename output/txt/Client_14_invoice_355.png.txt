@@ -1,0 +1,54 @@
+Rechnung
+FC
+Bestellnummer: INV-1355
+Datum: 08.09.2025
+Meine Firma GmbH
+Sebastian Wagner
+Musterstraße 1
+Wagner GmbH
+12345 Musterstadt
+sebastian.wagner@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE231047658
+Zeichen Nr:
+ZN-553
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 765129
+Telefax:
++49 221 487206
+Lieferantennr:
+L-77729
+Anlieferadresse:
+94 Lieferstraße, 70388 Stadt
+Rechnungsanschrift:
+62 Rechnungsstraße, 17145 Stadt
+Lieferbedingung
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Content
+19.09.2025
+Monat
+330.38
+1651.88
+Management
+UX Consultation
+02.10.2025
+Stunde
+294.30
+588.60
+Gesamtnettowert ohne MwSt.
+2240.48 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+ÖLN

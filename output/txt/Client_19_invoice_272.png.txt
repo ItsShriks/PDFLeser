@@ -1,0 +1,60 @@
+Falwcöder
+Rechnung
+Bestellnummer: INV-1272
+Datum: 07.09.2025
+Innovate Tech UG
+Fabian Bauer
+Hauptstraße 7
+Bauer GmbH
+04107 Leipzig
+fabian bauer@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE919654877
+Zeichen Nr:
+ZN-870
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 549308
+Telefax:
++49 221 296297
+Lieferantennr:
+L-69478
+Anlieferadresse:
+80 Lieferstraße, 81560 Stadt
+Rechnungsanschrift:
+82 Rechnungsstraße, 22038 Stadt
+Lieferbedingung
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+System Support
+25.09.2025
+Monat
+249.70
+749.09
+Drohnenaufnahmen
+26.09.2025
+Stunde
+505.96
+505.96
+Beratung
+19.09.2025
+Stunde
+227.16
+1135.82
+Content Erstellung
+29.09.2025
+Stk
+143.06
+143.06
+Gesamtnettowert ohne MwSt.
+2533.93 €
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfältig
+auf.

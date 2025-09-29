@@ -1,0 +1,63 @@
+Bestellnummer:
+tU tchniscbe univer Rechnung
+INVat37s
+dortmund
+29.08.2025
+Future Vision AG
+Marie Weber
+Ring 22
+Weber AG
+44135 Dortmund
+marie weber@example com
+Umsatzsteuer-IdNr.=
+DE525216604
+Zeichen Nr :
+ZN-336
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 925715
+Telefax:
++49 221 674752
+Lieferantennr.:
+L-28823
+Anlieferadresse:
+Lieferstraße, 83533 Stadt
+Rechnungsanschrift:
+90 Rechnungsstraße, 19241 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Social Media Kampagne
+02.10.2025
+Projekt
+1077.01
+3231.02
+Analytics Report
+01.10.2025
+Projekt
+478.54
+2392.68
+Beratung
+02.10.2025
+Stunde
+139.68
+419.05
+Drone Inspection
+26.09.2025
+Projekt
+986.43
+4932.13
+Gesamtnettowert ohne MwSt.: 10974.88 €
+Future Vision AG
+22
+Tel: +49 221 925715
+Email
+marie.weber@example. com
+Ring

@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1457
+Datum: 08.09.2025
+UNIVERSITÄT BONN
+Smart Vision GmbH
+Jonas Becker
+Allee 44
+Becker GmbH
+10119 Berlin
+jonas becker@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE781978700
+Zeichen Nr:
+ZN-689
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 817834
+Telefax:
++49 221 561696
+Lieferantennr:
+L-78536
+Anlieferadresse:
+90 Lieferstraße; 58297 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße; 24355 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Brand Design
+23.09.2025
+Projekt
+1690.39
+5071.17
+Newsletter Setup
+30.09.2025
+Projekt
+254.40
+1272.01
+Prototype Design
+26.09.2025
+Projekt
+207.94
+415.89
+Email Campaign
+26.09.2025
+Projekt
+621.97
+1865.92
+Gesamtnettowert ohne MwSt.
+8624.99 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf.

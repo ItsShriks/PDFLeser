@@ -1,0 +1,54 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1018
+Datum: 13.09.2025
+Rechnung
+Prime Vision GmbH
+Max Mustermann
+Allee 90
+Musterfirma AG
+60313 Frankfurt
+max@muster de
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE902877703
+Zeichen Nr.
+ZN-502
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 975390
+Telefax:
++49 221 755832
+Lieferantennr:
+L-12714
+Anlieferadresse:
+99 Lieferstraße, 76655 Stadt
+Rechnungsanschrift:
+89 Rechnungsstraße; 57129 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Wartung
+28.09.2025
+Monat
+288.70
+577.41
+Product Photography
+25.09.2025
+Stk
+308.38
+1541.90
+Gesamtnettowert ohne MwSt : 2119.31 €
+Prime Vision GmbH
+90
+Tel: +49 221 975390
+Email: max@muster;de
+Allee

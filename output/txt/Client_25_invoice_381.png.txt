@@ -1,0 +1,53 @@
+Kunde:
+Benjamin Bauer
+Baucr GmbH
+benjamin bauer@example.com
+Creative Tech GmbH
+Bahnhofstraße 12
+53120 Bonn
+Bestellnummer:
+necgungatum:
+10.09.2025
+Umsatzsteucr-IdNr:
+DE909290385
+Zeichen Nr.
+ZN-306
+Bearbeiter
+Herr Meier
+Telefon
++49 221 998930
+Telefax
++49 221 596710
+Lieferantennr:
+L-41251
+Anlieferadresse
+92 Licferstraße; 11399 Stadt
+Rechnungsanschrift
+Rechnungsstraße, 20205 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Media Kampagne
+02.10.2025
+Projckt
+597.24
+1194.48
+Analytics Report
+26.09.2025
+Projekt
+611.14
+2444.55
+Gesamtnettowert ohne MwSt.
+3639.03 €
+Crcative Tech GmbH
+Bahnhofstraßc 12
+Tel: +49 221 998930
+Email; benjamin bauer@example com
+(GuRs 
+Menge

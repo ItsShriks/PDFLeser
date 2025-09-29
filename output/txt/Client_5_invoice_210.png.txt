@@ -1,0 +1,54 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1210
+Datum: 22.08.2025
+Firma: Smart Solutions GmbH
+Adresse: Allce 15
+PLZ
+Stadt: 50670 Köln
+Kunde: Anna Beispiel
+Kontakt: Beispiel GmbH
+Email: anna@beispiel.de
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr: ): DE400327862
+Zeichen Nr:: ZN-993
+Bearbeiter: Herr Müller
+Telefon: +49 221 724735
+Telefax: +49 221 761544
+Lieferantennr: L-22047
+Anlieferadresse: 23 Lieferstraße; 32821 Stadt
+Rechnungsanschrift:
+Rechnungsstraße, 47705 Stadt
+Lieferbedingung: EXW
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Photography Session
+17.09.2025
+Stk
+455.13
+1365.39
+UX Design
+03.10.2025
+Projekt
+730.26
+1460.52
+Brand
+Design
+26.09.2025
+Projekt
+921.73
+2765.18
+Email Campaign
+26.09.2025
+Projekt
+226.07
+452.14
+Gesamtnettowert ohne MwSt
+6043.23 €
+Menge

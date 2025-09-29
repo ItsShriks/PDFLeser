@@ -1,0 +1,51 @@
+Bestellnummer: INV-1027
+Rechnungl
+Datum: 03.09.2025
+Delta Media GmbH
+Alexander Fischer
+Bahnhofstraße 28
+Fischer GmbH
+40217 Düsseldorf
+alexander fischer@example.com
+Umsatzsteuer-IdNr::
+DE833648007
+Zeichen Nr::
+ZN-877
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 249670
+Telefax:
+449 221 597988
+Lieferantennr: =
+L-32004
+Anlieferadresse:
+93 Licferstraße, 42815 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 33124 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Analytics Report
+24.09.2025
+Projekt
+923.80
+1847.60
+Machine Learning Modell
+30.09.2025
+Projekt
+2270.92
+9083.66
+Gesamtnettowert ohne MwSt.: 10931.26 €
+Delta Media GmbH
+Bahnhofstraßc 28
+Tcl: +49 221 249670
+Email: alexander. fischer@example.com
+"
+UIa

@@ -1,0 +1,62 @@
+Rechnung
+früh
+Bestellnammer; 7N8.2029
+Rechnung
+Beta Tech Solutions AG
+Florian Schmidt
+Hauptstraße 90
+Schmidt GmbH
+10115 Berlin
+florian schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE504491891
+Zeichen Nr:
+ZN-916
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 833437
+Telefax:
++49 221 126290
+Lieferantennr:
+L-88239
+Anlieferadresse:
+16 Lieferstraße, 92466 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße; 15621 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Server Einrichtung
+25.09.2025
+Projekt
+404.12
+2020.58
+UX Research
+15.09.2025
+Projekt
+685.94
+1371.87
+Al Modell Training
+15.09.2025
+Projekt
+1581.25
+4743.75
+Drohnenaufnahmen
+30.09.2025
+Stunde
+601.18
+3005.92
+Gesamtnettowert ohne MwSt.: 11142.12 €
+Beta Tech Solutions AG
+Hauptstraße 90
+Tel: +49 221 833437
+Email: florian schmidt@example com

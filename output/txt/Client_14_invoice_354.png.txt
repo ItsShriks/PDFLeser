@@ -1,0 +1,57 @@
+Rechnung
+[jajjpeod2z
+Bestellnummer: INV-1354
+Datum: 26.08.2025
+Future Tech AG
+Marc Schmidt
+Ring 14
+Schmidt GmbH
+70178 Stuttgart
+marc.schmidt@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE400956975
+Zeichen Nr:
+ZN-147
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 337917
+Telefax:
++49 221 364061
+Lieferantennr:
+L-37025
+Anlieferadresse:
+89 Lieferstraße, 41682 Stadt
+Rechnungsanschrift:
+18 Rechnungsstraße, 47238 Stadt
+Lieferbedingung
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Cloud Hosting
+20.09.2025
+Monat
+160.56
+642.25
+UX Design
+26.09.2025
+Projekt
+914.66
+914.66
+UX Consultation
+04.10.2025
+Stunde
+180.17
+360.34
+Gesamtnettowert ohne MwSt.
+1917.25 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

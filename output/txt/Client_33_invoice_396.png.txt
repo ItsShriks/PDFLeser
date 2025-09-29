@@ -1,0 +1,57 @@
+R
+Ounueg _
+nmer: INV-1396
+sltum: 03.09.2025
+Tech Solutions AG
+Philipp Fischer
+Technikweg
+Fischer GmbH
+54321 Berlin
+philipp fischer@example com
+Umsatzsteuer-IdNr .
+DE267189423
+Zeichen Nr_
+ZN-699
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 755664
+Telefax:
++49 221 509306
+Lieferantennr.-
+L-73211
+Anlieferadresse:
+80 Lieferstraße, 73541 Stadt
+Rechnungsanschrift:
+58 Rechnungsstraße, 45484 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+IT Wartung
+03.10.2025
+Monat
+433.47
+2167.36
+AI Modell Training
+18.09.2025
+Projekt
+642.59
+2570.36
+Hosting
+3 Monate)
+25.09.2025
+Pauschal
+99.32
+99.32
+Gesamtnettowert ohne MwSt.: 4837.04 €
+Tech Solutions AG
+Technikweg 7
+Tel: +49 221 755664
+Email: philipp fischer@example.com
+<un8y)

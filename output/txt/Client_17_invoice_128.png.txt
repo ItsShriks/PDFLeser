@@ -1,0 +1,58 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1128
+Datum: 05.09.2025
+Creative Tech GmbH
+Philipp Fischer
+Bahnhofstraße 9
+Fischer GmbH
+04109 Leipzig
+philipp.fischer@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE138029251
+Zeichen Nr::
+ZN-327
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 392343
+Telefax:
++49 221 146718
+Lieferantennr:
+L-27495
+Anlieferadresse:
+91 Lieferstraße; 48440 Stadt
+Rechnungsanschrift:
+75 Rechnungsstraße; 21982 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Server Setup
+22.09.2025
+Projekt
+651.04
+3255.19
+Brand Design
+03.10.2025
+Projekt
+1150.59
+1150.59
+Cloud Hosting
+23.09.2025
+Monat
+144.72
+434.17
+Gesamtnettowert ohne MwSt.
+4839.95 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese
+Rechnung sorgfältig auf.

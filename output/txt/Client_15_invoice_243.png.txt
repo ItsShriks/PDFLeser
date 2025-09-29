@@ -1,0 +1,65 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1243
+dortmund
+Datum: 12.09.2025
+Future Solutions AG
+Lea Koch
+Ring 50
+Koch AG
+44143 Dortmund
+lea koch@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE155835576
+Zeichen Nr.=
+ZN-441
+Bcarbeiter:
+Herr Müller
+Telefon:
++49 221 203228
+Telefax:
++49 221 228195
+Licfcrantennr:
+L-42754
+Anlieferadresse:
+75 Lieferstraße; 14375 Stadt
+Rechnungsanschrift:
+83 Rechnungsstraße; 76772 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Media Kampagne
+04.10.2025
+Projekt
+734.55
+734.55
+Vidco Production
+22.09.2025
+Projekt
+958.20
+4791.00
+UX Consultation
+16.09.2025
+Stunde
+299.95
+899.84
+App Entwicklung
+02.10.2025
+Projekt
+1103.49
+1103.49
+Gesamtnettowert ohne MwSt.
+7528.88 €
+Vielen Dank fur Ihren
+Bitte bewahren Sie diese
+Rechnung für Ihre Unterlagen auf:
+Auftrag

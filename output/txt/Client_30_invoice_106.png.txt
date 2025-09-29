@@ -1,0 +1,54 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1106
+Datum: 11.09.2025
+Rechnung
+Alpha Media GmbH
+Marie Weber
+Platz 3
+Weber AG
+80333 München
+marie.weber@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr :
+DE955703864
+Zeichen
+ZN-520
+Bearbeiter:
+Herr Meier
+Tclefon:
++49 221 957496
+Telefax:
++49 221 827592
+Lieferantennr.
+L-55179
+Anlicferadresse:
+57 Licferstraße, 81878 Stadt
+Rechnungsanschrift:
+3 Rechnungsstraße, 83025 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Ads Management
+30.09.2025
+Monat
+389.71
+779.42
+Cloud Hosting
+03.10.2025
+Monat
+271.47
+1085.87
+Gesamtnettowert ohne MwSt.: 1865.29 €
+Alpha Media GmbH
+Platz 3
+Tel: +49 221 957496
+Email: marie weber@example com
+Nr:

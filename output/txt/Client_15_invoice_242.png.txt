@@ -1,0 +1,58 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1242
+Datum: 18.08.2025
+Tech Prime UG
+Philipp Fischer
+Weg 91
+Fischer GmbH
+40212 Düsseldorf
+philipp fischer@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE748111458
+Zeichen Nr.=
+ZN-896
+Bcarbeiter:
+Herr Mcicr
+Telefon:
++49 221 687497
+Telefax:
++49 221 752442
+Licfcrantennr:
+L-82384
+Anlieferadresse:
+43 Lieferstraße; 44278 Stadt
+Rechnungsanschrift:
+14 Rechnungsstraße; 89741 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+UX Research
+29.09.2025
+Projekt
+665.19
+665.19
+UI Prototyping
+30.09.2025
+Projekt
+450.37
+900.75
+Machine Learning Modell
+17.09.2025
+Projekt
+1218.69
+2437.37
+Gesamtnettowert ohne MwSt.
+4003.31 €
+Vielen Dank fur Ihren
+Bitte bewahren Sie diese Rechnung für Ihre
+Unterlagen auf.
+Auftrag

@@ -1,0 +1,46 @@
+Rechnung
+Bestellnummer: INV-1470
+Datum: 09.09.2025
+Firma: Future Media AG
+Adresse: Ring 6
+PLZ / Stadt: 80332 München
+Kunde: Jonas Becker
+Kontakt: Becker GmbH
+Email: jonas.becker@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE692638313
+Zeichen Nr : ZN-390
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 932489
+Telefax: +49 221 711663
+Lieferantennr: L-69002
+Anlieferadresse: 70 Lieferstraße, 40532 Stadt
+Rechnungsanschrift: 76 Rechnungsstraße; 29616 Stadt
+Lieferbedingung: EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Corporate Identity
+04.10.2025
+Projekt
+1072.20
+2144.39
+Online Marketing
+02.10.2025
+Stk
+570.67
+570.67
+Logo Erstellung
+22.09.2025
+Stk
+745.23
+2235.70
+Gesamtnettowert ohne MwSt.
+4950.76 €
+BURGER
+KNG

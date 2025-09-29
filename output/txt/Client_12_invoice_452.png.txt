@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1452
+Datum: 17.08.2025
+Alpha Tech GmbH
+Johanna Koch
+Hauptstraße 12
+Koch AG
+10117 Berlin
+johanna.koch@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE992799162
+Zeichen Nr:
+ZN-562
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 685576
+Telefax:
++49 221 993220
+Lieferantennr:
+L-88270
+Anlieferadresse:
+53 Lieferstraße; 81992 Stadt
+Rechnungsanschrift:
+21 Rechnungsstraße; 75262 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Support
+19.09.2025
+Monat
+335.41
+335.41
+Brand Design
+18.09.2025
+Projekt
+1669.49
+8347.43
+Explainer Video
+30.09.2025
+Projekt
+562.47
+1124.93
+Content Management
+30.09.2025
+Monat
+268.73
+268.73
+Gesamtnettowert ohne MwSt.
+10076.50 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+Ase
+auf.

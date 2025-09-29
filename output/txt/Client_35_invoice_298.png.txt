@@ -1,0 +1,60 @@
+Pacinung
+P
+mer:
+um:
+"{OSCH
+Nova Consulting GmbH
+Max Mustermann
+Allee 34
+Musterfirma AG
+50667 Köln
+max @muster.de
+Umsatzsteuer-IdNr::
+DE706800482
+Zeichen Nr::
+ZN-5oo
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 697275
+Telefax:
++49 221 849400
+Lieferantennr:
+L-38557
+Anlieferadresse:
+66
+Lieferstraße; 49504 Stadt
+Rechnungsanschrift:
+11 Rechnungsstraße; 57743 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PB
+Corporate Identity
+23.09.2025
+Projekt
+1372.97
+6864.86
+Prototype
+01.10.2025
+Projekt
+214.22
+642.65
+Cloud
+Hosting
+25.09.2025
+Monat
+264.92
+529.83
+Gesamtnettowert ohne MwSt.: 8037.34 €
+Nova Consulting GmbH
+Allee 34
+Tel: +49 221 697275
+Email: max@muster.de
+Menge
+Testing

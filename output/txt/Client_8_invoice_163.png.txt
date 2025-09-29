@@ -1,0 +1,55 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1163
+Datum: 08.09.2025
+Prime Solutions GmbH
+Franziska Richter
+Allee 99
+Richter AG
+10178 Berlin
+franziska richter@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE461684630
+Zeichen Nr:
+ZN-458
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 863792
+Telefax:
++49 221 621794
+Lieferantennr:
+L-94142
+Anlieferadresse:
+46 Lieferstraße; 60578 Stadt
+Rechnungsanschrift:
+75 Rechnungsstraße, 18279 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Logo Erstellung
+04.10.2025
+Stk
+458.33
+1833.33
+Grafikdesign
+27.09.2025
+Stk
+336.54
+1346.16
+Server Setup
+21.09.2025
+Projekt
+887.44
+887.44
+Gesamtnettowert ohne MwSt.
+4066.93 €

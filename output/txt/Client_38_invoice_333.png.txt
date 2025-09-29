@@ -1,0 +1,60 @@
+Rechnun
+Bestellnummer:
+Datum:
+UNIVERSITÄT BONN
+Smart Tech GmbH
+Johanna Koch
+Allee 66
+Koch AG
+04115 Leipzig
+johanna koch@example.com
+Umsatzsteuer-IdNr.=
+DE961196186
+Zeichen Nr.:
+ZN-126
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 322003
+Telefax:
++49 221 412042
+Lieferantennr.:
+L-79478
+Anlieferadresse:
+77 Lieferstraße, 11860 Stadt
+Rechnungsanschrift:
+22 Rechnungsstraße, 17526 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Video Production
+30.09.2025
+Projekt
+860.36
+860.36
+Explainer Video
+23.09.2025
+Projekt
+553.23
+553.23
+Machine Learning Modell
+02.10.2025
+Projekt
+2031.38
+4062.76
+UX Consultation
+04.10.2025
+Stunde
+100.20
+200.40
+Gesamtnettowert ohne MwSt. : 5676.75 €
+Smart Tech GmbH
+Allee 66
+Tel: +49 221 322003
+Email: johanna koch@example.com

@@ -1,0 +1,50 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1361
+Datum: 09.09.2025
+Beta Media AG
+Laura Müller
+Hauptstraße 22
+Müller AG
+04113 Leipzig
+laura.mueller@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE643622849
+Zeichen Nr::
+ZN-356
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 622843
+Telefax:
++49 221 930597
+Lieferantennr:
+L-48110
+Anlieferadresse:
+49 Lieferstraße; 26313 Stadt
+Rechnungsanschrift:
+45 Rechnungsstraße; 60065 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Online Marketing
+26.09.2025
+Stk
+278.51
+278.51
+Brand Design
+25.09.2025
+Projekt
+1807.02
+5421.05
+Gesamtnettowert ohne MwSt.
+5699.56 €

@@ -1,0 +1,67 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1101
+dortmund
+Datum: 20.08.2025
+Rechnung
+Innovate Vision UG
+Vanessa Richter
+Hauptstraße 17
+Richter AG
+60319 Frankfurt
+vancssa
+richter@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr :
+DE753780973
+Zeichen
+ZN-475
+Bearbeiter:
+Herr Müller
+Tclefon:
+449 221 749786
+Telefax:
++49 221 679494
+Lieferantennr.
+L-48943
+Anlicferadresse:
+76 Lieferstraße, 47339 Stadt
+Rechnungsanschrift:
+65 Rechnungsstraße; 33217 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Machine Learning Modell
+22.09.2025
+Projekt
+1247.94
+3743.83
+Beratung
+01.10.2025
+Stunde
+60.18
+120.36
+Content Management
+22.09.2025
+Monat
+205.75
+822.99
+Print Design
+22.09.2025
+Stk
+196.35
+196.35
+Gesamtnettowert ohne MwSt.: 4883.53 €
+Innovate Vision UG
+Hauptstrale 17
+Tel: +49 221 749786 -
+Email: vanessa richter@example com
+Nr:

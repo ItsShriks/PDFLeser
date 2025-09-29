@@ -1,0 +1,58 @@
+Kunde:
+Leonie Müller
+Müller AG
+lconie.mueller@example.com
+Tech Prime UG
+Weg 91
+40212 Düsseldorf
+Bestellnummer:
+1ecg %atum:
+21.08.2025
+Umsatzsteucr-IdNr:
+DE406638628
+Zeichen Nr.
+ZN-525
+Bearbeiter
+Frau Schmidt
+Telefon
++49 221 510360
+Telefax
++49 221 587734
+Lieferantennr:
+L-54230
+Anlieferadresse
+90 Lieferstraße; 46562 Stadt
+Rechnungsanschrift
+Rechnungsstraße, 30092 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+SEO Optimierung
+22.09.2025
+Stk
+220.66
+441.33
+Drone Inspection
+28.09.2025
+Projekt
+1019.94
+5099.71
+Server Sctup
+03.10.2025
+Projekt
+893.39
+893.39
+Gesamtnettowert ohne MwSt.
+6434.43 €
+Tech Prime UG
+Weg 91
+Tel: +49 221 510360
+Email: leonie mueller@example.com
+(uRse
+Menge

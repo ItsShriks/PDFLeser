@@ -1,0 +1,58 @@
+Rechnung
+Bestellnummer: INV-1451
+Datum: 23.08.2025
+Future Media AG
+Sina Müller
+Ring 6
+Müller AG
+80332 München
+sina.mueller@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE761103276
+Zeichen Nr:
+ZN-824
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 153693
+Telefax:
++49 221 229419
+Lieferantennr:
+L-56104
+Anlieferadresse:
+60 Lieferstraße; 75147 Stadt
+Rechnungsanschrift:
+71 Rechnungsstraße; 57102 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Prototype Testing
+23.09.2025
+Projekt
+256.27
+1281.34
+E-Mail Marketing
+19.09.2025
+Projekt
+521.54
+2607.71
+UX Design
+20.09.2025
+Projekt
+781.95
+3909.74
+Gesamtnettowert ohne MwSt.
+7798.79 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+GAER) 
+@a
+auf.

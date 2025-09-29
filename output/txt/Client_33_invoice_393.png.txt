@@ -1,0 +1,56 @@
+R
+Ounueg _
+nmer: INV-1393
+sJtum: 21.08.2025
+Tech Solutions AG
+Tobias Schmidt
+Technikweg
+Schmidt GmbH
+54321 Berlin
+tobias.schmidt@example. com
+Umsatzsteuer-IdNr .
+DE810913873
+Zeichen Nr_
+ZN-548
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 800688
+Telefax:
++49 221 232141
+Lieferantennr.-
+L-25970
+Anlieferadresse:
+99 Lieferstraße, 39682 Stadt
+Rechnungsanschrift:
+51 Rechnungsstraße, 94559 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Prototype Design
+17.09.2025
+Projekt
+232.71
+465.42
+Newsletter Setup
+19.09.2025
+Projekt
+236.65
+236.65
+Content Management
+26.09.2025
+Monat
+367.98
+1839.89
+Gesamtnettowert ohne MwSt.: 2541.96 €
+Tech Solutions AG
+Technikweg
+Tel: +49 221 800688
+Email: tobias schmidt@example.com
+<un8y)

@@ -1,0 +1,49 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1122
+Datum: 13.09.2025
+Nova Tech UG
+Simon Schmidt
+Ring 28
+Schmidt GmbH
+80336 München
+simon schmidt@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE988486292
+Zeichen Nr::
+ZN-477
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 268662
+Telefax:
++49 221 945514
+Lieferantennr:
+L-35135
+Anlieferadresse:
+85 Lieferstraße; 17760 Stadt
+Rechnungsanschrift:
+81 Rechnungsstraße; 15209 Stadt
+Lieferbedingung:
+EXW
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Integration
+23.09.2025
+Projekt
+934.61
+934.61
+Analytics Report
+22.09.2025
+Projekt
+554.38
+2217.53
+Gesamtnettowert ohne MwSt.
+3152.14 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

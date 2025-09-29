@@ -1,0 +1,61 @@
+Kunde:
+früh
+Richtm Richter
+miriam richter@example com
+Beta Tech AG
+Hauptstraße 60
+60316 Frankfurt
+Bestellnummer:
+INBefbgun%atum: 02.09.2025
+Umsatzsteuer-IdNr.
+DE797661753
+Zeichen Nr.
+ZN-323
+Bearbeiter
+Herr Müller
+Telefon
++49 221 356912
+Telefax
++49 221 531759
+Lieferantennr
+L-37109
+Anlieferadresse
+80 Lieferstraße; 92401 Stadt
+Rechnungsanschrift
+33 Rechnungsstraße, 78283 Stadt
+Lieferbedingung
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Data Reporting
+28.09.2025
+Projekt
+526.66
+2633.28
+Prototype Design
+16.09.2025
+Projekt
+747.65
+1495.30
+AI Modell Training
+19.09.2025
+Projekt
+2366.06
+11830.31
+Cloud Hosting
+02.10.2025
+Monat
+119.15
+476.61
+Gesamtnettowert ohne MwSt.
+16435.50 €
+Beta Tech AG
+Hauptstraße 60
+Tel: +49 221 356912
+Email: miriam richter@example com

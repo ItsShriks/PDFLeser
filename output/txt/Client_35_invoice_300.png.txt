@@ -1,0 +1,56 @@
+Rechnung
+Bestellnummer: IN
+Datum: 08_
+UNIVERSITÄT BONN
+Beta Solutions AG
+Isabel Müller
+Bahnhofstraße 23
+Müller AG
+20095 Hamburg
+isabel.mueller@example.com
+Umsatzsteuer-IdNr::
+DE559129361
+Zeichen Nr::
+ZN-261
+Bearbeiter:
+Herr Mcicr
+Telefon:
++49 221 662394
+Telefax:
++49 221 756568
+Lieferantennr:
+L-53202
+Anlieferadresse:
+23 Lieferstraße; 38263 Stadt
+Rechnungsanschrift:
+87 Rechnungsstraße; 48180 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PB
+AI Integration
+25.09.2025
+Projekt
+1916.68
+3833.37
+Logo Erstellung
+27.09.2025
+Stk
+443.44
+1330.31
+Product Photography
+02.10.2025
+Stk
+118.34
+355.02
+Gesamtnettowert ohne MwSt.: 5518.70 €
+Beta Solutions AG
+Bahnhofstraße 23
+Tel: +49 221 662394
+Email: isabelmueller@example.com
+Menge

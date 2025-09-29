@@ -1,0 +1,53 @@
+Deutsche
+Rechnung
+'
+Bestellnummer: INV-1402
+Telekom
+Datum: 04.09.2025
+Innovate Vision UG
+Leonie Müller
+Hauptstraße 17
+Müller AG
+60319 Frankfurt
+leonie.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE975798680
+Zeichen Nr.
+ZN-644
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 174476
+Telefax:
++49 221 199141
+Lieferantennr:
+L-60287
+Anlieferadresse:
+82 Lieferstraße, 67275 Stadt
+Rechnungsanschrift:
+88 Rechnungsstraße, 70581 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+28.09.2025
+Stk
+449.14
+1796.58
+UI Prototyping
+22.09.2025
+Projekt
+579.09
+1158.17
+Gesamtnettowert ohne MwSt.
+2954.75 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

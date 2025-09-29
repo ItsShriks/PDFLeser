@@ -1,0 +1,49 @@
+Phl
+2025
+Beta Tech AG
+Benjamin Bauer
+Hauptstraße 60
+Bauer GmbH
+60316 Frankfurt
+benjamin bauer@example com
+Umsatzsteuer-IdNr::
+DE971060364
+Zeichen Nr::
+ZN-172
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 852765
+Telefax:
++49 221 436039
+Lieferantennr:
+L-12191
+Anlieferadresse:
+98 Lieferstraße, 31218 Stadt
+Rechnungsanschrift:
+73 Rechnungsstraße; 62955 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Fotografie
+01.10.2025
+Stk
+591.63
+1774.90
+Drone Inspection
+29.09.2025
+Projekt
+854.03
+2562.10
+Gesamtnettowert ohne MwSt.: 4337.00 €
+Beta Tech AG
+Hauptstraße 60
+Tel: +49 221 852765
+Email: benjamin bauer@example.com
+Frau

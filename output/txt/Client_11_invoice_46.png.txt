@@ -1,0 +1,67 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1046
+dortmund
+Datum: 06.09.2025
+Design & Co
+Kevin Becker
+Kreativstraße 9
+Becker GmbH
+10115 Hamburg
+kevin becker@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE495264516
+Zeichen Nr.
+ZN-931
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 582287
+Telefax:
++49 221 532477
+Lieferantennr:
+L-18377
+Anlieferadresse:
+16 Lieferstraße; 63544 Stadt
+Rechnungsanschrift:
+11 Rechnungsstraße; 50242 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+App Entwicklung
+22.09.2025
+Projekt
+824.35
+4121.73
+Newsletter Setup
+23.09.2025
+Projekt
+276.35
+1105.40
+Machine Learning Modell
+18.09.2025
+Projekt
+1799.11
+7196.43
+Al Integration
+04.10.2025
+Projekt
+1661.17
+4983.51
+Gesamtnettowert ohne MwSt.
+17407.07 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie
+Rechnung für Ihre Unterlagen
+diese
+auf

@@ -1,0 +1,51 @@
+Rechnung
+Bestellnummer: INV-1167
+Datum: 29.08.2025
+Next Solutions OHG
+Jonas Becker
+Gasse 11
+Becker GmbH
+60311 Frankfurt
+jonas becker@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE807179626
+Zeichen Nr:
+ZN-876
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 426191
+Telefax:
++49 221 666456
+Lieferantennr:
+L-17835
+Anlieferadresse:
+93 Lieferstraße, 17673 Stadt
+Rechnungsanschrift:
+40 Rechnungsstraße, 18604 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Logo Erstellung
+26.09.2025
+Stk
+506.11
+1518.32
+UX Design
+03.10.2025
+Projekt
+341.84
+1025.51
+Gesamtnettowert ohne MwSt
+2543.83 €
+GEr)
+<gis

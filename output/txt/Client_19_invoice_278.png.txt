@@ -1,0 +1,50 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1278
+Datum: 01.09.2025
+Alpha Consulting GmbH
+Carina Weber
+Platz 27
+Weber AG
+70176 Stuttgart
+carina.weber@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE458282034
+Zeichen Nr:
+ZN-948
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 957089
+Telefax:
++49 221 738323
+Lieferantennr:
+L-40739
+Anlieferadresse:
+94 Lieferstraße, 74162 Stadt
+Rechnungsanschrift:
+60 Rechnungsstraße, 92735 Stadt
+Lieferbedingung
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+AI Integration
+19.09.2025
+Projekt 563.56
+563.56
+SEO Audit
+24.09.2025
+Stk
+248.50
+745.51
+Gesamtnettowert ohne MwSt.
+1309.07 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

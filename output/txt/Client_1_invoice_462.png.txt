@@ -1,0 +1,52 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1462
+Datum: 06.09.2025
+Firma: Next Media GmbH
+Adresse: Platz 12
+PLZ / Stadt: 44137 Dortmund
+Kunde: Marie Weber
+Kontakt: Weber AG
+Email: marie.weber@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE988248083
+Zeichen Nr : ZN-771
+Bearbeiter: Herr Müller
+Telefon: +49 221 595647
+Telefax: +49 221 540843
+Lieferantennr: L-50177
+Anlieferadresse: 73 Lieferstraße; 68841 Stadt
+Rechnungsanschrift: 56 Rechnungsstraße; 78416 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Corporate Identity
+04.10.2025
+Projekt
+1113.79
+5568.97
+Prototype Testing
+27.09.2025
+Projekt
+496.95
+993.90
+IT Support
+25.09.2025
+Monat
+495.96
+495.96
+Online Marketing
+27.09.2025
+Stk
+342.35
+1027.05
+Gesamtnettowert ohne MwSt
+8085.88 €

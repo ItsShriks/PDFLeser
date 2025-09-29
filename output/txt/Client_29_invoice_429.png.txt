@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1429
+Datum: 01.09.2025
+Rechnung
+Tech Vision UG
+Peter Kunde
+Weg 37
+Kunde AG
+53119 Bonn
+peter@kunde. de
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE248380058
+Zeichen Nr.=
+ZN-248
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 704079
+Telefax:
++49 221 337740
+Lieferantennr
+L-27642
+Anlieferadresse:
+56 Lieferstraße, 78827 Stadt
+Rechnungsanschrift:
+90 Rechnungsstra
+24383 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Corporate Identity
+17.09.2025
+Projekt
+1435.35
+5741.39
+Server Einrichtung
+24.09.2025
+Projekt
+1314.67
+5258.67
+Beratung
+18.09.2025
+Stunde
+95.41
+381.63
+Gesamtnettowert ohne MwSt.
+11381.69 €
+Tech Vision UG
+Weg 37 _
+Tel: +49 221 704079
+Email: peter@kunde.de
+1
+L
+Be,

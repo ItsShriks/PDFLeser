@@ -1,0 +1,56 @@
+Rechnung
+Bestellnummer: INV-1279 | Datum: 07.09.2025
+Design & Co
+Sebastian Wagner
+Kreativstraße 9
+Wagner GmbH
+10115 Hamburg
+sebastian.wagner@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE148760986
+Zeichen Nr:
+ZN-132
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 117294
+Telefax:
++49 221 783910
+Lieferantennr:
+L-71973
+Anlieferadresse:
+67 Lieferstraße, 82983 Stadt
+Rechnungsanschrift:
+15 Rechnungsstraße, 19713 Stadt
+Lieferbedingung
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Email Campaign
+23.09.2025
+Projekt 165.78
+331.56
+Social Media Kampagne
+27.09.2025
+Projekt 1158.86
+3476.58
+Explainer Video
+27.09.2025
+Projekt 410.43
+2052.16
+SEO Audit
+15.09.2025
+Stk
+255.22
+1020.89
+Gesamtnettowert ohne MwSt.
+6881.19 €
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfältig
+(uRs8
+auf.

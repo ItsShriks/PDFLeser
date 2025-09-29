@@ -1,0 +1,64 @@
+Kunde:
+Anna Beispiel
+Beispiel GmbH
+UNIVERSITÄT BONN~
+anna@beispiel.de
+Delta Tech GmbH
+Bahnhofstraße 33
+40210 Düsseldorf
+Bestellnummer:
+IReg8u Batum:
+19.08.2025
+Umsatzsteuer-IdNr.
+DE903265087
+Zeichen Nr.
+ZN-231
+Bearbeiter
+Frau Schmidt
+Telefon
++49 221 917047
+Telefax
++49 221 339310
+Lieferantennr.
+L-94406
+Anlieferadresse
+20 Lieferstraße; 90401 Stadt
+Rechnungsanschrift
+22 Rechnungsstraße, 37836 Stadt
+Lieferbedingung
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+20.09.2025
+Stk
+386.00
+1544.00
+Hosting
+Monate)
+24.09.2025
+Pauschal
+80.23
+401.16
+Photography Session
+22.09.2025
+Stk
+102.59
+102.59
+App Entwicklung
+24.09.2025
+Projekt
+1528.28
+1528.28
+Gesamtnettowert ohne MwSt.
+3576.03 €
+Delta Tech GmbH
+Bahnhofstraße 33
+Tel: +49 221 917047
+Email: anna@beispiel de

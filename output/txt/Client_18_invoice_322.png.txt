@@ -1,0 +1,60 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1322 | Datum: 15.08.2025
+Beta Solutions AG
+Claudia Schneider
+Bahnhofstraße 23
+Schneider AG
+20095 Hamburg
+claudia schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE866322987
+Zeichen Nr.
+ZN-943
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 285822
+Telefax:
++49 221 103532
+Lieferantennr:
+L-34304
+Anlieferadresse:
+39 Lieferstraße, 31321 Stadt
+Rechnungsanschrift:
+95 Rechnungsstraße; 49077 Stadt
+Lieferbedingung:
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Marketing Setup
+18.09.2025
+Projekt
+535.50
+2142.01
+Social Media Kampagne
+23.09.2025
+Projekt
+1145.90
+4583.59
+Logo Erstellung
+24.09.2025
+Stk
+763.69
+2291.06
+AI Integration
+27.09.2025
+Projekt
+1979.67
+9898.36
+Gesamtnettowert ohne MwSt
+18915.02 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf:

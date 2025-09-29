@@ -1,0 +1,59 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1459
+dortmund
+Datum: 27.08.2025
+Tech Solutions AG
+Lena Schneider
+Technikweg 7
+Schneider AG
+54321 Berlin
+lena.schneider@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE463242447
+Zeichen Nr:
+ZN-338
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 679804
+Telefax:
++49 221 528989
+Lieferantennr:
+L-23502
+Anlieferadresse:
+98 Lieferstraße; 86460 Stadt
+Rechnungsanschrift:
+55 Rechnungsstraße; 61652 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Video Editing
+20.09.2025
+Projekt
+261.23
+522.45
+Domain (1 Jahr)
+28.09.2025
+Jahr
+18.10
+72.42
+Cloud Hosting
+15.09.2025
+Monat
+75.36
+226.09
+Gesamtnettowert ohne MwSt.
+820.96 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf.

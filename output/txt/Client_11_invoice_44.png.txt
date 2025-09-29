@@ -1,0 +1,53 @@
+Rechnung
+Bestellnummer: INV-1044
+Datum: 26.08.2025
+Meine Firma GmbH
+Sina Müller
+Musterstraße
+Müller AG
+12345 Musterstadt
+sina.mueller@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE472718300
+Zeichen Nr.
+ZN-382
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 181543
+Telefax:
++49 221 178530
+Lieferantennr:
+L-41455
+Anlieferadresse:
+85 Lieferstraße; 64288 Stadt
+Rechnungsanschrift:
+74 Rechnungsstraße; 98043 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Al Modell Training
+15.09.2025
+Projekt
+887.90
+2663.71
+UX Consultation
+23.09.2025
+Stunde
+75.66
+151.31
+Gesamtnettowert ohne MwSt.
+2815.02 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+Ase
+auf

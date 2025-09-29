@@ -1,0 +1,63 @@
+Racknuna
+23
+nmer
+um:
+N 
+;SCH
+Beta Media AG
+Tim Fischer
+Hauptstraße 22
+Fischer GmbH
+04113 Leipzig
+tim fischer@example
+Umsatzsteuer-IdNr.
+DE591697166
+Zeichen Nr::
+ZN-663
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 167283
+Telefax:
++49 221 982918
+Lieferantennr.
+L-26388
+Anlieferadresse:
+Lieferstraße; 20743 Stadt
+Rechnungsanschrift:
+63 Rechnungsstraße; 61985 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Analytics Report
+26.09.2025
+Projekt
+639.04
+2556.17
+Cloud Hosting
+02.10.2025
+Monat
+273.81
+821.42
+Brand Design
+29.09.2025
+Projekt
+703.82
+703.82
+App UI Design
+02.10.2025
+Projekt
+598.87
+1796.62
+Gesamtnettowert ohne MwSt.: 5878.03 €
+Beta Media AG
+Hauptstraße 22
+Tel: +49 221 167283
+Email: tim fischer@example. com
+com

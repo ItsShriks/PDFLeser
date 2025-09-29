@@ -1,0 +1,60 @@
+Rechnung
+früh
+Bestellnummer: INV-1169
+Datum: 26.08.2025
+Future Solutions AG
+Eva Müller
+Ring 50
+Müller AG
+44143 Dortmund
+eva.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE610791223
+Zeichen Nr:
+ZN-275
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 252173
+Telefax:
++49 221 955157
+Lieferantennr:
+L-92043
+Anlieferadresse:
+19 Lieferstraße; 68262 Stadt
+Rechnungsanschrift:
+27 Rechnungsstraße, 30059 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+UX Design
+19.09.2025
+Projekt
+1011.24
+3033.73
+Drone Mapping
+30.09.2025
+Projekt
+651.01
+2604.05
+Explainer Video
+03.10.2025
+Projekt
+553.05
+553.05
+Beratung
+16.09.2025
+Stunde
+120.91
+483.64
+Gesamtnettowert ohne MwSt.
+6674.47 €

@@ -1,0 +1,43 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1136
+Datum: 04.09.2025
+Firma: Creative Solutions GmbH
+Adresse: Bahnhofstraße 17
+PLZ
+Stadt: 50668 Köln
+Kunde: Benjamin Bauer
+Kontakt: Bauer GmbH
+Email: benjamin. bauer@example. com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE818201376
+Zeichen Nr .: ZN-384
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 627679
+Telefax: +49 221 189753
+Lieferantennr: L-60780
+Anlieferadresse: 59 Lieferstraße, 85689 Stadt
+Rechnungsanschrift: 98 Rechnungsstraße, 66111 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Fotografie
+21.09.2025
+Stk
+489.36
+1468.08
+Newsletter
+25.09.2025
+Projekt
+571.96
+2287.83
+Setup
+Gesamtnettowert ohne MwSt.
+3755.91 €

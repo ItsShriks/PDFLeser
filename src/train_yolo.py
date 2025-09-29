@@ -8,8 +8,8 @@ def main():
     # Your original defaults
     parser.add_argument('--data', type=str, default='dataset/Project.yaml', help="Path to dataset YAML file")
     parser.add_argument('--weights', type=str, default='Models/yolo11n.pt', help="Pretrained weights")
-    parser.add_argument('--epochs', type=int, default=10, help="Number of training epochs") # Best: 150/150-200
-    parser.add_argument('--batch_size', type=int, default=4, help="Batch size") # Best: 32/32-64
+    parser.add_argument('--epochs', type=int, default=60, help="Number of training epochs") # Best: 150/150-200
+    parser.add_argument('--batch_size', type=int, default=8, help="Batch size") # Best: 32/32-64
     parser.add_argument('--imgsz', type=int, default=640, help="Image size for training") # Best:3520
     parser.add_argument('--project', type=str, default='output/runs/detect', help="Directory to save training runs")
 
@@ -22,10 +22,10 @@ def main():
         epochs=args.epochs,
         batch=args.batch_size,
         imgsz=args.imgsz,
-        name="template_v11",
+        name="template_v1",
         project=args.project,
         #optimizer='SGD',
-        #lr0=0.01,
+        lr0=0.001
         #weight_decay=0.0005,
         #augment=True,
         #patience=100,

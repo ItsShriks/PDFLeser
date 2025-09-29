@@ -1,0 +1,61 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1127
+Datum: 07.09.2025
+Innovate Solutions UG
+Franziska Richter
+Hauptstraße 89
+Richter AG
+10179 Berlin
+franziska richter@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE908752934
+Zeichen Nr::
+ZN-393
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 456012
+Telefax:
++49 221 529532
+Lieferantennr:
+L-45233
+Anlieferadresse:
+62 Lieferstraße; 19438 Stadt
+Rechnungsanschrift:
+38 Rechnungsstraße; 81342 Stadt
+Lieferbedingung:
+EXW
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+SEO Audit
+30.09.2025
+Stk
+324.47
+324.47
+SEO Optimierung
+30.09.2025
+Stk
+204.13
+816.51
+Content Management
+27.09.2025
+Monat
+580.01
+2320.04
+Newsletter Setup
+02.10.2025
+Projekt
+197.68
+197.68
+Gesamtnettowert ohne MwSt.
+3658.70 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

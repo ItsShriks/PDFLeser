@@ -1,0 +1,50 @@
+Falwcöder
+Rechnung
+Bestellnummer: INV-1219
+Datum: 11.09.2025
+Alpha Tech GmbH
+Lea Koch
+Hauptstraße 12
+Koch AG
+10117 Berlin
+lea.koch@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE855285169
+Zeichen Nr.
+ZN-576
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 122573
+Telefax:
++49 221 404497
+Lieferantennr:
+L-94665
+Anlieferadresse:
+70 Lieferstraße; 37600 Stadt
+Rechnungsanschrift:
+23 Rechnungsstraße; 97874 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Video Editing
+25.09.2025
+Projekt
+759.80
+3039.21
+Brand Design
+24.09.2025
+Projekt
+510.70
+510.70
+Gesamtnettowert ohne MwSt.
+3549.91 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

@@ -1,0 +1,43 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1201
+Datum: 18.08.2025
+Firma: Crcative Tech GmbH
+Adresse: Bahnhofstraße 12
+PLZ
+Stadt: 53120 Bonn
+Kunde: Vanessa Richter
+Kontakt: Richter AG
+Email: vanessa richter@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE772290112
+Zeichen Nr:: ZN-261
+Bearbeiter: Herr Meier
+Telefon: +49 221 691850
+Telefax: +49 221 859415
+Lieferantennr: L-25042
+Anlieferadresse: 68 Lieferstraße;, 44336 Stadt
+Rechnungsanschrift: 61 Rechnungsstraße, 78782 Stadt
+Lieferbedingung: EXW
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Drone
+Mapping
+17.09.2025
+Projekt
+1611.49
+1611.49
+Machine Learning Modell
+01.10.2025
+Projekt
+959.38
+1918.75
+esamtnettowert ohne MwSt.
+3530.24 €
+Menge

@@ -1,0 +1,52 @@
+Rechnung
+FC
+Bestellnummer: INV-1401
+Datum: 29.08.2025
+Tech Nova UG
+Anna Beispiel
+Weg 8
+Beispiel GmbH
+20099 Hamburg
+anna@beispiel.de
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE8OO105165
+Zeichen Nr.
+ZN-597
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 790031
+Telefax:
++49 221 988535
+Lieferantennr:
+L-12276
+Anlieferadresse:
+48 Lieferstraße, 97590 Stadt
+Rechnungsanschrift:
+44 Rechnungsstraße, 25079 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+IT Wartung
+25.09.2025
+Monat
+354.38
+1771.88
+Machine Learning Modell
+25.09.2025
+Projekt
+2059.70
+10298.52
+Gesamtnettowert ohne MwSt.
+12070.40 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+ÖLN

@@ -1,0 +1,56 @@
+Rechnung
+Bestellnummer: INV-1140
+Datum: 07.09.2025
+Firma: Tech Nova UG
+Adresse: Weg
+PLZ
+Stadt: 20099 Hamburg
+Kunde: Sina Müller
+Kontakt: Müller AG
+Email: sina.mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE798937180
+Zeichen Nr .: ZN-908
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 474980
+Telefax: +49 221 976493
+Lieferantennr: L-73064
+Anlieferadresse:
+1 Lieferstraße, 23776 Stadt
+Rechnungsanschrift: 40 Rechnungsstraße, 40669 Stadt
+Lieferbedingung: EXW
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Photography
+16.09.2025
+Stk
+253.01
+759.03
+Session
+Prototype
+01.10.2025
+Projekt
+384.49
+1537.94
+Design
+App
+22.09.2025
+Projekt
+1467.69
+1467.69
+Entwicklung
+Datenanalyse
+02.10.2025
+Projekt
+747.11
+2988.46
+Gesamtnettowert ohne MwSt.
+6753.12 €
+(Gufs 

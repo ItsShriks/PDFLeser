@@ -1,0 +1,46 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1137
+Datum: 12.09.2025
+Firma: Next Consulting GmbH
+Adresse: Platz
+PLZ
+Stadt: 70179 Stuttgart
+Kunde: Claudia Schneider
+Kontakt: Schneider AG
+Email: claudia .schneider@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE195908344
+Zeichen Nr .: ZN-186
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 859210
+Telefax: +49 221 585945
+Lieferantennr: L-44164
+Anlieferadresse: 94 Lieferstraße, 53450 Stadt
+Rechnungsanschrift: 55 Rechnungsstraße, 21936 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Drone
+15.09.2025
+Projekt
+789.45
+3157.80
+Inspection
+App
+19.09.2025
+Projekt
+1921.12
+5763.37
+Entwicklung
+Gesamtnettowert ohne MwSt.
+8921.17 €

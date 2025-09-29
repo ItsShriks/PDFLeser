@@ -1,0 +1,55 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1126
+Datum: 11.09.2025
+Beta Tech Solutions AG
+Sina Müller
+Hauptstraße 90
+Müller AG
+10115 Berlin
+sina.mueller@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE158849556
+Zeichen Nr::
+ZN-560
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 334600
+Telefax:
++49 221 316573
+Lieferantennr:
+L-87461
+Anlieferadresse:
+33 Lieferstraße; 10391 Stadt
+Rechnungsanschrift:
+40 Rechnungsstraße; 10041 Stadt
+Lieferbedingung:
+EXW
+Pos  Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Al Modell Training
+24.09.2025
+Projekt
+1363.90
+5455.58
+Content Erstellung
+03.10.2025
+Stk
+148.13
+592.51
+Machine Learning Modell
+30.09.2025
+Projekt
+1024.08
+1024.08
+Gesamtnettowert ohne MwSt.
+7072.17 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese
+Rechnung sorgfältig auf.

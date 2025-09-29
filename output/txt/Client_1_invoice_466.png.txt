@@ -1,0 +1,50 @@
+früh
+Rechnung
+Bestellnummer: INV-1466
+Datum: 06.09.2025
+Firma: Creative Vision GmbH
+Adresse: Bahnhofstraße 41
+PLZ / Stadt: 40215 Düsseldorf
+Kunde: Peter Kunde
+Kontakt: Kunde AG
+Email: peter@kunde.de
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE222272069
+Zeichen Nr : ZN-542
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 158856
+Telefax: +49 221 476258
+Lieferantennr: L-71483
+Anlieferadresse: 14 Lieferstraße; 79603 Stadt
+Rechnungsanschrift: 26 Rechnungsstraße; 95673 Stadt
+Lieferbedingung: EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Data Reporting
+24.09.2025
+Projekt
+803.30
+1606.60
+Server Einrichtung
+24.09.2025
+Projekt
+1365.47
+4096.41
+Grafikdesign
+23.09.2025
+Stk
+229.62
+459.24
+Marketing Setup
+16.09.2025
+Projekt
+612.98
+612.98
+Gesamtnettowert ohne MwSt
+6775.23 €

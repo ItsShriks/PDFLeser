@@ -1,0 +1,61 @@
+Rechnung
+Bestellnummer: INV-1216
+Datum: 29.08.2025
+Delta Tech GmbH
+Mia Weber
+Bahnhofstraße 33
+Weber AG
+40210 Düsseldorf
+mia.weber@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE946611719
+Zeichen Nr.
+ZN-663
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 528097
+Telefax:
++49 221 249614
+Lieferantennr:
+L-39073
+Anlieferadresse:
+83 Lieferstraße; 36574 Stadt
+Rechnungsanschrift:
+49 Rechnungsstraße; 69731 Stadt
+Lieferbedingung:
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Video Production
+16.09.2025
+Projekt
+1132.28
+1132.28
+System Support
+01.10.2025
+Monat
+416.47
+1665.89
+Social Media Kampagne
+24.09.2025
+Projekt
+946.32
+4731.60
+Hosting
+3 Monate)
+16.09.2025
+Pauschal
+67.32
+134.64
+Gesamtnettowert ohne MwSt.
+7664.41 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+GareR)
+gE

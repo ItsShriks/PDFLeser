@@ -1,0 +1,53 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1062
+Datum: 20.08.2025
+Firma: Smart Vision GmbH
+Adresse: Allee 44
+PLZ
+Stadt: 10119 Berlin
+Kunde: Sophia Schneider
+Kontakt: Schneider AG
+Email: sophia. schneider2@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE597426311
+Zeichen Nr : ZN-253
+Bearbeiter: Herr Müller
+Telefon: +49 221 628262
+Telefax: +49 221 345913
+Lieferantennr: L-79673
+Anlieferadresse: 93 Lieferstraße, 61960 Stadt
+Rechnungsanschrift: 95 Rechnungsstraße, 46972 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+UI Prototyping
+24.09.2025
+Projekt
+940.62
+3762.50
+Drohnenaufnahmen
+23.09.2025
+Stunde
+285.85
+571.70
+Data Reporting
+23.09.2025
+Projekt
+829.35
+3317.40
+Online Marketing
+25.09.2025
+Stk
+181.46
+907.28
+Gesamtnettowert ohne MwSt
+8558.88 €

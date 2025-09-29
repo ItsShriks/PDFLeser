@@ -1,0 +1,64 @@
+Rechnung
+früh
+Bestellnummer: INV-1175
+Datum: 26.08.2025
+Vision Solutions AG
+Philipp Fischer
+Weg 24
+Fischer GmbH
+53115 Bonn
+philipp fischer@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE763951298
+Zeichen Nr:
+ZN-327
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 575225
+Telefax:
++49 221 293203
+Lieferantennr:
+L-85282
+Anlieferadresse:
+93 Lieferstra
+45194 Stadt
+Rechnungsanschrift:
+59 Rechnungsstraße, 86722 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Domain (1
+03.10.2025
+Jahr
+8.04
+16.08
+Jahr)
+AI Integration
+04.10.2025
+Projekt
+2452.81
+9811.23
+Corporate
+04.10.2025
+Projekt
+1591.90
+6367.59
+Identity
+System
+15.09.2025
+Monat
+234.85
+939.38
+Support
+Be,

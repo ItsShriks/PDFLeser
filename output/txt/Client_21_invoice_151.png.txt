@@ -1,0 +1,62 @@
+Kunde:
+Falecöder;
+Aiscanderbscher
+alexander fischer@example.com
+Delta Solutions GmbH
+Bahnhofstraße 81
+53117 Bonn
+Bestellnummer:
+IReghBY Batum: 
+21.08.2025
+Umsatzsteuer-IdNr.
+DE359767527
+Zeichen Nr.
+ZN-350
+Bearbeiter
+Frau Schmidt
+Telefon
++49 221 154607
+Telefax
++49 221 253169
+Lieferantennr.
+L-38920
+Anlieferadresse
+12 Lieferstraße; 23318 Stadt
+Rechnungsanschrift
+80 Rechnungsstraße, 62829 Stadt
+Lieferbedingung
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Al Modell Training
+03.10.2025
+Projekt
+835.22
+2505.67
+Logo Erstellung
+27.09.2025
+Stk
+241.00
+241.00
+UI Prototyping
+27.09.2025
+Projekt
+549.83
+549.83
+Drohnenaufnahmen
+17.09.2025
+Stunde
+479.97
+1919.90
+Gesamtnettowert ohne MwSt.
+5216.40 €
+Delta Solutions GmbH
+Bahnhofstraße 81
+Tel: +49 221 154607
+Email: alexander fischer@example com

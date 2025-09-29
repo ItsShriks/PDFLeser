@@ -1,0 +1,57 @@
+Rooknung
+mer: INV-1120
+Im: 18.08.2025
+Smart Vision GmbH
+Sebastian Wagner
+Allce 44
+Wagner GmbH
+10119 Berlin
+sebastian.wagner@example.com
+Umsatzsteuer-IdNr::
+DE926478759
+Zeichen Nr::
+ZN-789
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 425088
+Telefax:
+449 221 845886
+Lieferantennr: =
+L-56813
+Anlieferadresse:
+31 Licferstraße, 50579 Stadt
+Rechnungsanschrift:
+83 Rechnungsstraße; 35198 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+22.09.2025
+Stk
+384.44
+1922.18
+Online Marketing
+03.10.2025
+Stk
+562.45
+1124.90
+Content Erstellung
+26.09.2025
+Stk
+124.03
+124.03
+Gesamtnettowert ohne MwSt.: 3171.11 €
+Smart Vision GmbH
+Allee 44
+Tel: +49 221 425088
+Email: sebastian.wagner@example.com
+@a
+Frau

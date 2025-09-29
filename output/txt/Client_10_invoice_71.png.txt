@@ -1,0 +1,63 @@
+(&
+Rechnung
+Bestcllnummer: INV-1071
+Datum: 15.08.2025
+Prime Design AG
+Philipp Fischer
+Weg 78
+Fischer GmbH
+40213 Düsseldorf
+philipp fischer@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE153464127
+Zcichen Nr:
+ZN-654
+Bcarbeiter:
+Frau
+Schmidt
+Telefon:
++49 221 583078
+Telefax:
++49 221 263822
+Licferantennr:
+L-46833
+Anlieferadresse:
+41
+Lieferstraße; 60105 Stadt
+Rechnungsanschrift:
+59 Rechnungsstraße, 46131 Stadt
+Licferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+App Entwicklung
+01.10.2025
+Projekt
+1044.26
+1044.26
+Webscitengestaltung
+26.09.2025
+Stk
+269.15
+1076.60
+Fotografie
+01.10.2025
+Stk
+591.89
+2959.44
+Analytics Report
+17.09.2025
+Projekt
+999.70
+4998.48
+Gesamtnettowert ohne MwSt
+10078.78 €
+GEr)
+<gis
+Menge

@@ -1,0 +1,47 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1271
+Datum: 13.09.2025
+Creative Tech GmbH
+Daniel Wagner
+Bahnhofstraße 12
+Wagner GmbH
+53120 Bonn
+daniel.wagner@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE523070159
+Zeichen Nr:
+ZN-785
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 727112
+Telefax:
++49 221 527984
+Lieferantennr:
+L-93187
+Anlieferadresse:
+23 Lieferstraße  66528 Stadt
+Rechnungsanschrift:
+43 Rechnungsstraße, 59991 Stadt
+Lieferbedingung
+DDP
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+UX Design
+24.09.2025
+Projekt 471.48
+1414.43
+App Entwicklung
+17.09.2025
+Projekt 1068.27
+5341.37
+Gesamtnettowert ohne MwSt.
+6755.80 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

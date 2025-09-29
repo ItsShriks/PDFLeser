@@ -1,0 +1,48 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1138
+Datum: 04.09.2025
+Firma: Vision Media AG
+Adresse: Weg 44
+PLZ
+Stadt: 40216 Düsseldorf
+Kunde: Lea Koch
+Kontakt: Koch AG
+Email: lea. koch@example. com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE688831608
+Zeichen Nr .: ZN-313
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 685659
+Telefax: +49 221 564100
+Lieferantennr: L-58247
+Anlieferadresse: 33 Lieferstraße, 83423 Stadt
+Rechnungsanschrift: 16 Rechnungsstraße, 47913 Stadt
+Lieferbedingung: DDP
+Material
+Preis
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+in €
+Marketing
+30.09.2025
+Projekt
+435.11
+1740.46
+Strategy
+Cloud Hosting
+30.09.2025
+Monat
+74.13
+296.50
+Grafikdesign
+30.09.2025
+Stk
+379.73
+1518.94
+Gesamtnettowert ohne MwSt.
+3555.90 €

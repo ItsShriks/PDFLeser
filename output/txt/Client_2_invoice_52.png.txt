@@ -1,0 +1,41 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1052
+Datum: 08.09.2025
+Firma: Tech Nova UG
+Adresse: Weg 8
+PLZ / Stadt: 20099 Hamburg
+Kunde: Sarah Weber
+Kontakt: Weber AG
+Email: sarah.weber@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE603120528
+Zeichen Nr: ZN-703
+Bearbeiter: Herr Müller
+Telefon: +49 221 301594
+Telefax: +49 221 829864
+Lieferantennr: L-24839
+Anlieferadresse: 61 Lieferstraße; 42454 Stadt
+Rechnungsanschrift: 41 Rechnungsstraße; 61438 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Machine Learning
+24.09.2025
+Projekt
+2408.16
+12040.78
+Modell
+Content Erstellung
+04.10.2025
+Stk
+351.53
+1757.64
+Gesamtnettowert ohne MwSt.
+13798.42 €

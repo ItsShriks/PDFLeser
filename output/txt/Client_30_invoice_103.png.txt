@@ -1,0 +1,65 @@
+Rechnung
+Bestellnummer: INV-1103
+Datum: 30.08.2025
+Rechnung
+Beta Tech Solutions AG
+Miriam Richter
+Hauptstraße 90
+Richter AG
+10115 Berlin
+miriam richter@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr::
+DE928676791
+Zeichen
+ZN-887
+Bearbeiter:
+Herr Müller
+Tclefon:
+449 221 681277
+Telefax:
++49 221 972650
+Lieferantennr.
+L-69264
+Anlicferadresse:
+44 Lieferstraße, 10343 Stadt
+Rechnungsanschrift:
+79 Rechnungsstraße, 12670 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Vidco Production
+23.09.2025
+Projekt
+1131.74
+2263.48
+SEO Optimierung
+19.09.2025
+Stk
+107.74
+107.74
+Hosting (3 Monate)
+20.09.2025
+Pauschal
+92.99
+464.96
+IT Wartung
+26.09.2025
+Monat
+593.20
+2372.78
+Gesamtnettowert ohne MwSt.: 5208.96 €
+Beta Tech Solutions AG
+Hauptstraße 90
+Tel: +49 221 681277
+Email: miriam richter@example com
+1
+L
+Nr:

@@ -1,0 +1,53 @@
+technische universität
+Rechnung
+tu
+Bestellnummer: INV-1405
+dortmund
+Datum: 27.08.2025
+Smart Media GmbH
+Eva Müller
+Allee 8
+Müller AG
+60318 Frankfurt
+eva.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE531813266
+Zeichen Nr.
+ZN-318
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 551731
+Telefax:
++49 221 188829
+Lieferantennr:
+L-19783
+Anlieferadresse:
+84 Lieferstraße, 98298 Stadt
+Rechnungsanschrift:
+39 Rechnungsstraße, 42562 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Product Photography
+20.09.2025
+Stk
+461.22
+2306.10
+Marketing Setup
+23.09.2025
+Projekt
+507.65
+1015.31
+Gesamtnettowert ohne MwSt.
+3321.41 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

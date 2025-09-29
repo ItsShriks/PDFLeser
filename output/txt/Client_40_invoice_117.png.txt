@@ -1,0 +1,52 @@
+Rccknung
+cr
+mer:
+Im:
+zOSCh
+Vision Consulting AG
+Kevin Becker
+Weg 10
+Beccker GmbH
+50674 Köln
+kevin becker@example.com
+Umsatzsteuer-IdNr::
+DE374002436
+Zeichen Nr::
+ZN-245
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 282648
+Telefax:
+449 221 347001
+Lieferantennr: =
+L-92860
+Anlieferadresse:
+26 Lieferstraße, 67674 Stadt
+Rechnungsanschrift:
+41 Rechnungsstraße, 13084 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PB
+UX Rescarch
+25.09.2025
+Projekt
+892.88
+1785.76
+Brand Design
+15.09.2025
+Projekt
+1056.53
+1056.53
+Gesamtnettowert ohne MwSt.: 2842.29 €
+Vision Consulting AG
+Weg 10_
+Tcl: +49 221 282648
+Email: kevin becker@example.com

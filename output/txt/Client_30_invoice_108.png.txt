@@ -1,0 +1,53 @@
+Rechnung
+früh
+Bestellnummer 0909.2028
+Rechnung
+Meine Firma GmbH
+Philipp Fischer
+Musterstraße
+Fischer GmbH
+12345 Musterstadt
+philipp fischer@example.com
+Rechnungsdetails
+Umsatzstcuer-IdNr :
+DE389959790
+Zeichen
+ZN-469
+Bearbeiter:
+Frau Schmidt
+Tclefon:
+449 221 977457
+Telefax:
++49 221 524022
+Lieferantennr.
+L-57891
+Anlicferadresse:
+23 Lieferstraße, 28045 Stadt
+Rechnungsanschrift:
+20 Rechnungsstraße; 74284 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Beratung
+15.09.2025
+Stunde
+91.78
+367.12
+UX Rescarch
+24.09.2025
+Projekt
+306.55
+919.64
+Gesamtnettowert ohne MwSt.: 1286.76 €
+Meine Firma GmbH
+Musterstraße
+Tel: +49 221 977457
+Email: philipp fischer@example .com
+Nr:

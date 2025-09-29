@@ -1,0 +1,49 @@
+KOLN
+Rechnung
+Bestellnummer: INV-1273
+Datum: 12.09.2025
+Future Vision AG
+Leonie Müller
+Ring 22
+Müller AG
+44135 Dortmund
+leonie.mueller@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE937266984
+Zeichen Nr:
+ZN-753
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 999386
+Telefax:
++49 221 661030
+Lieferantennr:
+L-60020
+Anlieferadresse:
+35 Lieferstraße, 17389 Stadt
+Rechnungsanschrift:
+11 Rechnungsstraße, 86826 Stadt
+Lieferbedingung
+DDP
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Hosting (3 Monate)
+02.10.2025
+Pauschal
+55.31
+165.92
+UX Research
+02.10.2025
+Projekt
+512.22
+1024.44
+Gesamtnettowert ohne MwSt.
+1190.36 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

@@ -1,0 +1,56 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1235
+Datum: 22.08.2025
+Vision Consulting AG
+Sophia Schneider
+10
+Schneider AG
+50674 Köln
+sophia.schneider2 @example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
+DE599495890
+Zeichen Nr:
+ZN-558
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 124046
+Telefax:
++49 221 894293
+Lieferantennr:
+L-22152
+Anlieferadresse:
+10 Lieferstraße; 61001 Stadt
+Rechnungsanschrift:
+77 Rechnungsstraße; 54596 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Logo Erstellung
+02.10.2025
+Stk
+752.61
+1505.22
+Grafikdesign
+01.10.2025
+Stk
+248.30
+496.60
+Explainer Video
+20.09.2025
+Projekt
+458.68
+458.68
+Gesamtnettowert ohne MwSt.
+2460.50 €
+Weg

@@ -1,0 +1,53 @@
+Rccknung
+cr
+mer:
+Im:
+2OSCh
+Beta Media AG
+Paul Wagner
+Hauptstraße 22
+Wagner GmbH
+04113 Leipzig
+paul.wagner@example.com
+Umsatzsteuer-IdNr::
+DE511856584
+Zeichen Nr::
+ZN-448
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 713094
+Telefax:
+449 221 901673
+Lieferantennr: =
+L-65879
+Anlieferadresse:
+51 Lieferstraße, 93224 Stadt
+Rechnungsanschrift:
+29 Rechnungsstraße, 64630 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PB
+Hosting
+3 Monate)
+25.09.2025
+Pauschal
+66.99
+267.97
+Fotografie
+26.09.2025
+Stk
+506.84
+2027.37
+Gesamtnettowert ohne MwSt.: 2295.34 €
+Bcta Media AG
+Hauptstraße 22
+Tcl: +49 221 713094
+Email: paul.wagner@example.com

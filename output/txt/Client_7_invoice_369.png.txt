@@ -1,0 +1,51 @@
+Rechnung
+Bestellnummer: INV-1369
+Datum: 31.08.2025
+Beta Solutions AG
+Katharina Koch
+Bahnhofstraße 23
+Koch AG
+20095 Hamburg
+katharina.koch@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE368381715
+Zeichen Nr::
+ZN-152
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 397776
+Telefax:
++49 221 434869
+Lieferantennr:
+L-89698
+Anlieferadresse:
+83 Lieferstraße, 64221 Stadt
+Rechnungsanschrift:
+36 Rechnungsstraße; 73251 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Grafikdesign
+30.09.2025
+Stk
+241.79
+483.58
+System Support
+21.09.2025
+Monat
+150.30
+450.89
+Gesamtnettowert ohne MwSt.
+934.47 €
+GEr)
+<gis

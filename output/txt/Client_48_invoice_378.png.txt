@@ -1,0 +1,63 @@
+Bestellnummer:
+Deutsche
+INV-1378
+2
+Telekom Rechnung
+Datum:
+19.08.2025
+Smart Tech GmbH
+Lea Koch
+Allee 66
+Koch AG
+04115 Leipzig
+lea koch@example.com
+Umsatzsteuer-IdNr.=
+DE193449879
+Zeichen Nr :
+ZN-279
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 427796
+Telefax:
++49 221 729139
+Lieferantennr.:
+L-90918
+Anlieferadresse:
+38 Lieferstraße, 80855 Stadt
+Rechnungsanschrift:
+26 Rechnungsstraße, 49708 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Social Ads Management
+15.09.2025
+Monat
+538.66
+538.66
+Content Management
+20.09.2025
+Monat
+200.58
+802.32
+UX Research
+28.09.2025
+Projekt
+690.73
+2762.93
+Brand Design
+03.10.2025
+Projekt
+992.67
+992.67
+Gesamtnettowert ohne MwSt.: 5096.58 €
+Smart Tech GmbH
+Allee 66
+Tel: +49 221 427796
+Email: lea. koch@example.com

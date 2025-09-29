@@ -1,0 +1,61 @@
+Rechnung
+hur
+mar: aYv-i334 he universität
+Dat Im:
+802.09,.20251d
+Future Vision AG
+Nina Richter
+Ring 22
+Richter AG
+44135 Dortmund
+nina richter@example com
+Umsatzsteuer-IdNr.=
+DE633743807
+Zeichen Nr.:
+ZN-555
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 512148
+Telefax:
++49 221 445377
+Lieferantennr.:
+L-15934
+Anlieferadresse:
+35 Lieferstraße, 90096 Stadt
+Rechnungsanschrift:
+91 Rechnungsstraße, 27721 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+SEO Audit
+17.09.2025
+Stk
+247.36
+1236.81
+Webseitengestaltung
+28.09.2025
+Stk
+451.71
+1355.12
+Datenanalyse
+25.09.2025
+Projekt
+1144.65
+5723.27
+Fotografie
+16.09.2025
+Stk
+513.06
+1026.12
+Gesamtnettowert ohne MwSt.: 9341.32 €
+Future Vision AG
+Ring 22 - Tel: +49 221 512148
+Email
+nina richter@example. com

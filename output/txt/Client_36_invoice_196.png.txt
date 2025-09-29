@@ -1,0 +1,52 @@
+P~chnurg
+'2026
+Beta Tech AG
+Sophia Schneider
+Hauptstraße 60
+Schneider AG
+60316 Frankfurt
+sophia .schneider2 @example com
+Umsatzsteuer-IdNr.
+DE283575628
+Zeichen Nr.
+ZN-408
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 976065
+Telefax:
++49 221 996651
+Lieferantennr.
+L-14241
+Anlieferadresse:
+94 Lieferstraße; 25350 Stadt
+Rechnungsanschrift:
+56 Rechnungsstraße; 55064 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+App UI Design
+02.10.2025
+Projekt
+1263.16
+6315.80
+UX Consultation
+15.09.2025
+Stunde
+146.94
+734.68
+Content Management
+23.09.2025
+Monat
+768.44
+3842.18
+Gesamtnettowert ohne MwSt.: 10892.66 €
+Beta Tech AG
+Hauptstraße 60 _ Tel: +49 221 976065
+Email: sophia.schneider2@example.com

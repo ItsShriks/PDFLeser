@@ -1,0 +1,58 @@
+Bestellnummer:
+tU tecrhnische univers iächnung
+INVatobz
+dortmund
+03.09.2025
+Vision Media AG
+Leon Bauer
+Weg 44
+Bauer GmbH
+40216 Düsseldorf
+leon.L
+bauer@example.com
+Umsatzsteuer-IdNr::
+DE575853225
+Zeichen Nr::
+ZN-610
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 989931
+Telefax:
++49 221 719500
+Lieferantennr::
+L-91267
+Anlieferadresse:
+25 Lieferstraße; 54764 Stadt
+Rechnungsanschrift:
+44 Rechnungsstraße; 89922 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Analytics Report
+20.09.2025
+Projekt
+661.47
+661.47
+Online Marketing
+25.09.2025
+Stk
+137.97
+137.97
+Photography Session
+24.09.2025
+Stk
+439.87
+2199.37
+Gesamtnettowert ohne MwSt.: 2998.81 €
+Vision Media AG
+44
+Tel: +49 221 989931
+Email: leon.bauer@example.com
+Weg

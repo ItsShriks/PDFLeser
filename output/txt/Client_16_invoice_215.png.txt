@@ -1,0 +1,57 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1215
+Datum: 19.08.2025
+Creative Vision GmbH
+Sophia Schneider
+Bahnhofstraße 41
+Schneider AG
+40215 Düsseldorf
+sophia.schneider2 @example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr :
+DE336917891
+Zeichen Nr.
+ZN-354
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 128903
+Telefax:
++49 221 333122
+Lieferantennr:
+L-91071
+Anlieferadresse:
+90 Lieferstraße; 59203 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 51138 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Explainer Video
+23.09.2025
+Projekt
+1016.01
+2032.01
+Analytics Report
+29.09.2025
+Projekt
+255.26
+1021.05
+System Support
+21.09.2025
+Monat
+490.80
+490.80
+Gesamtnettowert ohne MwSt.
+3543.86 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

@@ -1,0 +1,52 @@
+Rechnung
+[jajjpeod2z
+Bestellnummer: INV-1351
+Datum: 27.08.2025
+Design & Co
+Miriam Richter
+Kreativstraße 9
+Richter AG
+10115 Hamburg
+miriam richter@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE353406950
+Zeichen Nr:
+ZN-364
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 478906
+Telefax:
++49 221 390259
+Lieferantennr:
+L-79856
+Anlieferadresse:
+39 Lieferstraße, 84376 Stadt
+Rechnungsanschrift:
+5 Rechnungsstraße, 59875 Stadt
+Lieferbedingung
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Email Campaign
+19.09.2025
+Projekt
+146.26
+438.78
+App UI Design
+27.09.2025
+Projekt
+760.64
+1521.29
+Gesamtnettowert ohne MwSt.
+1960.07 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

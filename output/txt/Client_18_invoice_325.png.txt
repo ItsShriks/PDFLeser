@@ -1,0 +1,49 @@
+KOLN
+Rechnung
+Bestellnummer: INV-1325
+Datum: 03.09.2025
+Delta Media UG
+Simon Schmidt
+Ring 45
+Schmidt GmbH
+80331 München
+simon schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE755834369
+Zeichen Nr.
+ZN-424
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 229030
+Telefax:
++49 221 963772
+Lieferantennr:
+L-96040
+Anlieferadresse:
+27 Lieferstraße, 44007 Stadt
+Rechnungsanschrift:
+78 Rechnungsstraße; 19108 Stadt
+Lieferbedingung:
+EXW
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Cloud Hosting
+22.09.2025
+Monat
+183.14
+549.43
+Machine Learning Modell
+25.09.2025
+Projekt
+2324.80
+11624.00
+Gesamtnettowert ohne MwSt
+12173.43 €
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

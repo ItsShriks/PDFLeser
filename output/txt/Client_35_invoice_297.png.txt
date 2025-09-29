@@ -1,0 +1,57 @@
+Reahn 
+g
+Bestell
+IN)
+"Jafjzcoder
+Design & Co
+Anna
+Beispiel
+Kreativstraße 9
+Beispiel GmbH
+10115 Hamburg
+anna@beispiel.de
+Umsatzsteuer-IdNr::
+DE738870390
+Zeichen Nr::
+ZN-446
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 914826
+Telefax:
++49 221 524472
+Lieferantennr:
+L-64393
+Anlieferadresse:
+25 Lieferstraße; 70755 Stadt
+Rechnungsanschrift:
+49 Rechnungsstraße; 36937 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+UI Prototyping
+28.09.2025
+Projekt
+672.03
+2688.11
+SEO Optimierung
+03.10.2025
+Stk
+199.30
+996.52
+Machine Learning Modell
+04.10.2025
+Projekt
+1634.94
+6539.75
+Gesamtnettowert ohne MwSt.: 10224.38 €
+Design & Co_
+Kreativstraße
+Tel: +49 221 914826
+Email: anna@beispielde
+Menge

@@ -1,0 +1,55 @@
+UNIVERSITÄT BONN
+Rechnung
+Bestellnummer: INV-1330
+Datum: 05.09.2025
+Vision Solutions AG
+Simon Schmidt
+24
+Schmidt GmbH
+53115 Bonn
+simon schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr::
+DE979312219
+Zeichen Nr.
+ZN-416
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 520452
+Telefax:
++49 221 244033
+Lieferantennr:
+L-48053
+Anlieferadresse:
+25 Lieferstraße, 51444 Stadt
+Rechnungsanschrift:
+4 Rechnungsstraße, 21534 Stadt
+Lieferbedingung:
+Frei Haus
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+UX Design
+20.09.2025
+Projekt
+972.03
+972.03
+Print Design
+21.09.2025
+Stk
+161.10
+805.50
+Marketing Strategy
+21.09.2025
+Projekt
+341.84
+1367.37
+Gesamtnettowert ohne MwSt
+3144.90 €
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Weg

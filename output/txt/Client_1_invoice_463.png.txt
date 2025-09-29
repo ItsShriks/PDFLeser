@@ -1,0 +1,41 @@
+{
+Rechnung
+Bestellnummer: INV-1463
+Datum: 16.08.2025
+Firma: Prime Design AG
+Adresse: Weg 78
+PLZ / Stadt: 40213 Düsseldorf
+Kunde: Sarah Weber
+Kontakt: Weber AG
+Email: sarah.weber@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE278614400
+Zeichen Nr : ZN-111
+Bearbeiter: Herr Meier
+Telefon: +49 221 859105
+Telefax: +49 221 595815
+Lieferantennr: L-72559
+Anlieferadresse: 41 Lieferstraße; 87260 Stadt
+Rechnungsanschrift: 2 Rechnungsstraße; 69059 Stadt
+Lieferbedingung: DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Data Reporting
+23.09.2025
+Projekt
+990.07
+990.07
+Support
+30.09.2025
+Monat
+374.42
+1872.09
+Gesamtnettowert ohne MwSt
+2862.16 €
+KKÖLN

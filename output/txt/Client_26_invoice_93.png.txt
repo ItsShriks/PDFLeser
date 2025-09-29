@@ -1,0 +1,63 @@
+Rechnung
+Bestellnummer: INV-1093
+Datum: 16.08.2025
+Rechnung
+Creative Solutions GmbH
+Lea Weber
+Bahnhofstraße 17
+Weber AG
+50668 Köln
+lea.weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE397972818
+Zeichen Nr:
+ZN-173
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 917996
+Telefax:
++49 221 882779
+Lieferantennr:
+L-80126
+Anlieferadresse:
+57 Lieferstraße, 18886 Stadt
+Rechnungsanschrift:
+10 Rechnungsstraße; 22781 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Data Reporting
+22.09.2025
+Projekt
+932.32
+3729.26
+E-Mail Marketing
+17.09.2025
+Projekt
+217.41
+869.63
+Beratung
+03.10.2025
+Stunde
+95.44
+190.88
+Ul Prototyping
+29.09.2025
+Projekt
+374.09
+1870.43
+Gesamtnettowert ohne MwSt. : 6660.20 €
+Creative Solutions GmbH
+Bahnhofstraße 17 _ Tel: +49 221 917996
+Email: lea.weber@example.com
+1
+L

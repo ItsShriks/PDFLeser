@@ -1,0 +1,55 @@
+tu
+technische universität
+BestellnummerRechnung
+dortmund
+Datum: 13.09.2025
+Rechnung
+Prime Vision GmbH
+Oliver Bauer
+Allee 90
+Bauer GmbH
+60313 Frankfurt
+oliver bauer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE313121988
+Zeichen Nr.
+ZN-590
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 676507
+Telefax:
++49 221 797797
+Lieferantennr:
+L-81931
+Anlieferadresse:
+15 Lieferstraße, 16251 Stadt
+Rechnungsanschrift:
+80 Rechnungsstraße; 44609 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Explainer Video
+29.09.2025
+Projekt
+945.22
+945.22
+Photography Session
+25.09.2025
+Stk
+118.27
+118.27
+Gesamtnettowert ohne MwSt.: 1063.49 €
+Prime Vision GmbH
+Allee 90
+Tel: +49 221 676507
+Email: oliver bauer@exampl
+com

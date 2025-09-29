@@ -1,0 +1,56 @@
+Falwcöder
+Rechnung
+Bestellnummer: INV-1190
+Datum: 30.08.2025
+Prime Vision GmbH
+Kevin Becker
+Allee 90
+Becker GmbH
+60313 Frankfurt
+kevin becker@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE650200196
+Zcichen Nr::
+ZN-863
+Bcarbeiter:
+Herr Mcicr
+Telefon:
++49 221 953652
+Teletax:
+449 221 696274
+Lieferantennr:
+L-99826
+Anlicferadresse:
+19 Lieferstraße, 45887 Stadt
+Rechnungsanschrift:
+31 Rechnungsstraße, 37274 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+SEO Audit
+16.09.2025
+Stk
+148.64
+297.29
+Cloud Hosting
+02.10.2025
+Monat
+284.74
+1138.98
+Server Einrichtung
+21.09.2025
+Projekt
+970.85
+970.85
+Gesamtnettowert ohne MwSt.
+2407.12 €
+Viclen Dank für Ihre Bestcllung
+Bitte bewahren Sic dicsc
+Rechnung sorgfältig auf.

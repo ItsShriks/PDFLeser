@@ -1,0 +1,51 @@
+Bestellnummer: INV-1029
+Rechnungl
+Datum: 07.09.2025
+UNIVERSITÄT BONN
+Future Solutions AG
+Lukas Schmidt
+Ring 50
+Schmidt GmbH
+44143 Dortmund
+lukas schmidt@example.com
+Umsatzsteuer-IdNr::
+DE559877771
+Zeichen Nr::
+ZN-292
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 926338
+Telefax:
+449 221 741310
+Lieferantennr: =
+L-39473
+Anlieferadresse:
+37 Lieferstraße; 82223 Stadt
+Rechnungsanschrift:
+92 Rechnungsstraße, 82083 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Social Ads Management
+25.09.2025
+Monat
+768.39
+3073.55
+Hosting
+Monate)
+28.09.2025
+Pauschal
+94,86
+379,45
+Gesamtnettowert ohne MwSt.: 3453.00 €
+Future Solutions AG
+Ring 50
+Tel: +49 221 926338
+Email: lukas.schmidt@example.com

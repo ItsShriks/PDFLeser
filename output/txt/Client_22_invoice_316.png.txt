@@ -1,0 +1,58 @@
+Kunde:
+früh
+Lea Weber
+Weber AG
+lea.weber@example.com
+Future Media AG
+Ring 6
+80332 München
+Bestellnummer:
+1Mesh39g7Batum:-
+05.09.2025
+Umsatzsteuer-IdNr:
+DE282604649
+Zeichen Nr.
+ZN-666
+Bearbeiter
+Herr Meier
+Telefon
++49 221 379692
+Telefax
++49 221 554765
+Lieferantennr:
+L-56070
+Anlieferadresse
+95 Lieferstraße; 17745 Stadt
+Rechnungsanschrift
+42 Rechnungsstraße, 44864 Stadt
+Lieferbedingung
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Explainer Video
+18.09.2025
+Projekt
+678.77
+2036.32
+Marketing Setup
+28.09.2025
+Projekt
+538.41
+2692.05
+SEO Audit
+18.09.2025
+Stk
+206.66
+206.66
+Gesamtnettowert ohne MwSt.
+4935.03 €
+Future Media AG
+Ring 6
+Tel: +49 221 379692
+Email: lea.weber@example com

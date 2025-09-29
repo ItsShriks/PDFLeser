@@ -1,0 +1,61 @@
+Rechnun
+Bestellnummer:
+Datum: 24
+UNIVERSITÄT BONN
+Creative Solutions GmbH
+Lena Schneider
+Bahnhofstraße 17
+Schneider AG
+50668 Köln
+lena.schneider@example.com
+Umsatzsteuer-IdNr.
+DE917132684
+Zeichen Nr::
+ZN-300
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 876297
+Telefax:
++49 221 628326
+Lieferantennr::
+L-53773
+Anlieferadresse:
+89 Lieferstraße; 27729 Stadt
+Rechnungsanschrift:
+84 Rechnungsstraße; 48058 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Fotografie
+27.09.2025
+Stk
+283.33
+566.66
+Beratung
+01.10.2025
+Stunde
+173.56
+347.12
+Machine Learning Modell
+28.09.2025
+Projekt
+1450.78
+2901.57
+System Support
+04.10.2025
+Monat
+291.56
+874.68
+Gesamtnettowert ohne MwSt : 4690.03 €
+Creative Solutions GmbH
+Bahnhofstraße 17
+Tel: +49 221 876297
+Email: lena.schneider@example. com
+Frau

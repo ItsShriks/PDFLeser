@@ -1,0 +1,46 @@
+BOSCH
+Rechnung
+Bestellnummer: INV-1280 | Datum: 16.08.2025
+Tech Prime UG
+Paul Wagner
+Weg 91
+Wagner GmbH
+40212 Düsseldorf
+paul.wagner@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE833245388
+Zeichen Nr:
+ZN-989
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 775765
+Telefax:
++49 221 392722
+Lieferantennr:
+L-15049
+Anlieferadresse:
+69 Lieferstraße, 49025 Stadt
+Rechnungsanschrift:
+97 Rechnungsstraße, 53351 Stadt
+Lieferbedingung
+EXW
+Pos Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Marketing Strategy
+19.09.2025
+Projekt 662.15
+3310.76
+UX Design
+25.09.2025
+Projekt 711.74
+1423.48
+Gesamtnettowert ohne MwSt.
+4734.24 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

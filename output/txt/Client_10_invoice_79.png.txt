@@ -1,0 +1,49 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1079
+Datum: 16.08.2025
+Alpha Media GmbH
+Max Mustermann
+Platz 3
+Musterfirma AG
+80333 München
+max@muster de
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE357157835
+Zcichen Nr:
+ZN-860
+Bcarbeiter:
+Frau Schmidt
+Telefon:
++49 221 241961
+Telefax:
++49 221 955466
+Licferantennr:
+L-14729
+Anlieferadresse:
+Lieferstraße; 78928 Stadt
+Rechnungsanschrift:
+33 Rechnungsstraße, 84527 Stadt
+Licferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+UI Prototyping
+17.09.2025
+Projekt
+659.59
+1978.76
+Video Production
+25.09.2025
+Projekt
+660.17
+660.17
+Gesamtnettowert ohne MwSt
+2638.93 €
+Menge

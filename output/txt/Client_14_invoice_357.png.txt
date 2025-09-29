@@ -1,0 +1,57 @@
+Rechnung
+früh
+Bestellnummer: INV-1357
+Datum: 05.09.2025
+Delta Media UG
+Carina Weber
+Ring 45
+Weber AG
+80331 München
+carina.weber@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE765820247
+Zeichen Nr:
+ZN-477
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 753791
+Telefax:
++49 221 490843
+Lieferantennr:
+L-65582
+Anlieferadresse:
+51 Lieferstraße, 11711 Stadt
+Rechnungsanschrift:
+24 Rechnungsstraße, 95707 Stadt
+Lieferbedingung
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Beratung
+28.09.2025
+Stunde
+169.59
+847.97
+AI Modell Training
+18.09.2025
+Projekt
+2049.10
+6147.30
+Analytics Report
+27.09.2025
+Projekt
+435.47
+1741.89
+Gesamtnettowert ohne MwSt.
+8737.16 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

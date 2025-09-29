@@ -1,0 +1,60 @@
+Bestellnummer:
+tU tecrhnische univers iächnung
+INVatore
+dortmund
+13.09.2025
+Design & Co
+Vanessa Richter
+Kreativstraße 9
+Richter AG
+10115 Hamburg
+vanessa.richter@example com
+Umsatzsteuer-IdNr.
+DE549413722
+Zeichen Nr::
+ZN-725
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 536161
+Telefax:
++49 221 422308
+Lieferantennr::
+L-81174
+Anlieferadresse:
+76 Lieferstraße; 65343 Stadt
+Rechnungsanschrift:
+53 Rechnungsstraße; 98252 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+UX Consultation
+28.09.2025
+Stunde
+121.45
+364.36
+System Support
+04.10.2025
+Monat
+176.31
+176.31
+Al Modell Training
+03.10.2025
+Projekt
+2402.18
+12010.88
+Video Production
+28.09.2025
+Projekt
+745.40
+745.40
+Gesamtnettowert ohne MwSt.: 13296.95 €
+Design & Co
+Kreativstraße 9 - Tel: +49 221 536161
+Email: vanessa richter@example.com

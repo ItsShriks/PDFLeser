@@ -1,0 +1,61 @@
+Rechnung
+früh
+Bestellnummer: INV-1409
+Datum: 22.08.2025
+Next Solutions OHG
+Franziska Richter
+Gasse 11
+Richter AG
+60311 Frankfurt
+franziska richter@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE638431321
+Zeichen Nr.
+ZN-793
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 799381
+Telefax:
++49 221 353607
+Lieferantennr:
+L-40697
+Anlieferadresse:
+84 Lieferstraße, 19415 Stadt
+Rechnungsanschrift:
+30 Rechnungsstraße; 60399 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+AI Integration
+03.10.2025
+Projekt
+2144.37
+10721.87
+UI Prototyping
+21.09.2025
+Projekt
+975.37
+1950.75
+Analytics Report
+21.09.2025
+Projekt
+938.30
+3753.20
+Marketing Setup
+19.09.2025
+Projekt
+135.93
+271.85
+Gesamtnettowert ohne MwSt.
+16697.67 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

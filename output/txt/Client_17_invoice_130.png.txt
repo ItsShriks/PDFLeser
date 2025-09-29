@@ -1,0 +1,50 @@
+Rechnung
+Bestellnummer: INV-1130
+Datum: 03.09.2025
+Tech Prime UG
+Philipp Fischer
+Weg 91
+Fischer GmbH
+40212 Düsseldorf
+philipp.fischer@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE615051816
+Zeichen Nr::
+ZN-881
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 552714
+Telefax:
++49 221 444077
+Lieferantennr:
+L-72774
+Anlieferadresse:
+86 Lieferstraße; 60550 Stadt
+Rechnungsanschrift:
+42 Rechnungsstraße; 49097 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Content Erstellung
+02.10.2025
+Stk
+300.14
+1200.56
+Video Editing
+24.09.2025
+Projekt
+722.85
+2891.41
+Gesamtnettowert ohne MwSt.
+4091.97 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+(uRs8

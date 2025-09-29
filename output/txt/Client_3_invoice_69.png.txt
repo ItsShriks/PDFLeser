@@ -1,0 +1,51 @@
+Fallzcöder
+Rechnung
+Bestellnummer: INV-1069
+Datum: 23.08.2025
+Firma: Alpha Media GmbH
+Adresse: Platz 3
+PLZ
+Stadt: 80333 München
+Kunde: Sina Müller
+Kontakt: Müller AG
+Email: sina.mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE746868005
+Zeichen Nr : ZN-668
+Bearbeiter: Herr Müller
+Telefon: +49 221 150624
+Telefax: +49 221 166508
+Lieferantennr: L-34378
+Anlieferadresse: 64 Lieferstraße, 88621 Stadt
+Rechnungsanschrift: 74 Rechnungsstraße, 87932 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Video Production
+26.09.2025
+Projekt
+1110.89
+4443.57
+Drone Mapping
+16.09.2025
+Projekt
+1622.56
+3245.13
+Cloud Hosting
+22.09.2025
+Monat
+256.96
+1284.79
+Logo Erstellung
+25.09.2025
+Stk
+656.96
+656.96
+Gesamtnettowert ohne MwSt
+9630.45 €

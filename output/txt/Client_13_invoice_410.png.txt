@@ -1,0 +1,51 @@
+Rechnung
+früh
+Bestellnummer: INV-1410
+Datum: 27.08.2025
+Meine Firma GmbH
+Max Mustermann
+Musterstraße 1
+Musterfirma AG
+12345 Musterstadt
+max@muster de
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE264145615
+Zeichen Nr.
+ZN-456
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 230457
+Telefax:
++49 221 974018
+Lieferantennr:
+L-45322
+Anlieferadresse:
+12 Lieferstraße, 89782 Stadt
+Rechnungsanschrift:
+2 Rechnungsstraße, 48303 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+E-Mail Marketing
+30.09.2025
+Projekt
+574.41
+2872.07
+App UI Design
+28.09.2025
+Projekt
+1494.51
+1494.51
+Gesamtnettowert ohne MwSt.
+4366.58 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

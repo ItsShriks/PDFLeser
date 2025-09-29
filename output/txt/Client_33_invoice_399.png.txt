@@ -1,0 +1,58 @@
+nung
+{5
+nmer:
+INV-1399
+tum: 15.08.2025
+Next Media GmbH
+Eva Müller
+Platz 12
+Müller AG
+44137 Dortmund
+eva.mueller@example.com
+Umsatzsteuer-IdNr.
+DE501980577
+Zeichen Nr_
+ZN-163
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 493699
+Telefax:
++49 221 556728
+Lieferantennr.-
+L-86753
+Anlieferadresse:
+Lieferstraße, 81405 Stadt
+Rechnungsanschrift:
+73 Rechnungsstraße, 17269 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+IT Wartung
+18.09.2025
+Monat
+233.59
+1167.97
+Prototype Design
+01.10.2025
+Projekt
+589.05
+1178.10
+Hosting
+3 Monate)
+15.09.2025
+Pauschal
+51.43
+257.13
+Gesamtnettowert ohne MwSt.: 2603.20 €
+Next Media GmbH
+Platz 12
+Tel: +49 221 493699
+Email: eva. mueller@example com
+ÖLN

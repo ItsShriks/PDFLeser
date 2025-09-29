@@ -1,0 +1,56 @@
+Rechnung
+Bestellnummer: INV-1124
+Datum: 01.09.2025
+Beta Tech Solutions AG
+Nina Richter
+Hauptstraße 90
+Richter AG
+10115 Berlin
+nina richter@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE838881920
+Zeichen Nr::
+ZN-859
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 960484
+Telefax:
++49 221 180124
+Lieferantennr:
+L-49194
+Anlieferadresse:
+56 Lieferstraße; 16113 Stadt
+Rechnungsanschrift:
+84 Rechnungsstraße; 73161 Stadt
+Lieferbedingung:
+EXW
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Social Media Kampagne
+29.09.2025
+Projekt
+524.76
+2623.82
+Analytics Report
+22.09.2025
+Projekt
+744.23
+2232.69
+Prototype Testing
+18.09.2025
+Projekt
+566.27
+2831.33
+Gesamtnettowert ohne MwSt.
+7687.84 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese
+Rechnung sorgfältig auf.
+Grer)
+<cis

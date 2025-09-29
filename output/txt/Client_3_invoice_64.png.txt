@@ -1,0 +1,43 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1064
+Datum: 29.08.2025
+Firma: Delta Tech GmbH
+Adresse: Bahnhofstraße 33
+PLZ
+Stadt: 40210 Düsseldorf
+Kunde: Fabian Bauer
+Kontakt: Bauer GmbH
+Email: fabian bauer@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE579283678
+Zeichen Nr : ZN-746
+Bearbeiter: Herr Müller
+Telefon: +49 221 317103
+Telefax: +49 221 683420
+Lieferantennr: L-96075
+Anlieferadresse: 78 Lieferstraße, 44063 Stadt
+Rechnungsanschrift: 28 Rechnungsstraße, 78845 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Print Design
+30.09.2025
+Stk
+96.30
+192.60
+Drone Mapping
+02.10.2025
+Projekt
+1877.86
+9389.30
+Gesamtnettowert ohne MwSt.
+9581.90 €

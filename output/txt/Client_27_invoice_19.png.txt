@@ -1,0 +1,62 @@
+Rechnung
+früh
+Bestellnumme ro9.y.2029
+Rechnung
+Delta Solutions GmbH
+Clara Koch
+Bahnhofstraße 81
+Koch AG
+53117 Bonn
+clara.koch@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE209934925
+Zeichen Nr.
+ZN-326
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 343462
+Telefax:
++49 221 660078
+Lieferantennr:
+L-97496
+Anlieferadresse:
+38 Lieferstraße, 84272 Stadt
+Rechnungsanschrift:
+73 Rechnungsstraße; 49236 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Social Media Kampagne
+18.09.2025
+Projekt
+1066.25
+1066.25
+Video Production
+19.09.2025
+Projekt
+1139.04
+3417.13
+Online Marketing
+19.09.2025
+Stk
+318.92
+637.83
+Brand Design
+29.09.2025
+Projekt
+307.81
+923.43
+Gesamtnettowert ohne MwSt.: 6044.64 €
+Delta Solutions GmbH
+Bahnhofstraße 81
+Tel: +49 221 343462
+Email: clara koch@example com

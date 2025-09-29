@@ -1,0 +1,42 @@
+Deutsche
+P
+Telekom
+Rechnung
+Bestellnummer: INV-1469
+Datum: 19.08.2025
+Firma: Vision Solutions AG
+Adresse: Weg 24
+PLZ / Stadt: 53115 Bonn
+Kunde: Johanna Koch
+Kontakt: Koch AG
+Email: johanna. koch@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE753528697
+Zeichen Nr : ZN-696
+Bearbeiter: Herr Müller
+Telefon: +49 221 708274
+Telefax: +49 221 378207
+Lieferantennr: L-77213
+Anlieferadresse: 15 Lieferstraße; 29792 Stadt
+Rechnungsanschrift: 66 Rechnungsstraße; 48882 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Corporate Identity
+17.09.2025
+Projekt
+1460.30
+4380.91
+Marketing Strategy
+20.09.2025
+Projekt
+831.40
+831.40
+Gesamtnettowert ohne MwSt
+5212.31 €

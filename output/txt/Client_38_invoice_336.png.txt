@@ -1,0 +1,56 @@
+Rechnung
+hur
+mar: aYv-1336 he universität
+Dat Im:
+'81109.20251d
+Prime Solutions GmbH
+Simon Schmidt
+Allee 99
+Schmidt GmbH
+10178 Berlin
+simon schmidt@example com
+Umsatzsteuer-IdNr.=
+DE972125647
+Zeichen Nr.:
+ZN-213
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 528885
+Telefax:
++49 221 709850
+Lieferantennr.:
+L-91524
+Anlieferadresse:
+31 Lieferstraße, 73501 Stadt
+Rechnungsanschrift:
+39 Rechnungsstraße, 56794 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Content Management
+26.09.2025
+Monat
+711.91
+2135.72
+Beratung
+21.09.2025
+Stunde
+94.93
+284.79
+Marketing Setup
+01.10.2025
+Projekt
+359.86
+1079.59
+Gesamtnettowert ohne MwSt. : 3500.10 €
+Prime Solutions GmbH
+Allee 99
+Tel: +49 221 528885
+Email: simon. schmidt@example com

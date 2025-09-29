@@ -1,0 +1,47 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1059
+Datum: 09.09.2025
+Firma: Beta Solutions AG
+Adresse: Bahnhofstraße 23
+PLZ / Stadt: 20095 Hamburg
+Kunde: Carina Weber
+Kontakt: Weber AG
+Email: carina.weber@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE890262485
+Zeichen Nr: ZN-613
+Bearbeiter: Herr Meier
+Telefon: +49 221 678549
+Telefax: +49 221 858153
+Lieferantennr: L-11730
+Anlieferadresse: 44 Lieferstraße; 35853 Stadt
+Rechnungsanschrift: 26 Rechnungsstraße; 45414 Stadt
+Lieferbedingung: Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Server Einrichtung
+02.10.2025
+Projekt
+617.44
+617.44
+UX Research
+23.09.2025
+Projekt
+784.36
+3137.44
+Logo Erstellung
+03.10.2025
+Stk
+542.60
+1085.20
+Gesamtnettowert ohne MwSt.
+4840.08 €

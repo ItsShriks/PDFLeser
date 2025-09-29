@@ -1,0 +1,51 @@
+tu
+technische universität
+dortmund
+Rechnung
+Bestellnummer: INV-1123
+Datum: 16.08.2025
+Future Vision AG
+Nina Richter
+Ring 22
+Richter AG
+44135 Dortmund
+nina richter@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE179521772
+Zeichen Nr::
+ZN-835
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 197326
+Telefax:
++49 221 115423
+Lieferantennr:
+L-83932
+Anlieferadresse:
+53 Lieferstraße; 40217 Stadt
+Rechnungsanschrift:
+24 Rechnungsstraße; 28007 Stadt
+Lieferbedingung:
+Frei Haus
+Pos   Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Datenanalyse
+23.09.2025
+Projekt
+572.28
+1144.57
+Analytics Report
+21.09.2025
+Projekt
+763.92
+3055.67
+Gesamtnettowert ohne MwSt.
+4200.24 €
+Vielen Dank für Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

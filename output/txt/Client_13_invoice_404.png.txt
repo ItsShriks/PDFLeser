@@ -1,0 +1,52 @@
+Rechnung
+Bestellnummer: INV-1404
+Datum: 08.09.2025
+Alpha Media GmbH
+Marie Weber
+Platz 3
+Weber AG
+80333 München
+marie weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE829640172
+Zeichen Nr.
+ZN-635
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 308905
+Telefax:
+449 221 443068
+Lieferantennr:
+L-30368
+Anlieferadresse:
+31 Lieferstraße, 19613 Stadt
+Rechnungsanschrift:
+5 Rechnungsstraße, 23232 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Marketing Setup
+21.09.2025
+Projekt
+154.20
+308.41
+Server Setup
+26.09.2025
+Projekt
+442.09
+1326.26
+Gesamtnettowert ohne MwSt.
+1634.67 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+GAER) 
+@a

@@ -1,0 +1,58 @@
+Rechnung
+früh
+Bestellnummer: INV-1049
+Datum: 23.08.2025
+Innovate Solutions UG
+Sophie Schneider
+Hauptstraße 89
+Schneider AG
+10179 Berlin
+sophie.schneider@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE196961843
+Zeichen Nr.
+ZN-687
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 685089
+Telefax:
++49 221 407110
+Lieferantennr:
+L-54312
+Anlieferadresse:
+41 Lieferstraße; 67945 Stadt
+Rechnungsanschrift:
+62 Rechnungsstraße; 93508 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Drone Mapping
+27.09.2025
+Projekt
+1454.65
+2909.30
+E-Mail Marketing
+28.09.2025
+Projekt
+661.74
+1323.47
+Social Media Kampagne
+28.09.2025
+Projekt
+1254.95
+5019.80
+Gesamtnettowert ohne MwSt.
+9252.57 €
+Vielen Dank für Ihren
+Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf

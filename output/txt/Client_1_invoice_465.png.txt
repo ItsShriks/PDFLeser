@@ -1,0 +1,51 @@
+Rechnung
+Bestellnummer: INV-1465
+Datum: 15.08.2025
+Firma: Beta Media AG
+Adresse: Hauptstraße 22
+PLZ / Stadt: 04113 Leipzig
+Kunde: Benjamin Bauer
+Kontakt: Bauer GmbH
+Email: benjamin bauer@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE955324539
+Zeichen Nr : ZN-102
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 729467
+Telefax: +49 221 635578
+Lieferantennr: L-47248
+Anlieferadresse: 86 Lieferstraße; 67911 Stadt
+Rechnungsanschrift: 95 Rechnungsstraße; 98001 Stadt
+Lieferbedingung: EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+UX Design
+17.09.2025
+Projekt
+330.25
+1651.27
+Newsletter Setup
+17.09.2025
+Projekt
+312.72
+1563.61
+Explainer Video
+17.09.2025
+Projekt
+474.53
+2372.63
+Server Einrichtung
+03.10.2025
+Projekt
+1370.52
+1370.52
+Gesamtnettowert ohne MwSt
+6958.03 €
+GreR)
+<ais

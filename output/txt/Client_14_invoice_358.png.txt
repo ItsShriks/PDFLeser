@@ -1,0 +1,57 @@
+Rechnung
+Bestellnummer: INV-1358
+Datum: 01.09.2025
+UNIVERSITÄT BONN
+Prime Solutions GmbH
+Miriam Richter
+Allee 99
+Richter AG
+10178 Berlin
+miriam richter@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE281368174
+Zeichen Nr:
+ZN-924
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 863979
+Telefax:
++49 221 898656
+Lieferantennr:
+L-65191
+Anlieferadresse:
+84 Lieferstraße, 85712 Stadt
+Rechnungsanschrift:
+5 Rechnungsstraße, 44139 Stadt
+Lieferbedingung
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Video Production
+24.09.2025
+Projekt
+1190.71
+3572.14
+Logo Erstellung
+25.09.2025
+Stk
+282.00
+1410.02
+Email Campaign
+25.09.2025
+Projekt
+465.44
+1861.77
+Gesamtnettowert ohne MwSt.
+6843.93 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

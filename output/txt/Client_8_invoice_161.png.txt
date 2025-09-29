@@ -1,0 +1,52 @@
+Deutsche
+Rechnung
+1
+Bestellnummer: INV-1161
+Telekom
+Datum: 29.08.2025
+Next Consulting GmbH
+Alexander Fischer
+Platz 7
+Fischer GmbH
+70179 Stuttgart
+alexander: fischer@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE331663889
+Zeichen Nr:
+ZN-162
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 594236
+Telefax:
++49 221 620655
+Lieferantennr:
+L-45374
+Anlieferadresse:
+57 Lieferstraße; 98485 Stadt
+Rechnungsanschrift:
+18 Rechnungsstraße, 57750 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Prototype Design
+17.09.2025
+Projekt
+858.89
+1717.79
+Fotografie
+26.09.2025
+Stk
+458.80
+2293.98
+Gesamtnettowert ohne MwSt
+4011.77 €

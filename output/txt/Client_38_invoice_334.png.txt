@@ -1,0 +1,61 @@
+Rechn: J
+Bestellnumme
+INV-
+Bsutsche
+Jatum   0-+09
+'R2lekom
+Smart Media GmbH
+Jonas Becker
+Allee 8
+Becker GmbH
+60318 Frankfurt
+jonas becker2@example com
+Umsatzsteuer-IdNr.=
+DE123373859
+Zeichen Nr.:
+ZN-355
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 139092
+Telefax:
++49 221 903932
+Lieferantennr.:
+L-38341
+Anlieferadresse:
+96 Lieferstraße, 50888 Stadt
+Rechnungsanschrift:
+22 Rechnungsstraße, 70396 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Video Production
+16.09.2025
+Projekt
+302.03
+1510.13
+Email Campaign
+04.10.2025
+Projekt
+241.09
+482.18
+UI Prototyping
+19.09.2025
+Projekt
+518.27
+518.27
+Product Photography
+19.09.2025
+Stk
+595.72
+1787.16
+Gesamtnettowert ohne MwSt. : 4297.74 €
+Smart Media GmbH
+Allee 8 - Tel: +49 221 139092
+Email: jonas.becker2@example com

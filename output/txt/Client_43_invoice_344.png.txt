@@ -1,0 +1,29 @@
+Rechnung
+hur
+mar: aVv-i3sqhe universität
+Dat Im:
+608,09.20251d
+Beta Media AG
+Simon Schmidt
+Hauptstraße 22
+Schmidt GmbH
+04113 Leipzig
+simon.schmidt@example.com
+Umsatzsteuer-IdNr : DE853094359
+Zeichen Nr.: ZN-270
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 444912
+Telefax: +49 221 327961
+Lieferantennr : L-27157
+Anlieferadresse: 31 Lieferstraße, 79908 Stadt
+Rechnungsanschrift: 52 Rechnungsstraße, 72709
+Stadt
+Lieferbedingung: DDP
+1 System Support 29.09.2025 2 Monat 345.83 691.67
+2 Video Editing 17.09.2025 3 Projekt 545.92 1637.75 - 3
+App Entwicklung 19.09.2025 4 Projekt 1940.36 7761.43
+Gesamtnettowert ohne MwSt. : 10090.85 €
+Beta Media AG
+Hauptstraße 22
+Tel: +49 221 444912
+Email: simon schmidt@example com

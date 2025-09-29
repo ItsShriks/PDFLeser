@@ -1,0 +1,42 @@
+Falzöer
+Rechnung
+Bestellnummer: INV-1206
+Datum: 11.09.2025
+Firma: Alpha Tech GmbH
+Adresse: Hauptstraße 12
+PLZ
+Stadt: 10117 Berlin
+Kunde: Sina Müller
+Kontakt: Müller AG
+Email: sina.mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE138489074
+Zeichen Nr:: ZN-592
+Bearbeiter: Herr Meier
+Telefon: +49 221 236382
+Telefax: +49 221 953626
+Lieferantennr: L-69819
+Anlieferadresse: 43 Lieferstraße, 25021 Stadt
+Rechnungsanschrift: 48 Rechnungsstraße; 50059 Stadt
+Lieferbedingung: Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Erstellung
+24.09.2025
+Stk
+674.87
+1349.74
+Video
+20.09.2025
+Projekt
+331.02
+1324.08
+Gesamtnettowert ohne MwSt.
+2673.82 €
+Menge
+Logo
+Editing

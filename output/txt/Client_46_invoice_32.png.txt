@@ -1,0 +1,51 @@
+Bestellnummer: INV-1032
+Rechnung
+Datum: 15.08.2025
+Tech Solutions AG
+Kevin Becker
+Technikweg
+Becker GmbH
+54321 Berlin
+kevin becker@example. com
+Umsatzsteuer-IdNr.
+DE114078564
+Zeichen Nr.:
+ZN-268
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 207784
+Telefax:
++49 221 456001
+Lieferantennr.
+L-95572
+Anlieferadresse:
+2 Lieferstraße; 87387 Stadt
+Rechnungsanschrift:
+28 Rechnungsstraße; 38278 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Social Ads Management
+03.10.2025
+Monat
+371.48
+1857.41
+Webseitengestaltung
+03.10.2025
+Stk
+203.11
+406.23
+Gesamtnettowert ohne MwSt.: 2263.64 €
+Tech Solutions AG
+Technikweg 7 _
+Tel: +49 221 207784
+Email: kevin becker@example.com
+TG
+KKÖLN

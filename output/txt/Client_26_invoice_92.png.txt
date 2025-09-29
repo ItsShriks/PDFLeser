@@ -1,0 +1,62 @@
+Rechnung
+Bestellnummer: INV-1092
+Datum: 31.08.2025
+UNIVERSITÄT BONN
+Rechnung
+Vision Solutions AG
+Sarah Weber
+Weg 24
+Weber AG
+53115 Bonn
+sarah.weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE450742531
+Zeichen Nr:
+ZN-372
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 580288
+Telefax:
++49 221 661584
+Lieferantennr:
+L-96955
+Anlieferadresse:
+21 Lieferstraße; 43462 Stadt
+Rechnungsanschrift:
+11 Rechnungsstraße, 56468 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+System Support
+27.09.2025
+Monat
+215.21
+860.85
+Print Design
+15.09.2025
+Stk
+60.61
+121.23
+Datenanalyse
+24.09.2025
+Projekt
+796.86
+1593.72
+IT Support
+18.09.2025
+Monat
+183.25
+549.74
+Gesamtnettowert ohne MwSt.: 3125.54 €
+Vision Solutions AG
+Weg 24 _ Tel: +49 221 580288
+Email: sarah weber@example com

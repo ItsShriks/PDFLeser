@@ -1,0 +1,62 @@
+Rechnung
+K
+Bestellnummer: INV-1166
+Datum: 25.08.2025
+Alpha Vision GmbH
+Leon Bauer
+Platz 18
+Bauer GmbH
+80337 München
+leon bauer@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE322946135
+Zeichen Nr:
+ZN-417
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 801484
+Telefax:
++49 221 268173
+Lieferantennr:
+L-98625
+Anlieferadresse:
+78 Lieferstraße; 47052 Stadt
+Rechnungsanschrift:
+82 Rechnungsstraße, 46499 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Machine Learning
+30.09.2025
+Projekt
+1746.76
+8733.81
+Modell
+AI Integration
+04.10.2025
+Projekt
+1556.91
+1556.91
+Webseitengestaltung
+29.09.2025
+Stk
+498.55
+1495.65
+SEO Optimierung
+03.10.2025
+Stk
+261.01
+1044.03
+Gesamtnettowert ohne MwSt.
+12830.40 €
+KÖLN

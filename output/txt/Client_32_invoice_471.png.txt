@@ -1,0 +1,54 @@
+ftüh
+2025
+Tech Nova UG
+Lena Schneider
+Weg 8
+Schneider AG
+20099 Hamburg
+lena schneider@example. com
+Umsatzsteuer-IdNr::
+DE807567704
+Zeichen Nr::
+ZN-850
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 440626
+Telefax:
++49 221 545515
+Lieferantennr:
+L-55241
+Anlieferadresse:
+14 Lieferstraße, 10683 Stadt
+Rechnungsanschrift:
+2 Rechnungsstraße; 26214 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Data Reporting
+04.10.2025
+Projekt
+454.29
+1817.16
+Fotografie
+17.09.2025
+Stk
+254.90
+764.71
+Ul Prototyping
+16.09.2025
+Projekt
+601.19
+1803.57
+Gesamtnettowert ohne MwSt : 4385.44 €
+Tech Nova UG -
+Tel: +49 221 440626
+Email: lena.schneider@example.com
+Frau
+Weg

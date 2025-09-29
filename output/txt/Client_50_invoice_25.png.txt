@@ -1,0 +1,57 @@
+Bestellnummer: INV-1025
+Rechnungl
+Datum: 04.09.2025
+UNIVERSITÄT BONN
+Nova Consulting GmbH
+Lea Koch
+Allce 34
+Koch AG
+50667 Köln
+lea.koch@example .com
+Umsatzsteuer-IdNr::
+DE438481943
+Zeichen Nr::
+ZN-642
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 676928
+Telefax:
+449 221 705142
+Lieferantennr: =
+L-98295
+Anlieferadresse:
+39 Lieferstraße, 20079 Stadt
+Rechnungsanschrift:
+81 Rechnungsstraße; 48253 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Server Setup
+19.09.2025
+Projekt
+1447.19
+5788.74
+Drohnenaufnahmen
+29.09.2025
+Stunde
+99.05
+2796.19
+Analytics Report
+27.09.2025
+Projekt
+459.46
+918.92
+Gesamtnettowert ohne MwSt.: 9503.85 €
+Nova Consulting GmbH
+Allee 34
+Tel: +49 221 676928
+Email: lea koch@example.com
+Frau

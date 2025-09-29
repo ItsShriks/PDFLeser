@@ -1,0 +1,57 @@
+Rechnung
+K
+Bestellnummer: INV-1165
+Datum: 26.08.2025
+Beta Solutions AG
+Marc Schmidt
+Bahnhofstraße 23
+Schmidt GmbH
+20095 Hamburg
+marc schmidt@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE811684510
+Zeichen Nr:
+ZN-961
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 557284
+Telefax:
++49 221 485523
+Lieferantennr:
+L-28592
+Anlieferadresse:
+45 Lieferstraße; 55811 Stadt
+Rechnungsanschrift:
+32 Rechnungsstraße, 62561 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+IT
+Wartung
+18.09.2025
+Monat
+591.30
+2365.22
+Logo Erstellung
+20.09.2025
+Stk
+222.80
+222.80
+Fotografie
+03.10.2025
+Stk
+230.30
+230.30
+Gesamtnettowert ohne MwSt.
+2818.32 €
+KÖLN

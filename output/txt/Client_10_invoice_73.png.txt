@@ -1,0 +1,49 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1073
+Datum: 22.08.2025
+Tech Solutions AG
+Katharina Koch
+Technikweg
+Koch AG
+54321 Berlin
+katharina .koch@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE189646273
+Zcichen Nr:
+ZN-762
+Bcarbeiter:
+Herr Mcicr
+Telefon:
++49 221 903301
+Telefax:
++49 221 103144
+Licferantennr:
+L-25890
+Anlieferadresse:
+93 Lieferstraße; 83403 Stadt
+Rechnungsanschrift:
+10 Rechnungsstraße, 90234 Stadt
+Licferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+26.09.2025
+Stk
+650.51
+3252.57
+Video Production
+16.09.2025
+Projekt
+695.19
+1390.38
+Gesamtnettowert ohne MwSt
+4642.95 €
+Menge

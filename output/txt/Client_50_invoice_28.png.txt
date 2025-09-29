@@ -1,0 +1,56 @@
+Bestellnummer: INV-1028
+Rechnungl
+Datum: 22.08.2025
+UNIVERSITÄT BONN
+Future Tech AG
+Lukas Schmidt
+Ring 14
+Schmidt GmbH
+70178 Stuttgart
+lukas schmidt@example.com
+Umsatzsteuer-IdNr::
+DEI33521845
+Zeichen Nr::
+ZN-626
+Bearbeiter:
+Herr Mcicr
+Telefon:
++49 221 179137
+Telefax:
+449 221 743155
+Lieferantennr: =
+L-45555
+Anlieferadresse:
+81 Lieferstraße, 58002 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 30780 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Webseitengestaltung
+18.09.2025
+Stk
+463.57
+1390.72
+Cloud Hosting
+16.09.2025
+Monat
+177.80
+355.60
+Print Design
+23.09.2025
+Stk
+274.85
+274.85
+Gesamtnettowert ohne MwSt.: 2021.17 €
+Future Tech AG
+Ring 14
+Tel: +49 221 179137
+Email: lukas schmidt@example.com

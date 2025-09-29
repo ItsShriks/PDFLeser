@@ -1,0 +1,51 @@
+Bestellnummer: INV-1037
+Rechnung
+Datum: 05.09.2025
+Beta Solutions AG
+Sina Müller
+Bahnhofstraße 23
+Müller AG
+20095 Hamburg
+sina.mueller@example.com
+Umsatzsteuer-IdNr.
+DE328880134
+Zeichen Nr.:
+ZN-689
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 252718
+Telefax:
++49 221 798029
+Lieferantennr.
+L-83458
+Anlieferadresse:
+89 Lieferstraße; 13642 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 74259 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Newsletter Setup
+19.09.2025
+Projekt
+406.96
+1627.84
+Social Ads Management
+17.09.2025
+Monat
+159.38
+796.89
+Gesamtnettowert ohne MwSt.: 2424.73 €
+Beta Solutions AG
+Bahnhofstraße 23
+Tel: +49 221 252718
+Email: sina.mueller@example. com
+TG
+KKÖLN

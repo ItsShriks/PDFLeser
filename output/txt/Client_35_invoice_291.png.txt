@@ -1,0 +1,53 @@
+Rcshnung
+INV-1291
+tum: 12.09.2025
+Alpha Consulting GmbH
+Sebastian Wagner
+Platz 27
+Wagner GmbH
+70176 Stuttgart
+sebastian.wagner@example.com
+Umsatzsteuer-IdNr::
+DE771920/23
+Zeichen Nr::
+ZN-272
+Bearbeiter:
+Herr
+Müller
+Telefon:
++49 221 419969
+Telefax:
++49 221 621830
+Lieferantennr:
+L-29226
+Anlieferadresse:
+58 Lieferstraße; 10095 Stadt
+Rechnungsanschrift:
+97 Rechnungsstraße, 86380 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PB
+Brand Design
+03.10.2025
+Projekt
+1881.12
+3762.24
+IT Wartung
+17.09.2025
+Monat
+192.07
+384.13
+Gesamtnettowert ohne MwSt.: 4146.37 €
+Alpha Consulting GmbH
+Platz 27
+Tcl: +49 221 419969
+Email: sebastian,wagner@example.com
+}acud
+Lamer; 
+Menge

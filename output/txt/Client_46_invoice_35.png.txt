@@ -1,0 +1,51 @@
+Bestellnummer: INV-1035
+Rechnung
+Datum: 01.09.2025
+Delta Solutions GmbH
+Julia Schneider
+Bahnhofstraße 81
+Schneider AG
+53117 Bonn
+julia schneider@example.com
+Umsatzsteuer-IdNr.
+DE676416343
+Zeichen Nr.:
+ZN-908
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 526645
+Telefax:
++49 221 283088
+Lieferantennr.
+L-70340
+Anlieferadresse:
+Lieferstraße; 35684 Stadt
+Rechnungsanschrift:
+46 Rechnungsstraße; 44394 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Corporate Identity
+30.09.2025
+Projekt
+1296.64
+1296.64
+Photography Session
+30.09.2025
+Stk
+272.32
+1089.30
+Gesamtnettowert ohne MwSt.: 2385.94 €
+Delta Solutions GmbH
+Bahnhofstraße 81
+Tel: +49 221 526645
+Email: julia schneider@example. com
+GYER) 
+(cHs

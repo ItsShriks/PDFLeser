@@ -1,0 +1,57 @@
+früh
+Rechnung
+Bestellnummer: INV-1187
+Datum: 16.08.2025
+Innovate Media KG
+Eva Müller
+Hauptstraße 5
+Müller AG
+53113 Bonn
+eva.
+mueller@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr.
+DE1 73130133
+Zcichen Nr::
+ZN-464
+Bcarbeiter:
+Frau Schmidt
+Telefon:
++49 221 264058
+Teletax:
++49 221 932458
+Lieferantennr:
+L-11099
+Anlicferadresse:
+22 Lieferstraße, 27255 Stadt
+Rechnungsanschrift:
+57 Rechnungsstraße, 33551 Stadt
+Lieferbedingung:
+Frci Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+GesamtpreisPE
+Drone Inspection
+23.09.2025
+Projekt
+1086.42
+3259.26
+Data Reporting
+30.09.2025
+Projekt
+358.85
+1435.38
+Content Management
+15.09.2025
+Monat
+271.29
+542.57
+Gesamtnettowert ohne MwSt.
+5237.21 €
+Viclen Dank für Ihre Bestcllung
+Bitte bewahren Sic dicsc
+Rechnung sorgfältig auf.

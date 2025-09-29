@@ -1,0 +1,59 @@
+Bestellnummer: INV-1030
+Rechnungl
+Datum: 08.09.2025
+UNIVERSITÄT BONN
+Creative Tech GmbH
+Anna Beispiel
+Bahnhofstraße
+Beispiel GmbH
+04109 Leipzig
+anna
+@beispiel.de
+Umsatzsteuer-IdNr::
+DE347382231
+Zeichen Nr::
+ZN-464
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 841060
+Telefax:
+449 221 631739
+Lieferantennr: =
+L-31927
+Anlieferadresse:
+87 Lieferstraße, 72582 Stadt
+Rechnungsanschrift:
+72 Rechnungsstraße; 55341 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PB
+Video
+23.09.2025
+Projekt
+836.01
+3344.05
+Social Media Kampagne
+19.09.2025
+Projekt
+1371.47
+4114.41
+AI Integration
+03.10.2025
+Projekt
+967.80
+2903.40
+Gesamtnettowert ohne MwSt.: 10361.86 €
+Creative Tech GmbH
+Bahnhofstraße
+Tel: +49 221 841060
+Email: anna@beispiel.de
+Frau
+Editing

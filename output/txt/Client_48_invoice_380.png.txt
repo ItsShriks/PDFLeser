@@ -1,0 +1,52 @@
+Bestellnummer: INV-1380
+Rechnung
+Datum: 16.08.2025
+Innovate Solutions UG
+Lena Schneider
+Hauptstraße 89
+Schneider AG
+10179 Berlin
+lena.schneider@example. com
+Umsatzsteuer-IdNr.=
+DE527840073
+Zeichen Nr :
+ZN-611
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 136538
+Telefax:
++49 221 460078
+Lieferantennr.:
+L-83759
+Anlieferadresse:
+65 Lieferstraße, 56298 Stadt
+Rechnungsanschrift:
+60
+Rechnungsstraße, 59096 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Newsletter Setup
+23.09.2025
+Projekt
+487.77
+1951.09
+Video Production
+28.09.2025
+Projekt
+776.58
+3882.90
+Gesamtnettowert ohne MwSt.: 5833.99 €
+Innovate Solutions UG
+Hauptstraße 89
+Tel: +49 221 136538
+Email: lena schneider@example com
+GYER) 
+<cu 

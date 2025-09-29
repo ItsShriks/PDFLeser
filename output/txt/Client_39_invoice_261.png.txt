@@ -1,0 +1,63 @@
+Recchr; n9peutsche
+Bestellnumn
+er"
+Datur
+23 .
+oeazskom
+Alpha Vision GmbH
+Sebastian Wagner
+Platz 18
+Wagner GmbH
+80337 München
+sebastian.wagner@example. com
+Umsatzsteuer-IdNr.:
+DE806865907
+Zeichen Nr.=
+ZN-893
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 678680
+Telefax:
++49 221 691856
+Lieferantennr.=
+L-14156
+Anlieferadresse:
+14 Lieferstraße, 11307 Stadt
+Rechnungsanschrift:
+55 Rechnungsstraße, 36286 Stadt
+Lieferbedingung:
+EXW
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+Bezeichnung
+Explainer Video
+02.10.2025
+Projekt
+1015.00
+4059.99
+Data Reporting
+01.10.2025
+Projekt
+398.35
+1991.76
+Fotografie
+28.09.2025
+Stk
+349.33
+349.33
+System Support
+15.09.2025
+Monat
+471.36
+1414.09
+Gesamtnettowert ohne MwSt. : 7815.17 €
+Alpha Vision GmbH
+Platz 18
+Tel: +49 221 678680
+Email: sebastian.wagner@example.com

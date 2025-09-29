@@ -1,0 +1,57 @@
+Rechnung
+BOSCH
+Bestellnummer: INV-1454
+Datum: 03.09.2025
+Alpha Tech GmbH
+Claudia Schneider
+Hauptstraße 12
+Schneider AG
+10117 Berlin
+claudia.schneider@example. com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE379436007
+Zeichen Nr:
+ZN-795
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 388289
+Telefax:
++49 221 799065
+Lieferantennr:
+L-69100
+Anlieferadresse:
+79 Lieferstraße; 86736 Stadt
+Rechnungsanschrift:
+57 Rechnungsstraße; 32814 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Content Management
+03.10.2025
+Monat
+269.55
+269.55
+Marketing Strategy
+25.09.2025
+Projekt
+737.29
+2949.16
+SEO Audit
+29.09.2025
+Stk
+336.24
+1344.95
+Gesamtnettowert ohne MwSt.
+4563.66 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf.

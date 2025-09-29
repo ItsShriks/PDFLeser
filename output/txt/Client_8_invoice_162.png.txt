@@ -1,0 +1,50 @@
+Rechnung
+Falcöder
+Bestellnummer: INV-1162
+Datum: 09.09.2025
+Delta Solutions GmbH
+Isabel Müller
+Bahnhofstraße 81
+Müller AG
+53117 Bonn
+isabel.mueller@example com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+DE249229774
+Zeichen Nr:
+ZN-401
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 866919
+Telefax:
++49 221 986799
+Lieferantennr:
+L-36748
+Anlieferadresse:
+90 Lieferstraße, 74531 Stadt
+Rechnungsanschrift:
+61 Rechnungsstraße, 24973 Stadt
+Lieferbedingung:
+Frei Haus
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+AI Modell Training
+02.10.2025
+Projekt
+803.82
+4019.08
+Analytics Report
+28.09.2025
+Projekt
+576.39
+1729.16
+Gesamtnettowert ohne MwSt
+5748.24 €

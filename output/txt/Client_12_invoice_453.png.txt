@@ -1,0 +1,59 @@
+Rechnung
+früh
+Bestellnummer: INV-1453
+Datum: 03.09.2025
+Vision IT GmbH
+Mia Weber
+Platz 56
+Weber AG
+70173 Stuttgart
+mia.weber@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE772723435
+Zeichen Nr:
+ZN-942
+Bearbeiter:
+Schmidt
+Telefon:
++49 221 405631
+Telefax:
++49 221 270110
+Lieferantennr:
+L-86617
+Anlieferadresse:
+86 Lieferstraße; 16820 Stadt
+Rechnungsanschrift:
+80 Rechnungsstraße; 14069 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Logo Erstellung
+15.09.2025
+Stk
+725.58
+725.58
+Domain
+Jahr)
+28.09.2025
+Jahr
+14.42
+43.26
+Brand Design
+20.09.2025
+Projekt
+1247.23
+2494.45
+Gesamtnettowert ohne MwSt.
+3263.29 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+Frau
+auf.

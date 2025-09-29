@@ -1,0 +1,54 @@
+Pecsnuns
+nmer
+31$ SCH
+Delta Solutions GmbH
+Eva Müller
+Bahnhofstraße 81
+Müller AG
+53117 Bonn
+eva.mueller@example.com
+Umsatzsteuer-IdNr .
+DE921205929
+Zeichen Nr_
+ZN-889
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 845184
+Telefax:
++49 221 696933
+Lieferantennr.-
+L-26410
+Anlieferadresse:
+62 Lieferstraße, 38668 Stadt
+Rechnungsanschrift:
+46 Rechnungsstraße, 52835 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Fotografie
+30.09.2025
+Stk
+484.16
+1452.47
+Beratung
+16.09.2025
+Stunde
+102.60
+102.60
+Brand Design
+20.09.2025
+Projekt
+751.53
+3006.11
+Gesamtnettowert ohne MwSt.: 4561.18 €
+Delta Solutions GmbH
+Bahnhofstraße 81
+Tel: +49 221 845184
+Email: eva.mueller@example com

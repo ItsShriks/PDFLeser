@@ -1,0 +1,27 @@
+Rechnuna
+nmel
+tum:
+3{sSCh
+Future Vision AG
+Alexander Fischer
+Ring 22
+Fischer GmbH
+44135 Dortmund
+alexander fischer@example.com
+Umsatzsteuer-IdNr : DE865579491
+Zeichen Nr.: ZN-402
+Bearbeiter: Frau Schmidt
+Telefon: +49 221 988951
+Telefax: +49 221 878201
+Lieferantennr : L-65130
+Anlieferadresse: 14 Lieferstraße, 55639 Stadt
+Rechnungsanschrift: 72 Rechnungsstraße, 45434
+Stadt
+Lieferbedingung: DDP
+Brand Design 30.09.2025 1 Projekt 744.98 744.98
+2 System Support 01.10.2025 3 Monat 324.07 972.20 - 3
+Webseitengestaltung 02.10.2025 1 Stk 434.14 434.14
+Gesamtnettowert ohne MwSt. : 2151.32 €
+Future Vision AG
+Ring 22 _ Tel: +49 221 988951
+Email: alexander fischer@example.com

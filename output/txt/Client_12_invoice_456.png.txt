@@ -1,0 +1,52 @@
+Rechnung
+[jajjpeod2z
+Bestellnummer: INV-1456
+Datum: 11.09.2025
+Innovate Media KG
+Benjamin Bauer
+Hauptstraße 5
+Bauer GmbH
+53113 Bonn
+benjamin bauer@example.com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE767769039
+Zeichen Nr:
+ZN-716
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 271606
+Telefax:
++49 221 918833
+Lieferantennr:
+L-56851
+Anlieferadresse:
+68 Lieferstraße; 59857 Stadt
+Rechnungsanschrift:
+Rechnungsstraße; 42256 Stadt
+Lieferbedingung:
+DDP
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+Drone Mapping
+28.09.2025
+Projekt
+1468.09
+7340.45
+Newsletter Setup
+30.09.2025
+Projekt
+519.08
+519.08
+Gesamtnettowert ohne MwSt.
+7859.53 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
+auf.

@@ -1,0 +1,52 @@
+Rechnur
+Bestellnumme
+303
+Datum:
+125
+UNIVERSITÄT BONN
+Delta Media GmbH
+Julia Schneider
+Bahnhofstraße 28
+Schneider AG
+40217 Düsseldorf
+julia. schneider@example. com
+Umsatzsteuer-IdNr .:
+DE487421578
+Zeichen Nr
+ZN-784
+Bearbeiter:
+Herr Müller
+Telefon:
++49 221 995175
+Telefax:
++49 221 534027
+Lieferantennr.
+L-14554
+Anlieferadresse:
+13 Lieferstraße, 30472 Stadt
+Rechnungsanschrift:
+9 Rechnungsstraße, 41169 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Brand Design
+17.09.2025
+Projekt
+1161.10
+4644.39
+UI Prototyping
+18.09.2025
+Projekt
+942.63
+2827.90
+Gesamtnettowert ohne MwSt.: 7472.29 €
+Delta Media GmbH
+Bahnhofstraße 28
+Tel: +49 221 995175
+Email: julia.schneider@example.com

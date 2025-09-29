@@ -1,0 +1,52 @@
+Rechnung
+früh
+Bestellnummer: INV-1406
+Datum: 26.08.2025
+Tech Media UG
+Isabel Müller
+Weg 3
+Müller AG
+50678 Köln
+isabel .mueller@example com
+Rechnungsdetails
+Umsatzsteuer-IdNr:
+DE684614192
+Zeichen Nr.
+ZN-227
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 342036
+Telefax:
++49 221 317065
+Lieferantennr:
+L-34695
+Anlieferadresse:
+24 Lieferstraße, 77085 Stadt
+Rechnungsanschrift:
+46 Rechnungsstraße, 86253 Stadt
+Lieferbedingung:
+Frei Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+PE
+IT Support
+20.09.2025
+Monat
+473.60
+1420.79
+Hosting
+3 Monate)
+04.10.2025
+Pauschal
+73.53
+367.64
+Gesamtnettowert ohne MwSt-
+1788.43 €
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

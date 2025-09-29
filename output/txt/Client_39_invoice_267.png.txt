@@ -1,0 +1,59 @@
+Rechnypg_s
+he universität
+n:
+'16,013.2025 d
+Nova Design UG
+Felix Fischer
+Ring 55
+Fischer GmbH
+70174 Stuttgart
+felix fischer@example com
+Umsatzsteuer-IdNr.:
+DE220407462
+Zeichen Nr.=
+ZN-759
+Bearbeiter:
+Herr Meier
+Telefon:
++49 221 965041
+Telefax:
++49 221 691013
+Lieferantennr.=
+L-55965
+Anlieferadresse:
+16 Lieferstraße, 72259 Stadt
+Rechnungsanschrift:
+94 Rechnungsstraße, 82126 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+Bezeichnung
+Drohnenaufnahmen
+30.09.2025
+Stunde
+166.50
+665.99
+Video Production
+20.09.2025
+Projekt
+579.08
+1158.15
+UX Research
+15.09.2025
+Projekt
+499.18
+1996.74
+Gesamtnettowert ohne MwSt.: 3820.88 €
+Nova Design UG
+55
+Tel:
++49 221 965041
+Email: felix.fischer@example
+com
+Ring

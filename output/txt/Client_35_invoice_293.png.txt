@@ -1,0 +1,52 @@
+Rechnung
+Bestellnummer: IN
+Datum: 26-
+UNIVERSITÄT BONN
+Future Solutions AG
+Sarah Weber
+Ring 50
+Weber AG
+44143 Dortmund
+sarah.weber@example.com
+Umsatzsteuer-IdNr::
+DE416341744
+Zeichen Nr::
+ZN-247
+Bearbeiter:
+Herr
+Müller
+Telefon:
++49 221 730657
+Telefax:
++49 221 335890
+Lieferantennr:
+L-76571
+Anlieferadresse:
+52 Lieferstraße; 79646 Stadt
+Rechnungsanschrift:
+42 Rechnungsstraße; 66764 Stadt
+Lieferbedingung:
+EXW
+Pos
+Material Bezeichnung
+Liefertermin
+ME
+Preis in €
+Gesamtpreis
+PB
+Photography Session
+01.10.2025
+Stk
+123.09
+369.28
+Data Reporting
+29.09.2025
+Projekt
+576.45
+2882.25
+Gesamtnettowert ohne MwSt.: 3251.53 €
+Futurc Solutions AG
+Ring 50
+Tel: +49 221 730657
+Email: sarah.weber@example.com
+Menge

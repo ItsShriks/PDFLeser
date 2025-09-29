@@ -1,0 +1,55 @@
+Rechnung
+früh
+Bestellnummer: INV-1237
+Datum: 27.08.2025
+Innovate Vision UG
+David Becker
+Hauptstraße 17
+Becker GmbH
+60319 Frankfurt
+david.becker@example.com
+Rechnungsdetails
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
+DE407603756
+Zeichen Nr:
+ZN-250
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 630425
+Telefax:
++49 221 331861
+Lieferantennr:
+L-97910
+Anlieferadresse:
+12 Lieferstraße; 58094 Stadt
+Rechnungsanschrift:
+53 Rechnungsstraße; 66652 Stadt
+Lieferbedingung:
+DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Cloud Hosting
+19.09.2025
+Monat
+86.37
+172.74
+Content Management
+02.10.2025
+Monat
+473.75
+1895.01
+Data Reporting
+16.09.2025
+Projekt
+352.41
+1409.63
+Gesamtnettowert ohne MwSt.
+3477.38 €

@@ -1,0 +1,62 @@
+Racknuna
+23
+nmer
+um:
+BOScH
+Future Media AG
+Marc Schmidt
+Ring 6
+Schmidt GmbH
+80332 München
+marc schmidt@example.com
+Umsatzsteuer-IdNr.
+DE464772918
+Zeichen Nr::
+ZN-435
+Bearbeiter:
+Frau Schmidt
+Telefon:
++49 221 930047
+Telefax:
++49 221 182037
+Lieferantennr.
+L-26116
+Anlieferadresse:
+45 Lieferstraße; 27003 Stadt
+Rechnungsanschrift:
+82 Rechnungsstraße; 92772 Stadt
+Lieferbedingung:
+Haus
+Pos
+Material Bezeichnung
+Liefertermin
+Menge
+ME
+Preis in €
+Gesamtpreis
+Analytics Report
+21.09.2025
+Projekt
+664.56
+3322.81
+Brand Design
+27.09.2025
+Projekt
+358.73
+1076.18
+Al Modell Training
+20.09.2025
+Projekt
+2226.52
+6679.57
+Fotografie
+03.10.2025
+Stk
+265.55
+1327.76
+Gesamtnettowert ohne MwSt.: 12406.32 €
+Future Media AG
+Ring 6
+Tel: +49 221 930047
+Email: marc.schmidt@example.com
+Frei
