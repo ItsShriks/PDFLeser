@@ -1,24 +1,24 @@
 Rechnung
 Bestellnummer: INV-1470
-Datum: 09.09.2025
+Datum: 09,09.2025
 Firma: Future Media AG
 Adresse: Ring 6
-PLZ / Stadt: 80332 München
+PLZ
+Stadt: 80332 München
 Kunde: Jonas Becker
 Kontakt: Becker GmbH
-Email: jonas.becker@example.com
+Email: jonas becker@example com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE692638313
 Zeichen Nr : ZN-390
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 932489
 Telefax: +49 221 711663
 Lieferantennr: L-69002
-Anlieferadresse: 70 Lieferstraße, 40532 Stadt
+Anlieferadresse: 70 Lieferstraße; 40532 Stadt
 Rechnungsanschrift: 76 Rechnungsstraße; 29616 Stadt
 Lieferbedingung: EXW
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -42,5 +42,5 @@ Stk
 2235.70
 Gesamtnettowert ohne MwSt.
 4950.76 €
-BURGER
-KNG
+(Ruis8
+Pos

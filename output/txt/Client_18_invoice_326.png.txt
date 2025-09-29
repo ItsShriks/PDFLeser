@@ -6,11 +6,11 @@ Florian Schmidt
 Gasse 11
 Schmidt GmbH
 60311 Frankfurt
-florian schmidt@example com
+florian.schmidt@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE362359002
-Zeichen Nr.
+Zeichen Nr::
 ZN-902
 Bearbeiter:
 Herr Meier
@@ -47,9 +47,9 @@ UX Design
 Projekt
 1021.08
 4084.34
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 6361.97 €
-Vielen Dank für Ihre Bestellung .
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
-Grer)
-<ci
+(5ER)
+0a

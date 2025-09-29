@@ -1,26 +1,26 @@
 Rechnung
 Bestellnummer: INV-1208
-Datum: 17.08.2025
-Firma:
-Consulting GmbH
-Adresse: Platz 7
+Datum: 17,08.2025
+Firma: Next Consulting GmbH
+Adresse: Platz
 PLZ
 Stadt: 70179 Stuttgart
 Kunde: Clara Koch
 Kontakt: Koch AG
-Email: clara.koch@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE133647735
+Email: clara koch@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DEI33647735
 Zeichen Nr:: ZN-747
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 768187
 Telefax: +49 221 361068
-Lieferantennr: L-11743
-Anlieferadresse: 47 Lieferstraße; 39651 Stadt
+Lieferantennr: [-11743
+Anlieferadresse: 47 Lieferstraße. 39651 Stadt
 Rechnungsanschrift: 13 Rechnungsstraße, 79002 Stadt
 Lieferbedingung: Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -28,23 +28,18 @@ PE
 Prototype Design
 19.09.2025
 Projekt
-965.03
-3860.12
-AI
-Integration
+965,03
+3860,12
+Al Integration
 03.10.2025
 Projekt
 596.74
 1193.48
-Drone
-Inspection
+Drone Inspection
 18.09.2025
 Projekt
 803.73
 3214.93
 Gesamtnettowert ohne MwSt.
 8268.53 €
-BURGER
-KING
-Next
-Menge
+(Ruise

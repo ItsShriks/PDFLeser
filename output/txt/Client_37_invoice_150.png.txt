@@ -1,20 +1,22 @@
-Rohmeng
-amer: INV-1150
-lum: 28.08.2025
+R
+@hnueng
+Imer: INV-1150
+um: 28.08.2025
 Innovate Solutions UG
 Marie Weber
 Hauptstraße 89
 Weber AG
 10179 Berlin
 marie.weber@example.com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE502814652
 Zeichen Nr::
 ZN-739
 Bearbeiter:
 Herr Meier
 Telefon:
-+49 221 414431
++49
+221 414431
 Telefax:
 +49 221 205303
 Lieferantennr::
@@ -22,10 +24,10 @@ L-39112
 Anlieferadresse:
 75 Lieferstraße; 24606 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 80713 Stadt
+Rechnungsstraße
+80713 Stadt
 Lieferbedingung:
 DDP
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -37,7 +39,7 @@ App UI Design
 Projekt
 560.31
 2801.56
-Server Setup
+Setup
 27.09.2025
 Projekt
 708.70
@@ -52,7 +54,10 @@ Drone Inspection
 Projekt
 524.05
 1572.15
-Gesamtnettowert ohne MwSt: 10034.14 €
-Innovate Solutions UG - Hauptstraße 89 - Tel: +49 221 414431
-Email: marie.weber@example.com
-wcis
+Gesamtnettowert ohne MwSt:: 10034.14 €
+Innovate Solutions UG - Hauptstraße 89
+Tel: +49 221 414431
+Email: marie weber@example .com
+@a
+Pos
+Server ,

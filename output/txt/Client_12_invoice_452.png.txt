@@ -6,11 +6,11 @@ Johanna Koch
 Hauptstraße 12
 Koch AG
 10117 Berlin
-johanna.koch@example com
+johanna koch@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE992799162
-Zeichen Nr:
+Zeichen Nr::
 ZN-562
 Bearbeiter:
 Herr Müller
@@ -34,7 +34,7 @@ ME
 Preis in €
 Gesamtpreis
 PE
-Support
+IT Support
 19.09.2025
 Monat
 335.41
@@ -57,6 +57,6 @@ Monat
 Gesamtnettowert ohne MwSt.
 10076.50 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-Ase
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;
+BURGER
+KNG

@@ -1,31 +1,32 @@
-Rechnrs-
-Bestellnnmmerz
-'vDeutsche
-atun.
-2Telekom
+Rechn"s-
+Bestellnnmmer:
+NV-II1
+Deutsche
+atuno
+202Telekom
 Prime Vision GmbH
 Eva Müller
-Allce 90
+Allee 90
 Müller AG
 60313 Frankfurt
-eva
-mucller@example.com
+eva.mueller@example com
 Umsatzsteuer-IdNr::
 DE523343445
 Zeichen Nr::
 ZN-120
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 951718
 Telefax:
-449 221 259375
-Lieferantennr: =
+449 22/ 259375
+Licfcrantennr::
 L-50684
 Anlieferadresse:
-4 Licferstraße, 82894 Stadt
+4 Lieferstraße, 82894 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 10994 Stadt
+Rechnungsstrale,
+10994 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -35,7 +36,6 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PB
 Photography Session
 28.09.2025
 Stk
@@ -45,15 +45,14 @@ Email Campaign
 01.10.2025
 Projekt
 154.42
-308,85
+308.85
 UX Design
 28.09.2025
 Projekt
 1044.93
 3134.78
 Gesamtnettowert ohne MwSt.: 4736.16 €
-Prime Vision GmbH
+Prime Vision GimbH
 Allee 90
 Tel: +49 221 951718
-Email: evamueller@example.com
-Frau
+Email: eva.mueller @example.com

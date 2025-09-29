@@ -4,13 +4,14 @@ technische universität
 Bestellnummer:
 INV-1365
 dortmund
-Datum: 17.08.2025
+Datum:
+7.08.2025
 Innovate Vision UG
 Patrick Fischer
 Hauptstraße 17
 Fischer GmbH
 60319 Frankfurt
-patrick fischer@example.com
+patrick fischer@example. com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE680872398
@@ -25,7 +26,7 @@ Telefax:
 Lieferantennr:
 L-46101
 Anlieferadresse:
-95 Lieferstraße, 35188 Stadt
+95 Lieferstraße; 35188 Stadt
 Rechnungsanschrift:
 93 Rechnungsstraße; 34633 Stadt
 Lieferbedingung:

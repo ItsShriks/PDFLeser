@@ -6,53 +6,53 @@ Bestellnummer: INV-1184
 Datum: 14.09.2025
 Tech Vision UG
 Oliver Bauer
-Weg 37
 Bauer GmbH
 53119 Bonn
 oliver bauer@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzstcucr-IdNr :
 DE840611328
-Zcichen Nr::
+Zeichen Nr::
 ZN-349
-Bcarbeiter:
+Bearbeiter;
 Frau Schmidt
-Telefon:
+Tclefon:
 +49 221 921268
-Teletax:
-+49 221 584854
+Telefax:
+449 221 584854
 Lieferantennr:
 L-13649
-Anlicferadresse:
-34 Lieferstraße; 35282 Stadt
-Rechnungsanschrift:
-5 Rechnungsstraße; 97818 Stadt
+Anlieferadresse:
+34 Lieferstraße, 35282 Stadt
+Rechnungsanschrift;
+Rechnungsstraße; 97818 Stadt
 Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
+Menge
 ME
 Preis in €
 GesamtpreisPE
-Drohnenaufnahmen
-18.09.2025
+Drohnenaulnahmen
+18,09,2025
 Stunde
-732.47
-1464.94
+732,47
+1464,94
 SEO Optimierung
 20.09.2025
 Stk
 236.41
 1182.05
-Logo Erstellung
+Erstellung
 21.09.2025
 Stk
 368.02
 1104.07
 Gesamtnettowert ohne MwSt.
 3751.06 €
-Viclen Dank für Ihre Bestcllung
-Bitte bewahren Sic dicsc
-Rechnung sorgfältig auf.
-Menge
+Vielen Dank fur Ihre Bestellung,
+Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Weg
+Logo

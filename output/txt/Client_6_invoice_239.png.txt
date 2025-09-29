@@ -7,8 +7,7 @@ Lea Weber
 Hauptstraße 89
 Weber AG
 10179 Berlin
-lea.weber@example
-com
+lea.weber@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
 DE277018508
@@ -16,16 +15,17 @@ Zeichen Nr:
 ZN-663
 Bearbeiter:
 Herr Müller
-Telefon:
+Telefon;
 +49 221 199646
 Telefax:
 +49 221 348607
 Lieferantennr:
 L-35829
 Anlieferadresse:
-45 Lieferstraße; 54438 Stadt
+45 Lieferstraße
+54438 Stadt
 Rechnungsanschrift:
-49 Rechnungsstraße; 79307 Stadt
+49 Rechnungsstraße, 79307 Stadt
 Lieferbedingung:
 DDP
 Material
@@ -38,7 +38,7 @@ Gesamtpreis
 PE
 Bezeichnung
 Domain (1 Jahr)
-03.10.2025
+03,10.2025
 Jahr
 10.27
 20.54
@@ -47,7 +47,8 @@ Grafikdesign
 Stk
 225.80
 903.19
-Content Erstellung
+Content
+Erstellung
 03.10.2025
 Stk
 162.54

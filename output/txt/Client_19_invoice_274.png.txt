@@ -1,5 +1,5 @@
 Deutsche
-P
+T
 Telekom
 Rechnung
 Bestellnummer: INV-1274
@@ -11,9 +11,9 @@ Müller AG
 53120 Bonn
 sina.mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE294766402
-Zeichen Nr:
+Zeichen Nr.:
 ZN-794
 Bearbeiter:
 Frau Schmidt
@@ -24,15 +24,16 @@ Telefax:
 Lieferantennr:
 L-74544
 Anlieferadresse:
-84 Lieferstraße, 24805 Stadt
+84
+Lieferstraße, 24805 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 87795 Stadt
-Lieferbedingung
+Rechnungsstra
+87795 Stadt
+Lieferbedingung:
 DDP
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Product Photography
@@ -49,7 +50,8 @@ SEO Optimierung
 Stk
 264.29
 792.86
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt-
 5743.21 €
-Vielen Dank für Ihre Bestellung .
-Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfältig auf
+Be,

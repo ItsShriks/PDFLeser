@@ -1,14 +1,14 @@
-P3712
-8.2025
+Peht:
+18.2324
 Design & Co
 Sebastian Wagner
-Kreativstraße 9
+Kreativstraße
 Wagner GmbH
 10115 Hamburg
-sebastian.wagner@example com
-Umsatzsteuer-IdNr .
+sebastian.wagner@example. com
+Umsatzsteuer-IdNr :
 DE425491303
-Zeichen Nr_
+Zeichen Nr. :
 ZN-280
 Bearbeiter:
 Herr Meier
@@ -16,11 +16,10 @@ Telefon:
 +49 221 654434
 Telefax:
 +49 221 725023
-Lieferantennr.-
+Lieferantennr :
 L-62444
 Anlieferadresse:
-80 Lieferstral
-89846 Stadt
+80 Lieferstraße; 89846 Stadt
 Rechnungsanschrift:
 49 Rechnungsstraße, 72991 Stadt
 Lieferbedingung:
@@ -48,8 +47,7 @@ Projekt
 670.25
 2681.02
 Gesamtnettowert ohne MwSt.: 4294.07 €
-Design & Co ~
-Kreativstraße 9
+Design &
+Kreativstraße
 Tel: +49 221 654434
 Email: sebastian.wagner@example.com
-ße,

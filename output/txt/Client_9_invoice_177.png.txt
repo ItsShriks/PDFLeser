@@ -1,17 +1,17 @@
 Rechnung
 Bestellnummer: INV-1177
 Datum: 02.09.2025
-Design
-& Co
+Design & Co
 Patrick Fischer
 Kreativstraße 9
 Fischer GmbH
 10115 Hamburg
-patrick fischer@example com
+patrick fischer@example. com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE668464519
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-966
 Bearbeiter:
 Herr Müller
@@ -22,15 +22,13 @@ Telefax:
 Lieferantennr:
 L-31518
 Anlieferadresse:
-61 Lieferstra
-73233 Stadt
+61 Lieferstraße, 73233 Stadt
 Rechnungsanschrift:
-41 Rechnungsstraße  68081 Stadt
+41 Rechnungsstraße, 68081 Stadt
 Lieferbedingung:
 DDP
 Material
 Preis
-Pos
 Liefertermin
 Menge
 ME
@@ -56,6 +54,6 @@ Stk
 1515.37
 Gesamtnettowert ohne MwSt.
 3997.69 €
-GEr)
-<gis
-Be,
+65er)
+4a
+Pos

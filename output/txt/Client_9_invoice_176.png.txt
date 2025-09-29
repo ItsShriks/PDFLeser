@@ -1,5 +1,4 @@
 Rechnung
-K
 Bestellnummer: INV-1176
 Datum: 03.09.2025
 Next Tech GmbH
@@ -9,9 +8,10 @@ Wagner GmbH
 80335 München
 sebastian.wagner@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE576723415
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-403
 Bearbeiter:
 Frau Schmidt
@@ -22,8 +22,7 @@ Telefax:
 Lieferantennr:
 L-12422
 Anlieferadresse:
-83 Lieferstra
-18436 Stadt
+83 Lieferstraße, 18436 Stadt
 Rechnungsanschrift:
 36 Rechnungsstraße, 92539 Stadt
 Lieferbedingung:
@@ -49,7 +48,7 @@ Projekt
 787.97
 1575.94
 Testing
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 1887.53 €
-KÖLN
-Be,
+UQ
+KKÖLn

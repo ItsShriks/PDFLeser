@@ -1,4 +1,4 @@
-Falwcöder
+fallzcöder
 Rechnung
 Bestellnummer: INV-1329
 Datum: 30.08.2025
@@ -9,9 +9,9 @@ Weber AG
 40217 Düsseldorf
 sarah.weber@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE611632116
-Zeichen Nr.
+Zeichen Nr::
 ZN-724
 Bearbeiter:
 Herr Müller
@@ -24,7 +24,7 @@ L-15817
 Anlieferadresse:
 70 Lieferstraße, 21048 Stadt
 Rechnungsanschrift:
-12 Rechnungsstraße, 35186 Stadt
+12 Rechnungsstraße; 35186 Stadt
 Lieferbedingung:
 DDP
 Pos Material Bezeichnung
@@ -45,5 +45,5 @@ Projekt
 478.13
 Gesamtnettowert ohne MwSt.
 508.10 €
-Vielen Dank für Ihre Bestellung .
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

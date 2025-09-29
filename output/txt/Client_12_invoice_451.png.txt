@@ -3,14 +3,14 @@ Bestellnummer: INV-1451
 Datum: 23.08.2025
 Future Media AG
 Sina Müller
-Ring 6
+Ring
 Müller AG
 80332 München
-sina.mueller@example. com
+sina mueller@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE761103276
-Zeichen Nr:
+Zeichen Nr::
 ZN-824
 Bearbeiter:
 Herr Meier
@@ -21,7 +21,7 @@ Telefax:
 Lieferantennr:
 L-56104
 Anlieferadresse:
-60 Lieferstraße; 75147 Stadt
+60 Lieferstraße, 75147 Stadt
 Rechnungsanschrift:
 71 Rechnungsstraße; 57102 Stadt
 Lieferbedingung:
@@ -49,10 +49,9 @@ UX Design
 Projekt
 781.95
 3909.74
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 7798.79 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-GAER) 
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;
+(rer)
 @a
-auf.

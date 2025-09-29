@@ -8,7 +8,7 @@ Kunde: Kevin Becker
 Kontakt: Becker GmbH
 Email: kevin becker@example com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE187346151
-Zeichen Nr: ZN-539
+Zeichen Nr:: ZN-539
 Bearbeiter: Herr Meier
 Telefon: +49 221 670962
 Telefax: +49 221 284116
@@ -30,8 +30,7 @@ Server Einrichtung
 Projekt
 493.35
 986.69
-Domain
-Jahr)
+Domain (1 Jahr)
 18.09.2025
 Jahr
 11.42
@@ -43,5 +42,5 @@ Projekt
 828.61
 Gesamtnettowert ohne MwSt.
 1872.42 €
-GreR)
-<ais
+Gaer)
+0a)

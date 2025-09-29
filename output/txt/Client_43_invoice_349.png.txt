@@ -1,27 +1,29 @@
 Reshnung
 Immer: INV-1349
-~tum: 24.08.2025
+atum: 24.08.2025
 Creative Tech GmbH
 Carina Weber
 Bahnhofstraße 12
 Weber AG
 53120 Bonn
-carina.weber@example com
+carina.weber@example.com
 Umsatzsteuer-IdNr : DE602780893
 Zeichen Nr.: ZN-310
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 970266
 Telefax: +49 221 523196
 Lieferantennr : L-71632
-Anlieferadresse: 57 Lieferstraße, 57089 Stadt
-Rechnungsanschrift: 29 Rechnungsstraße, 61098
+Anlieferadresse: 57 Lieferstraße; 57089 Stadt
+Rechnungsanschrift: 29 Rechnungsstraße; 61098
 Stadt
 Lieferbedingung: DDP
-UI Prototyping 25.09.2025 1 Projekt 830.88 830.88
+1 UI Prototyping 25.09.2025
+Projekt 830.88 830.88
 2 Corporate Identity 03.10.2025
 Projekt 1333.67 1333.67
 Gesamtnettowert ohne MwSt. : 2164.55 €
 Creative Tech GmbH
-Bahnhofstraße 12
+Bahnhofstraße 12 
 Tel: +49 221 970266
-Email: carina.weber@example. com
+Email: carina.weber @example com
+4

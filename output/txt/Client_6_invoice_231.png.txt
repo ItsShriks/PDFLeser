@@ -1,12 +1,12 @@
 Deutsche
 Rechnung
-1
+F
 Bestellnummer: INV-1231
 Telekom
 Datum: 24.08.2025
 Tech Vision UG
 Tim Fischer
-37
+Weg 37
 Fischer GmbH
 53119 Bonn
 tim fischer@example com
@@ -17,7 +17,7 @@ Zeichen Nr:
 ZN-197
 Bearbeiter:
 Frau Schmidt
-Telefon:
+Telefon;
 +49 221 799433
 Telefax:
 +49 221 820930
@@ -26,7 +26,7 @@ L-22828
 Anlieferadresse:
 95 Lieferstraße; 25835 Stadt
 Rechnungsanschrift:
-30 Rechnungsstraße; 86993 Stadt
+30 Rechnungsstraße, 86993 Stadt
 Lieferbedingung:
 Frei Haus
 Material
@@ -38,21 +38,21 @@ ME
 Gesamtpreis
 PE
 Bezeichnung
-Integration
+Al Integration
 29.09.2025
 Projekt
-2133.45
+2133,45
 4266.91
 Print Design
 30.09.2025
 Stk
 129.53
 647.64
-Online Marketing
+Online
+Marketing
 15.09.2025
 Stk
 609.79
 1219.58
 Gesamtnettowert ohne MwSt.
 6134.13 €
-Weg

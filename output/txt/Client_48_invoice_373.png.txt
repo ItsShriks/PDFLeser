@@ -1,6 +1,6 @@
 Bestellnummer:
 INV-1373
-BOSCI : echnung
+BOSCI: echnung
 Datum:
 25.08.2025
 Beta Media AG
@@ -8,8 +8,8 @@ Benjamin Bauer
 Hauptstraße 22
 Bauer GmbH
 04113 Leipzig
-benjamin bauer@example com
-Umsatzsteuer-IdNr.=
+benjamin.bauer@example.com
+Umsatzsteuer-IdNr :
 DE234221524
 Zeichen Nr :
 ZN-342
@@ -19,16 +19,17 @@ Telefon:
 +49 221 299687
 Telefax:
 +49 221 918969
-Lieferantennr.:
+Lieferantennr :
 L-81912
 Anlieferadresse:
 80 Lieferstraße, 10464 Stadt
 Rechnungsanschrift:
-66 Rechnungsstraße, 25383 Stadt
+66 Rechnungsstraße; 25383 Stadt
 Lieferbedingung:
 EXW
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -48,4 +49,4 @@ Gesamtnettowert ohne MwSt.: 6578.66 €
 Beta Media AG
 Hauptstraße 22
 Tel: +49 221 299687
-Email: benjamin bauer@example.com
+Email: benjamin bauer@example com

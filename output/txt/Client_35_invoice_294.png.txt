@@ -1,33 +1,30 @@
-Reahn 
+Re
+hn
 g
 Bestell
-IN'
-04.
-Baffproder
+Efafjzcpder
 Vision Solutions AG
-Sebastian Wagner
-24
+Sebastian
 Wagner GmbH
-53115 Bonn
-scbastian.
-wagner@example.com
+5311
+Bonn
+sebastian.wagner@example com
 Umsatzsteuer-IdNr::
 DE673838258
 Zeichen Nr::
 ZN-856
 Bearbeiter:
-Herr
-Müller
+Herr Müller
 Telefon:
 +49 221 402488
 Telefax:
 +49 221 574688
-Lieferantennr:
+Lieferantennr::
 L-68518
 Anlieferadresse:
-73 Lieferstraße; 56359 Stadt
+73 Lieferstraße. 56359 Stadt
 Rechnungsanschrift:
-49 Rechnungsstraße; 66205 Stadt
+49 Rechnungsstraße, 66205 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -37,14 +34,13 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PH
 Beratung
-15.09.2025
-Stundc
-56.70
+15,09.2025
+Stunde
+56,70
 283.48
 Social Media Kampagne
-03.10.2025
+03,10.2025
 Projekt
 1169.09
 4676.35
@@ -60,8 +56,9 @@ Projekt
 1632.42
 Gesamtnettowert ohne MwSt.: 9665.98 €
 Vision Solutions AG
-Weg 24
-Tel: +49 221 402488
-Email: sebastian
-wagner@example.com
+Tel; +49 221 402488
+Email; scbastian wagnerC
+examplecom
+Wagner
+Weg
 Weg

@@ -11,18 +11,19 @@ mia.weber@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE772723435
-Zeichen Nr:
+Zeichen Nr::
 ZN-942
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 405631
 Telefax:
 +49 221 270110
 Lieferantennr:
-L-86617
+86617
 Anlieferadresse:
-86 Lieferstraße; 16820 Stadt
+86 Lieferstraße,
+6820 Stadt
 Rechnungsanschrift:
 80 Rechnungsstraße; 14069 Stadt
 Lieferbedingung:
@@ -40,8 +41,7 @@ Logo Erstellung
 Stk
 725.58
 725.58
-Domain
-Jahr)
+Domain (1 Jahr)
 28.09.2025
 Jahr
 14.42
@@ -51,9 +51,7 @@ Brand Design
 Projekt
 1247.23
 2494.45
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 3263.29 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-Frau
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

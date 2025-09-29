@@ -10,9 +10,9 @@ PLZ
 Stadt: 10117 Berlin
 Kunde: Marvin Becker
 Kontakt: Becker GmbH
-Email: marvin becker@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE378085701
-Zeichen Nr .: ZN-547
+Email: marvin. becker@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE378085701
+Zeichen Nr : ZN-547
 Bearbeiter: Herr Müller
 Telefon: +49 221 108871
 Telefax: +49 221 903003
@@ -36,7 +36,7 @@ Stk
 57.62
 230.48
 Erstellung
-Newsletter
+Newsle
 29.09.2025
 Projekt
 328.21
@@ -54,5 +54,6 @@ Projekt
 1251.46
 2502.92
 Mapping
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 6030.98 €
+etter

@@ -1,30 +1,33 @@
-Falwcöder
+fallzcöder
 Rechnung
 Bestellnummer: INV-1218
 Datum: 04.09.2025
 Vision Solutions AG
 Claudia Schneider
-24
+Weg 24
 Schneider AG
 53115 Bonn
-claudia.schneider@example. com
+claudia schneider@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE110974759
-Zeichen Nr.
+Zeichen Nr:
 ZN-530
-Bearbeiter:
+Bearbeiter;
 Herr Meier
 Telefon:
-+49 221 102417
++49
+221 102417
 Telefax:
 +49 221 816103
 Lieferantennr:
 L-78842
 Anlieferadresse:
-38 Lieferstraße, 82352 Stadt
+38 Lieferstraße
+82352 Stadt
 Rechnungsanschrift:
-Rechnungsstraße; 70779 Stadt
+Rechnungsstraße_
+70779 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -56,6 +59,5 @@ Projekt
 1099.13
 Gesamtnettowert ohne MwSt.
 10374.31 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank fur Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
-Weg

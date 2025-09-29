@@ -1,17 +1,15 @@
 Kunde:
-Falecöder;
+fallzcöder
 SimondSchmbdt
-simon. schmidt@example com
-Tech Media UG
+simon.schmidt@example com
+Tech Media
 Weg 3
 50678 Köln
 Bestellnummer:
-INBef{g8n$atum:
-20.08.2025
+InBe{bg8 Batum: 20.08.2025
 Umsatzsteuer-IdNr.
 DE177733584
-Zeichen
-Nr.
+Zeichen Nr
 ZN-423
 Bearbeiter
 Herr Meier
@@ -22,7 +20,8 @@ Telefax
 Lieferantennr.
 L-37716
 Anlieferadresse
-77 Lieferstraße, 87700 Stadt
+77 Lieferstraße
+87700 Stadt
 Rechnungsanschrift
 52 Rechnungsstraße, 28315 Stadt
 Lieferbedingung
@@ -45,9 +44,10 @@ Video Production
 Projekt
 1060.24
 1060.24
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 1570.32 €
 Tech Media UG
 Weg 3
 Tel: +49 221 756765
-Email: simon.schmidt@example. com
+Email: simon schmidt@example.com
+UG

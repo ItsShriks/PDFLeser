@@ -1,15 +1,16 @@
 Deutsche
 Rechnung
-1
+F
 Bestellnummer: INV-1238
 Telekom
 Datum: 06.09.2025
-Meine Firma GmbH
+Meine
+GmbH
 David Becker
 Musterstraße
 Becker GmbH
 12345 Musterstadt
-david.becker@example.com
+david becker@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
 DE253419271
@@ -17,16 +18,17 @@ Zeichen Nr:
 ZN-207
 Bearbeiter:
 Herr Meier
-Telefon:
+Telefon;
 +49 221 195312
 Telefax:
 +49 221 523578
 Lieferantennr:
 L-43167
 Anlieferadresse:
-67 Lieferstraße; 92624 Stadt
+67 Lieferstraße
+92624 Stadt
 Rechnungsanschrift:
-Rechnungsstraße; 84290 Stadt
+Rechnungsstraße, 84290 Stadt
 Lieferbedingung:
 EXW
 Material
@@ -43,7 +45,7 @@ Analytics Report
 Projekt
 930.80
 930.80
-Al Integration
+Integration
 18.09.2025
 Projekt
 1928.63
@@ -60,3 +62,4 @@ Jahr
 17.89
 Gesamtnettowert ohne MwSt.
 11354.31 €
+Firma

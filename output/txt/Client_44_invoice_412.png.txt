@@ -1,37 +1,37 @@
-Rechoyrg_
+Rechnyrs_
 he universität
 n:
-'G9,013.2025 d
+@5,013,2125 d
 Beta Tech Solutions AG
 Marc Schmidt
 Hauptstraße 90
 Schmidt GmbH
 10115 Berlin
-marc.schmidt@example. com
-Umsatzsteuer-IdNr.: DE977369408
+marc schmidt@example com
+Umsatzsteuer-IdNr.
+DE977369408
 Zeichen Nr.: ZN-857
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 582790
 Telefax: +49 221 441681
-Lieferantennr.=
-L-30416
+Lieferantennr : L-30416
 Anlieferadresse: 79 Lieferstraße, 57407
-Rechnungsanschrift: 4 Rechnungsstraße,
+Rechnungsanschrift:
+Rechnungsstraße,
 Stadt
 42781 Stadt
 Lieferbedingung: EXW
-1 AI Integration 17.09.2025 4 Projekt 722.34 2889.36
-2 Analytics Report 17.09.2025
-2 Projekt
+1 AI Integration 17.09.2025
+Projekt 722.34 2889.36
+2 Analytics Report 17.09.2025 2 Projekt
 380.40 760.80
-3 SEO Optimierung 16.09.2025 2 Stk 199.54 399.08
-4 Server Einrichtung
-21.09.2025
-2 Projekt 1439.10 2878.19
+3 SEO Optimierung
+16.09.2025 2 Stk 199.54 399.08
+Server Einrichtung
+21.09.2025 2 Projekt 1439.10 2878.19
 Gesamtnettowert ohne MwSt.: 6927.43 €
 Beta Tech Solutions AG
 Hauptstraße 90
 Tel: +49 221 582790
-Email:
-marc schmidt@example
+Email: marc.schmidt@exampl
 com

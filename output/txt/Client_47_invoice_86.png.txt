@@ -1,12 +1,13 @@
 Bestellnummer: INV-1086
-Rechnung
+RechnungF
 Datum: 16.08.2025
+<6
 Alpha Vision GmbH
 Lukas Schmidt
 Platz 18
 Schmidt GmbH
 80337 München
-lukas.schmidt@example.com
+lukas. schmidt@example.com
 Umsatzsteuer-IdNr::
 DE646252874
 Zeichen Nr::
@@ -14,9 +15,11 @@ ZN-294
 Bearbeiter:
 Herr Meier
 Telefon:
-+49 221 377606
++49
+221 377606
 Telefax:
-+49 221 642613
++49
+221 642613
 Lieferantennr::
 L-51887
 Anlieferadresse:
@@ -37,7 +40,7 @@ Video Editing
 Projekt
 932.06
 1864.12
-IT Wartung
+Wartung
 20.09.2025
 Monat
 494.16
@@ -48,9 +51,9 @@ Projekt
 430.22
 1290.66
 Gesamtnettowert ohne MwSt.: 4637.25 €
-Alpha Vision GmbH
+Alpha Vision GmbH 
 Platz 18
 Tel: +49 221 377606
-Email: lukas.schmidt@example.com
-GYER) 
-vcus
+Email: lukas schmidtoexample com
+(rer)
+wcugs

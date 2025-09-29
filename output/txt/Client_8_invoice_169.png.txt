@@ -7,11 +7,11 @@ Eva Müller
 Ring 50
 Müller AG
 44143 Dortmund
-eva.mueller@example com
+eva mueller@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE610791223
-Zeichen Nr:
+Zeichen Nr::
 ZN-275
 Bearbeiter:
 Herr Meier
@@ -22,7 +22,8 @@ Telefax:
 Lieferantennr:
 L-92043
 Anlieferadresse:
-19 Lieferstraße; 68262 Stadt
+19 Lieferstraße
+68262 Stadt
 Rechnungsanschrift:
 27 Rechnungsstraße, 30059 Stadt
 Lieferbedingung:
@@ -45,7 +46,7 @@ Drone Mapping
 30.09.2025
 Projekt
 651.01
-2604.05
+2604,05
 Explainer Video
 03.10.2025
 Projekt

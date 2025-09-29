@@ -4,14 +4,14 @@ Bestellnummer: INV-1410
 Datum: 27.08.2025
 Meine Firma GmbH
 Max Mustermann
-Musterstraße 1
+Musterstraße
 Musterfirma AG
 12345 Musterstadt
 max@muster de
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE264145615
-Zeichen Nr.
+Zeichen Nr::
 ZN-456
 Bearbeiter:
 Herr Müller
@@ -22,9 +22,10 @@ Telefax:
 Lieferantennr:
 L-45322
 Anlieferadresse:
-12 Lieferstraße, 89782 Stadt
+12 Lieferstraße
+89782 Stadt
 Rechnungsanschrift:
-2 Rechnungsstraße, 48303 Stadt
+2 Rechnungsstraße; 48303 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -48,4 +49,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 4366.58 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

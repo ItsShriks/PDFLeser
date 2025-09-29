@@ -1,4 +1,4 @@
-Falwcöder
+falecöder
 Rechnung
 Bestellnummer: INV-1190
 Datum: 30.08.2025
@@ -7,39 +7,40 @@ Kevin Becker
 Allee 90
 Becker GmbH
 60313 Frankfurt
-kevin becker@example.com
+kevin becker@example-com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
-DE650200196
-Zcichen Nr::
+Umsatzstcucr-IdNr :
+DF650200196
+Zeichen Nr::
 ZN-863
-Bcarbeiter:
-Herr Mcicr
-Telefon:
+Bearbeiter;
+Herr Meier
+Tclefon:
 +49 221 953652
-Teletax:
+Telefax:
 449 221 696274
 Lieferantennr:
 L-99826
-Anlicferadresse:
-19 Lieferstraße, 45887 Stadt
-Rechnungsanschrift:
+Anlieferadresse:
+19 Lieferstraße. 45887 Stadt
+Rechnungsanschrift;
 31 Rechnungsstraße, 37274 Stadt
 Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
 SEO Audit
-16.09.2025
+16,09,2025
 Stk
 148.64
 297.29
-Cloud Hosting
+Cloud
+Hosting
 02.10.2025
 Monat
 284.74
@@ -51,6 +52,5 @@ Projekt
 970.85
 Gesamtnettowert ohne MwSt.
 2407.12 €
-Viclen Dank für Ihre Bestcllung
-Bitte bewahren Sic dicsc
-Rechnung sorgfältig auf.
+Vielen Dank fur Ihre Bestellung,
+Bitte bewahren Sie diese Rechnung sorgfältig auf.

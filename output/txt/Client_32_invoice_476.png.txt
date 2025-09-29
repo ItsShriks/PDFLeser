@@ -1,34 +1,33 @@
 Rechnung
-um
-ner;eä-Ia7esche universität
-Dati
-m:
-d7o8.2025und
+un
+nera'-ln7esche universität
+Dati m:
+4708.2025und
 Vision Media AG
 Lukas Schmidt
 Weg 44
 Schmidt GmbH
 40216 Düsseldorf
-lukas. schmidt@example.com
+lukas
+schmidt@example com
 Umsatzsteuer-IdNr::
 DE787428132
-Zeichen Nr::
+Zeichen Nr:
 ZN-998
 Bearbeiter:
 Herr Meier
 Telefon:
 +49 221 252141
 Telefax:
-+49 221 941985
+449 221 941985
 Lieferantennr:
 L-96181
 Anlieferadresse:
-25 Lieferstraße, 26286 Stadt
+25 Lieferstraße; 26286 Stadt
 Rechnungsanschrift:
-42 Rechnungsstraße; 12417 Stadt
+42 Rechnungsstraße, 12417 Stadt
 Lieferbedingung:
 DDP
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -52,7 +51,8 @@ Stk
 1763.37
 Gesamtnettowert ohne MwSt.: 3919.27 €
 Vision Media AG
-Weg 44
-Tel: +49 221 252141
+44 = Tel: +49 221 252141
 Email: lukas.schmidt@exampl
 com
+Pos
+Weg

@@ -1,9 +1,9 @@
 Rechn
 9
-Bsutsche
+Dsutsche
 Bestellnumme
 INV-
-Datum
+Jatum
 10.08
 '2sekom
 Smart Tech GmbH
@@ -12,9 +12,9 @@ Allee 66
 Beispiel GmbH
 04115 Leipzig
 anna@beispiel.de
-Umsatzsteuer-IdNr .
+Umsatzsteuer-IdNr :
 DE953720534
-Zeichen Nr_
+Zeichen Nr. :
 ZN-890
 Bearbeiter:
 Frau Schmidt
@@ -22,7 +22,7 @@ Telefon:
 +49 221 948128
 Telefax:
 +49 221 203310
-Lieferantennr.-
+Lieferantennr :
 L-90414
 Anlieferadresse:
 29 Lieferstraße; 68805 Stadt
@@ -52,7 +52,8 @@ Server Setup
 Projekt
 978.40
 978.40
-Cloud Hosting
+Cloud
+Hosting
 15.09.2025
 Monat
 55.68

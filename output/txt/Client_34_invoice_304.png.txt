@@ -3,16 +3,16 @@ Bestellnumme
 304
 Datum:
 125
-UNIVERSITÄT BONN
+UNIVERSITAT BONN
 Vision Media AG
 Max Mustermann
 Weg 44
 Musterfirma AG
 40216 Düsseldorf
-max@muster de
-Umsatzsteuer-IdNr .:
+max@muster.de
+Umsatzsteuer-IdNr.:
 DE932657357
-Zeichen Nr
+Zeichen Nr.:
 ZN-104
 Bearbeiter:
 Herr Meier
@@ -20,10 +20,10 @@ Telefon:
 +49 221 835923
 Telefax:
 +49 221 475575
-Lieferantennr.
+Lieferantennr :
 L-23317
 Anlieferadresse:
-1 Lieferstraße, 57274 Stadt
+Lieferstraße, 57274 Stadt
 Rechnungsanschrift:
 27 Rechnungsstraße, 91630 Stadt
 Lieferbedingung:
@@ -57,7 +57,6 @@ Stk
 1027.32
 Gesamtnettowert ohne MwSt.: 8230.49 €
 Vision Media AG
-44
+Weg 44
 Tel: +49 221 835923
 Email: max@muster.de
-Weg

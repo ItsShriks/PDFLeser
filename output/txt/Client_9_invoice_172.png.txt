@@ -6,11 +6,12 @@ Paul Wagner
 Platz 3
 Wagner GmbH
 80333 München
-paul.wagner@example. com
+paul.wagner@example.com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE904997940
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-845
 Bearbeiter:
 Herr Müller
@@ -48,7 +49,7 @@ Stk
 191.96
 191.96
 Session
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 2671.06 €
-GEr)
-<gis
+Gaer)
+4a

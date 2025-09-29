@@ -7,11 +7,11 @@ Sophia Schneider
 Hauptstraße 18
 Schneider AG
 10178 Berlin
-sophia.schneider2 @example. com
+sophia schneider2 @example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE993279139
-Zeichen Nr.
+Zeichen Nr::
 ZN-616
 Bearbeiter:
 Herr Müller
@@ -22,7 +22,8 @@ Telefax:
 Lieferantennr:
 L-89563
 Anlieferadresse:
-Lieferstraße, 66547 Stadt
+6 Lieferstraße
+66547 Stadt
 Rechnungsanschrift:
 55 Rechnungsstraße; 41837 Stadt
 Lieferbedingung:
@@ -45,21 +46,17 @@ Social Media Kampagne
 Projekt
 347.95
 347.95
-IT Wartung
-19.09.2025
+Wartung
+19,09.2025
 Monat
-374.61
+374,.61
 1873.05
 Online Marketing
-04.10.2025
+10.2025
 Stk
-548.00
+548,00
 2740.02
 Gesamtnettowert ohne MwSt.
 6142.05 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie
-Rechnung für Ihre Unterlagen
-diese
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

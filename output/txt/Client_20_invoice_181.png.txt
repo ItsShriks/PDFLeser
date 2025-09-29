@@ -3,41 +3,41 @@ Rechnung
 Bestellnummer: INV-1181
 Datum: 21.08.2025
 Innovate Media KG
-Carina Weber
-Hauptstraße 5
+Carina Weher
+Hauptstraße
 Weber AG
 53113 Bonn
-carina.weber@example.com
+caria.-weber example-com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzstcucr-IdNr :
 DE560101989
-Zcichen Nr::
+Zeichen Nr::
 ZN-716
-Bcarbeiter:
+Bearbeiter;
 Herr Müller
-Telefon:
-+49 221 255386
-Teletax:
-+49 221 588562
+Tclefon:
+449 221 255386
+Telefax:
+449 221 588562
 Lieferantennr:
 L-98895
-Anlicferadresse:
-40 Lieferstraße, 93364 Stadt
-Rechnungsanschrift:
-54 Rechnungsstraße; 99124 Stadt
+Anlieferadresse:
+40 Lieferstraße. 93364 Stadt
+Rechnungsanschrift;
+Rechnungsstraße, 99124 Stadt
 Lieferbedingung:
 Frci Haus
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
-Print
-23.09.2025
+Print Design
+23,09,2025
 Stk
-110.17
+110,17
 330.52
 Brand Design
 02.10.2025
@@ -56,7 +56,6 @@ Projekt
 700.03
 Gesamtnettowert ohne MwSt.
 5068.65 €
-Vielen Dank fur Ihre
-Bestellung:
-Bitte bewahren Sie diese Rechnung sorgfältig auf.
-Design
+Viclen Dank tur Ibre
+Bestellung.
+Bitte bewahren Sie dicse Rechnung sorgfältig auf.

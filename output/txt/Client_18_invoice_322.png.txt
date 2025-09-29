@@ -2,17 +2,18 @@ tu
 technische universität
 dortmund
 Rechnung
-Bestellnummer: INV-1322 | Datum: 15.08.2025
+Bestellnummer: INV-1322
+Datum: 15.08.2025
 Beta Solutions AG
 Claudia Schneider
 Bahnhofstraße 23
 Schneider AG
 20095 Hamburg
-claudia schneider@example.com
+claudia schneider@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE866322987
-Zeichen Nr.
+Zeichen Nr::
 ZN-943
 Bearbeiter:
 Frau Schmidt
@@ -54,7 +55,7 @@ AI Integration
 Projekt
 1979.67
 9898.36
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 18915.02 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese Rechnung sorgfältig auf:
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfaltig auf

@@ -1,15 +1,16 @@
-@ BoSCH
-322
-Jamm
+Pachnung
+Imm
+atum
+2235 ClA]
 Nova Tech UG
 Clara Koch
 Ring 28
 Koch AG
 80336 München
-clara koch@example. com
-Umsatzsteuer-IdNr.:
+clara koch@example com
+Umsatzsteuer-IdNr.=
 DE722629472
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-232
 Bearbeiter:
 Frau Schmidt
@@ -17,10 +18,11 @@ Telefon:
 +49 221 155872
 Telefax:
 +49 221 767002
-Lieferantennr.=
+Lieferantennr.:
 L-53514
 Anlieferadresse:
-69 Lieferstraße, 36910 Stadt
+69
+Lieferstraße, 36910 Stadt
 Rechnungsanschrift:
 68 Rechnungsstraße, 86130 Stadt
 Lieferbedingung:
@@ -53,11 +55,8 @@ IT Wartung
 Monat
 487.03
 974.07
-Gesamtnettowert ohne MwSt. : 2644.42 €
+Gesamtnettowert ohne MwSt.: 2644.42 €
 Nova Tech UG
-28
-Tel:
-+49 221 155872
-Email: clara.koch@example
-com
-Ring
+Ring 28
+Tel: +49 221 155872
+Email: clara koch@example com

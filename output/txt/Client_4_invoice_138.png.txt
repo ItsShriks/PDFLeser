@@ -3,14 +3,15 @@ Rechnung
 Bestellnummer: INV-1138
 Datum: 04.09.2025
 Firma: Vision Media AG
-Adresse: Weg 44
+Adresse:
+44
 PLZ
 Stadt: 40216 Düsseldorf
 Kunde: Lea Koch
 Kontakt: Koch AG
-Email: lea. koch@example. com
+Email: lea.koch@example.com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE688831608
-Zeichen Nr .: ZN-313
+Zeichen Nr : ZN-313
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 685659
 Telefax: +49 221 564100
@@ -44,5 +45,6 @@ Grafikdesign
 Stk
 379.73
 1518.94
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 3555.90 €
+Weg

@@ -3,29 +3,28 @@ BOSCH
 Bestellnummer: INV-1245
 Datum: 06.09.2025
 Vision Media AG
-Claudia Schneider
-Weg 44
+Claudia Schncider
 Schneider AG
 40216 Düsseldorf
-claudia .schneider@example. com
+claudia schneider@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE609196628
-Zeichen Nr.=
+Zeichen Nr;:
 ZN-848
-Bcarbeiter:
+Bearbeiter:
 Herr Mcicr
 Telefon:
 +49 221 435311
 Telefax:
 +49 221 369240
-Licfcrantennr:
+Licferantennr:
 L-55119
 Anlieferadresse:
-94 Lieferstraße; 24387 Stadt
+94 Lieferstraße. 24387 Stadt
 Rechnungsanschrift:
-Rechnungsstraße; 14644 Stadt
-Lieferbedingung:
+63 Rechnungsstraße. 14644 Stadt
+Lieferbedingung;
 Frci Haus
 Pos
 Material Bezeichnung
@@ -39,22 +38,19 @@ Cloud Hosting
 28.09.2025
 Monat
 269.17
-538.34
-AI Modell
-Training
+538,34
+AI Modell Training
 28.09.2025
 Projekt
 1715.02
 1715.02
-Server
-Einrichtung
+Server Einrichtung
 29.09.2025
 Projekt
 455.86
 911.72
 Gesamtnettowert ohne MwSt.
 3165.08 €
-Vielen Dank fur Ihren
-Bitte bewahren Sie diese Rechnung für Ihre
-Unterlagen auf.
-Auftrag
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung fur Ihre Unterlagen auf:
+Weg 7

@@ -1,25 +1,28 @@
-Rechni
-uvDeutsche
+Rechnr
+9
+eutsche
 Bestellnumine
-Datunn:
-C.c8.
-2oelekom
+INV-1
+atun:
+C.u8 _
+s2elekom
 Prime Media GmbH
 Anna Beispiel
 Allee 21
 Beispiel GmbH
-04111 Leipzig
+0411
+Leipzig
 anna@beispiel.de
 Umsatzsteuer-IdNr::
 DE405109922
-Zeichen Nr::
+Zeichen Nr:
 ZN-826
 Bearbeiter:
 Herr Meier
 Telefon:
 +49 221 795104
 Telefax:
-+49 221 758138
+449 221 758138
 Lieferantennr:
 L-68503
 Anlieferadresse:
@@ -28,7 +31,6 @@ Rechnungsanschrift:
 30 Rechnungsstraße; 78692 Stadt
 Lieferbedingung:
 Frei Haus
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -53,7 +55,7 @@ Stunde
 Gesamtnettowert ohne MwSt.: 901.20 €
 Prime Media GmbH
 Allee 21
+449 221 795104
+Email: anna@beispiel de
+Pos
 Tel:
-221 795104
-Email: anna@beispiel.de
-+49

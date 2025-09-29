@@ -9,7 +9,8 @@ Nina Richter
 Ring 22
 Richter AG
 44135 Dortmund
-nina richter@example.com
+nina
+richter@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE179521772
@@ -24,12 +25,14 @@ Telefax:
 Lieferantennr:
 L-83932
 Anlieferadresse:
-53 Lieferstraße; 40217 Stadt
+53 Lieferstraße
+40217 Stadt
 Rechnungsanschrift:
 24 Rechnungsstraße; 28007 Stadt
 Lieferbedingung:
 Frei Haus
-Pos   Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME

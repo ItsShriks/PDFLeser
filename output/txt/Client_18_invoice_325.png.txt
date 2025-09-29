@@ -1,4 +1,4 @@
-KOLN
+{
 Rechnung
 Bestellnummer: INV-1325
 Datum: 03.09.2025
@@ -7,11 +7,11 @@ Simon Schmidt
 Ring 45
 Schmidt GmbH
 80331 München
-simon schmidt@example com
+simon.schmidt@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE755834369
-Zeichen Nr.
+Zeichen Nr::
 ZN-424
 Bearbeiter:
 Herr Müller
@@ -24,7 +24,7 @@ L-96040
 Anlieferadresse:
 27 Lieferstraße, 44007 Stadt
 Rechnungsanschrift:
-78 Rechnungsstraße; 19108 Stadt
+78 Rechnungsstraße, 19108 Stadt
 Lieferbedingung:
 EXW
 Pos Material Bezeichnung
@@ -43,7 +43,8 @@ Machine Learning Modell
 Projekt
 2324.80
 11624.00
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 12173.43 €
-Vielen Dank für Ihre Bestellung .
-Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfältig auf:
+KKÖLN

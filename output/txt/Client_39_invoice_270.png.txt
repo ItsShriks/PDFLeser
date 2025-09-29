@@ -1,15 +1,16 @@
-@ BoSCcH
-322
-Jamm
+Pachnung
+Imm
+atum
+023;; ClA]
 Alpha Consulting GmbH
 Marie Weber
 Platz 27
 Weber AG
 70176 Stuttgart
-marie.weber@example.com
-Umsatzsteuer-IdNr.:
+marie.weber@example com
+Umsatzsteuer-IdNr.=
 DE847604329
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-917
 Bearbeiter:
 Herr Meier
@@ -17,7 +18,7 @@ Telefon:
 +49 221 507902
 Telefax:
 +49 221 293667
-Lieferantennr.=
+Lieferantennr.:
 L-88100
 Anlieferadresse:
 76 Lieferstraße, 18262 Stadt
@@ -53,8 +54,8 @@ IT Wartung
 Monat
 228.51
 914.05
-Gesamtnettowert ohne MwSt. : 5125.58 €
+Gesamtnettowert ohne MwSt.: 5125.58 €
 Alpha Consulting GmbH
 Platz 27
 Tel: +49 221 507902
-Email: marie.weber@example. com
+Email: marie.weber@example com

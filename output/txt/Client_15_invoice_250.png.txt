@@ -1,5 +1,5 @@
 Rechnung
-[jajjpeod2z
+[jajpcpder
 Bestellnummer: INV-1250
 Datum: 19.08.2025
 Smart Solutions GmbH
@@ -9,23 +9,23 @@ Becker GmbH
 50670 Köln
 kevin becker@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE401042667
-Zeichen Nr.=
+Zeichen Nr;:
 ZN-915
-Bcarbeiter:
+Bearbeiter:
 Herr Mcicr
 Telefon:
 +49 221 947385
 Telefax:
 +49 221 160909
-Licfcrantennr:
-L-56890
+Licferantennr:
+[56890
 Anlieferadresse:
-92 Lieferstraße; 77141 Stadt
+92 Lieferstraße. 77141 Stadt
 Rechnungsanschrift:
-23 Rechnungsstraße; 76693 Stadt
-Lieferbedingung:
+23 Rechnungsstraße. 76693 Stadt
+Lieferbedingung;
 Frci Haus
 Pos
 Material Bezeichnung
@@ -47,7 +47,5 @@ Projekt
 1371.37
 Gesamtnettowert ohne MwSt.
 2318.90 €
-Vielen Dank fur Ihren
-Bitte bewahren Sie diese Rechnung für Ihre
-Unterlagen auf.
-Auftrag
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung fur Ihre Unterlagen auf:

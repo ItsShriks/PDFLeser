@@ -1,17 +1,19 @@
 Rechnung
-hun
-magn ila3sche universität
-Dat Im: 05.
-05,09,20251d
+un
+mee
+@Yia3sche universität
+Dat Im: 05.09.
+99.20251d
+or
 Design & Co
 Daniel Wagner
-Kreativstraße 9
+Kreativstraße
 Wagner GmbH
 10115 Hamburg
-daniel.wagner@example.com
-Umsatzsteuer-IdNr .
+daniel.wagner@example. com
+Umsatzsteuer-IdNr :
 DE886081099
-Zeichen Nr_
+Zeichen Nr. :
 ZN-264
 Bearbeiter:
 Frau Schmidt
@@ -19,12 +21,12 @@ Telefon:
 +49 221 301508
 Telefax:
 +49 221 536667
-Lieferantennr.-
+Lieferantennr :
 L-52317
 Anlieferadresse:
-10 Lieferstraße, 87934 Stadt
+10 Lieferstraße; 87934 Stadt
 Rechnungsanschrift:
-28 Rechnungsstraße, 94571 Stadt
+28 Rechnungsstraße; 94571 Stadt
 Lieferbedingung:
 DDP
 Pos
@@ -54,9 +56,7 @@ AI Integration
 Projekt
 1979.20
 9895.98
-Gesamtnettowert ohne MwSt.: 13834.64 €
-Design & Co
-Kreativstraße 9
+Gesamtnettowert ohne MwSt. : 13834.64 €
+Design & Co = Kreativstraße
 Tel: +49 221 301508
-Email: daniel.wagner@example
-com
+Email: daniel.wagner@example com

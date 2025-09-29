@@ -9,9 +9,10 @@ Adresse: Bahnhofstraße 23
 PLZ / Stadt: 20095 Hamburg
 Kunde: Carina Weber
 Kontakt: Weber AG
-Email: carina.weber@example.com
+Email: carina.weber@exampl
+com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE890262485
-Zeichen Nr: ZN-613
+Zeichen Nr:: ZN-613
 Bearbeiter: Herr Meier
 Telefon: +49 221 678549
 Telefax: +49 221 858153
@@ -29,7 +30,7 @@ Gesamtpreis
 PE
 Bezeichnung
 Server Einrichtung
-02.10.2025
+10.2025
 Projekt
 617.44
 617.44

@@ -1,35 +1,35 @@
-UNIVERSITÄT BONN
+UNIVERSITÄTBONN
 Rechnung
 Bestellnummer: INV-1183
 Datum: 06.09.2025
 Alpha Media GmbH
 Sophia Schneider
-Platz 3
+Platz
 Schneider AG
 80333 München
-sophia.schneider2@example.com
+sophia schneider2 @example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzstcucr-IdNr :
 DE278224930
-Zcichen Nr::
+Zeichen Nr::
 ZN-409
-Bcarbeiter:
-Herr Mcicr
-Telefon:
+Bearbeiter;
+Herr Meicr
+Tclefon:
 +49 221 633621
-Teletax:
-+49 221 446304
+Telefax:
+449 221 446304
 Lieferantennr:
 L-73993
-Anlicferadresse:
-94 Lieferstraße; 30213 Stadt
-Rechnungsanschrift:
-Rechnungsstraße, 24535 Stadt
+Anlieferadresse:
+94 Lieferstraße, 30213 Stadt
+Rechnungsanschrift;
+Rechnungsstraße; 24535 Stadt
 Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
 Menge
 ME
 Preis in €
@@ -56,6 +56,6 @@ Stk
 307.01
 Gesamtnettowert ohne MwSt.
 7096.01 €
-Vielen Dank fur Ihre
-Bestellung:
-Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Viclen Dank tur Ibre
+Bestellung.
+Bitte bewahren Sie dicse Rechnung sorgfältig auf.

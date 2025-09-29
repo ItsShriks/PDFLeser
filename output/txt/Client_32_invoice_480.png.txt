@@ -1,23 +1,24 @@
 Rechnunc
 Bestellnummer:
-Datum:
+Datum: 1-
 UNIVERSITÄT BONN
 Prime Solutions GmbH
 Marvin Becker
 Allee 99
 Becker GmbH
 10178 Berlin
-marvin becker@example. com
+marvin.
+becker@example.com
 Umsatzsteuer-IdNr::
 DE648173333
-Zeichen Nr::
+Zeichen Nr:
 ZN-197
 Bearbeiter:
 Herr Meier
 Telefon:
-+49 221 31161
++49 221 311617
 Telefax:
-+49 221 516249
+449 221 516249
 Lieferantennr:
 L-82226
 Anlieferadresse:
@@ -26,7 +27,6 @@ Rechnungsanschrift:
 89 Rechnungsstraße; 58183 Stadt
 Lieferbedingung:
 EXW
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -43,8 +43,10 @@ Logo Erstellung
 Stk
 290.45
 290.45
-Gesamtnettowert ohne MwSt.:: 923.26 €
+Gesamtnettowert ohne MwSt.: 923.26 €
 Prime Solutions GmbH
 Allee 99
 Tel: +49 221 311617
-Email: marvin becker@example. com
+Email: marvin beckeroexampl
+com
+Pos

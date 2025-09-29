@@ -1,30 +1,30 @@
-Früb
+früh
 2028
 Next Tech GmbH
 Marc Schmidt
 Platz 33
 Schmidt GmbH
 80335 München
-marc schmidt@example. com
+marc schmidt@example com
 Umsatzsteuer-IdNr::
 DE319180133
-Zeichen Nr::
+Zeichen Nr:
 ZN-462
 Bearbeiter:
 Herr Müller
 Telefon:
 +49 221 768023
 Telefax:
-+49 221 814338
+449 221 814338
 Lieferantennr:
 L-74564
 Anlieferadresse:
-66 Lieferstraße, 68490 Stadt
+66 Lieferstraße
+68490 Stadt
 Rechnungsanschrift:
 61 Rechnungsstraße; 27234 Stadt
 Lieferbedingung:
 Frei Haus
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -39,10 +39,11 @@ Stunde
 Al Modell Training
 01.10.2025
 Projekt
-586.98
+686.98
 686.98
 Gesamtnettowert ohne MwSt.: 1481.36 €
-Next Tech GmbH
-Platz 33 _
+Next Tech GmbH 
+Platz 33
 Tel: +49 221 768023
-Email: marc.schmidt@example.com
+Email: marc schmidt@example com
+Pos

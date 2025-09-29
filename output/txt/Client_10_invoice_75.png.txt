@@ -7,29 +7,31 @@ Laura Müller
 Platz 56
 Müller AG
 70173 Stuttgart
-laura.mueller@example.com
+laura_mucller@exampl
+'com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
-DE181620498
-Zcichen Nr:
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ):
+DEI81620498
+Zeichen
 ZN-889
 Bcarbeiter:
 Frau Schmidt
 Telefon:
 +49 221 525358
-Telefax:
+Telefax;
 +49 221 135715
-Licferantennr:
-L44425
+Lieferantennr;
+L-44425
 Anlieferadresse:
-Lieferstraße; 43301 Stadt
+Lieferstraße. 43301 Stadt
 Rechnungsanschrift:
 94 Rechnungsstraße, 54588 Stadt
-Licferbedingung:
+Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -37,7 +39,7 @@ PE
 Logo Erstellung
 18.09.2025
 Stk
-657.52
+657.32
 1972.56
 Video Production
 01.10.2025
@@ -52,8 +54,8 @@ Projekt
 UI Prototyping
 28.09.2025
 Projekt
-896.75
-4483.77
-Gesamtnettowert ohne MwSt
-11497.98 €
-Menge
+896,75
+4483,77
+Gesamtnettowert ohne MwSt.
+1/497.98 €
+Nr:

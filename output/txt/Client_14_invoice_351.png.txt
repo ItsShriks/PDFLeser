@@ -1,5 +1,5 @@
 Rechnung
-[jajjpeod2z
+[jajpcpder
 Bestellnummer: INV-1351
 Datum: 27.08.2025
 Design & Co
@@ -7,11 +7,11 @@ Miriam Richter
 Kreativstraße 9
 Richter AG
 10115 Hamburg
-miriam richter@example. com
+miriam .richter@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE353406950
-Zeichen Nr:
+Zeichen Nr::
 ZN-364
 Bearbeiter:
 Herr Meier
@@ -25,7 +25,7 @@ Anlieferadresse:
 39 Lieferstraße, 84376 Stadt
 Rechnungsanschrift:
 5 Rechnungsstraße, 59875 Stadt
-Lieferbedingung
+Lieferbedingung:
 EXW
 Material
 Preis in
@@ -49,4 +49,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 1960.07 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

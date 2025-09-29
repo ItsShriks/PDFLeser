@@ -1,32 +1,33 @@
 Deutsche
 Kunde:
-P
-Simon Schmidt
-Schmidt GmbH
+F
+Sichodchmbdt
 Telekom
-simon.schmidt@example.com
+simon schmidt@example com
 Beta Media AG
 Hauptstraße 22
 04113 Leipzig
 Bestellnummer:
-1Me9h9g Batum:-
-05.09.2025
-Umsatzsteuer-IdNr:
+1Meghng%atum: 05.09.2025
+Umsatzsteuer-IdNr.
 DE882721645
 Zeichen Nr.
 ZN-651
 Bearbeiter
-Frau Schmidt
+Schmidt
 Telefon
-+49 221 406778
++49 221
+406778
 Telefax
 +49 221 638714
 Lieferantennr:
 L-70998
 Anlieferadresse
-98 Lieferstraße; 96481 Stadt
+98 Lieferstraße
+96481 Stadt
 Rechnungsanschrift
-Rechnungsstraße; 31332 Stadt
+Rechnungsstraße
+31332 Stadt
 Lieferbedingung
 EXW
 Pos
@@ -38,7 +39,7 @@ Preis in €
 Gesamtpreis
 PE
 SEO Audit
-27.09.2025
+27,.09.2025
 Stk
 202.89
 1014.43
@@ -48,7 +49,7 @@ Projekt
 406.26
 812.51
 Cloud Hosting
-18.09.2025
+18,09.2025
 Monat
 257.04
 771.12
@@ -57,4 +58,5 @@ Gesamtnettowert ohne MwSt.
 Beta Media AG
 Hauptstraße 22
 Tel: +49 221 406778
-Email: simon.schmidt@example.com
+Email: simon schmidt@example com
+Frau

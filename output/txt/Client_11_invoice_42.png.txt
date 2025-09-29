@@ -4,27 +4,28 @@ Bestellnummer: INV-1042
 Datum: 27.08.2025
 Next Consulting GmbH
 Laura Müller
-Platz 7
+Platz
 Müller AG
 70179 Stuttgart
-laura.mueller@example.com
+laura.mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE596343227
-Zeichen Nr.
+Zeichen Nr::
 ZN-689
 Bearbeiter:
 Herr Meier
 Telefon:
 +49 221 532079
 Telefax:
-+49 221 333949
++49
+221 333949
 Lieferantennr:
 L-66972
 Anlieferadresse:
 3 Lieferstraße, 30271 Stadt
 Rechnungsanschrift:
-6 Rechnungsstraße; 66967 Stadt
+Rechnungsstraße; 66967 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -52,7 +53,5 @@ Stk
 2347.70
 Gesamtnettowert ohne MwSt.
 4271.28 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

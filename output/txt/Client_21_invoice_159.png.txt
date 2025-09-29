@@ -1,13 +1,12 @@
 Kunde:
 Isabel Müller
 Müller AG
-@8)
-isabel mueller@example com
+isabel.mueller@example com
 Delta Media GmbH
 Bahnhofstraße 28
 40217 Düsseldorf
 Bestellnummer:
-IRegBy Batum: 
+IRveqhBg }Batum:
 31.08.2025
 Umsatzsteuer-IdNr.
 DE551240460
@@ -22,9 +21,11 @@ Telefax
 Lieferantennr.
 L-93002
 Anlieferadresse
-83 Lieferstraße; 57259 Stadt
+83 Lieferstraße
+57259 Stadt
 Rechnungsanschrift
-36 Rechnungsstraße, 19640 Stadt
+36 Rechnungsstraße
+19640 Stadt
 Lieferbedingung
 EXW
 Pos
@@ -41,7 +42,7 @@ Monat
 341.07
 1023.20
 Hosting
-Monate)
+3 Monate)
 02.10.2025
 Pauschal
 92.73
@@ -50,10 +51,14 @@ Support
 16.09.2025
 Monat
 481.23
-1924.91
-Gesamtnettowert ohne MwSt.
+1924,91
+Gesamtnettowert
+MwSt.
 3319.03 €
 Delta Media GmbH
-Bahnhofstraße 28 = Tel: +49 221 769253
-Email: isabel.mueller@example com
+Bahnhofstraßse 28
+Tel: +49 221 769253
+Email: isabel mueller@example com
 Grer)
+0a
+ohne

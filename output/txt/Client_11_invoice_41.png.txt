@@ -4,14 +4,14 @@ Bestellnummer: INV-1041
 Datum: 10.09.2025
 Innovate Tech UG
 Daniel Wagner
-Hauptstraße 7
+Hauptstraße
 Wagner GmbH
 04107 Leipzig
-daniel.wagner@example.com
+daniel.wagner@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE213218506
-Zeichen Nr.
+Zeichen Nr::
 ZN-524
 Bearbeiter:
 Herr Müller
@@ -22,7 +22,7 @@ Telefax:
 Lieferantennr:
 L-46710
 Anlieferadresse:
-72 Lieferstraße; 41488 Stadt
+72 Lieferstraße, 41488 Stadt
 Rechnungsanschrift:
 49 Rechnungsstraße; 21645 Stadt
 Lieferbedingung:
@@ -46,13 +46,11 @@ Projekt
 639.47
 639.47
 Logo Erstellung
-26.09.2025
+26,09.2025
 Stk
 458.78
 1835.13
 Gesamtnettowert ohne MwSt.
 4580.09 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

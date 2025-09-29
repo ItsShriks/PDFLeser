@@ -1,32 +1,32 @@
 Rechnung
-[afjzcpder
-Bestellnummer: INV-1434
-Datum: 01.09.2025
+BaJjzcpder
+BestellnamnmeroIN9-2025
 Rechnung
 Vision Solutions AG
 Laura Müller
 Weg 24
 Müller AG
 53115 Bonn
-laura.mueller@example com
+laura.mueller@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr: :
 DE421161403
-Zeichen Nr: 
+Zeichen
 ZN-442
 Bearbeiter:
 Herr Meier
 Telefon:
 +49 221 428601
 Telefax:
-+49 221 610102
-Lieferantennr::
++49
+221 610102
+Lieferantennr :
 L-44553
 Anlieferadresse:
-16 Lieferstraße, 42773 Stadt
+16 Lieferstraße; 42773 Stadt
 Rechnungsanschrift:
 71 Rechnungsstraße, 38619 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
@@ -51,9 +51,11 @@ Photography Session
 Stk
 386.45
 1545.82
-Gesamtnettowert ohne MwSt. : 9411.52 €
+Gesamtnettowert ohne MwSt.: 9411.52 €
 Vision Solutions AG
-24
+Weg 24
 Tel: +49 221 428601
-Email: laura mueller@example com
-Weg
+Email:
+mueller@example com
+Nr :
+laura.

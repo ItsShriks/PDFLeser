@@ -1,5 +1,5 @@
 tu
-technische universktdecker
+technische universfinfiecker
 Becker GmbH
 dortmund
 jonas becker@example.com
@@ -7,9 +7,9 @@ Alpha Tech GmbH
 Hauptstraße 12
 10117 Berlin
 Bestellnummer:
-1Meq'94 %atum:
+1M8q9y Batum:
 19.08.2025
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr.
 DE247044727
 Zeichen Nr.
 ZN-907
@@ -22,9 +22,10 @@ Telefax
 Lieferantennr:
 L-83558
 Anlieferadresse
-68 Lieferstraße; 77296 Stadt
+68 Lieferstraße
+77296 Stadt
 Rechnungsanschrift
-97 Rechnungsstraße, 92507 Stadt
+97 Rechnungsstraße; 92507 Stadt
 Lieferbedingung
 EXW
 Pos
@@ -50,4 +51,4 @@ Gesamtnettowert ohne MwSt.
 Alpha Tech GmbH
 Hauptstraße 12
 Tel: +49 221 871324
-Email: jonas becker@example com
+Email: jonas beckervexample com

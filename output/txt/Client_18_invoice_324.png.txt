@@ -9,16 +9,16 @@ Miriam Richter
 Hauptstraße 18
 Richter AG
 10178 Berlin
-miriam richter@example com
+miriam richter@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE390164815
-Zeichen Nr.
+Zeichen Nr::
 ZN-697
 Bearbeiter:
 Frau Schmidt
 Telefon:
-449 221 883373
++49 221 883373
 Telefax:
 +49 221 378658
 Lieferantennr:
@@ -55,7 +55,7 @@ Drone Mapping
 Projekt
 403.90
 1615.61
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 6586.25 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese Rechnung sorgfältig auf:
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfaltig auf

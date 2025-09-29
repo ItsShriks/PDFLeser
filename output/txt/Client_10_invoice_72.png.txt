@@ -1,36 +1,37 @@
 Rechnung
-Bestcllnummer: INV-1072
+Bestellnummer: INV-1072
 Datum: 03.09.2025
 UNIVERSITÄT BONN
 Nova Tech UG
 Marc Schmidt
-28
+Ring 28
 Schmidt GmbH
 80336 München
-marc_
-schmidt@example.com
+marc schmidt@example
+coM
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ):
 DE794494553
-Zcichen Nr:
+Zeichen
 ZN-546
 Bcarbeiter:
-Herr Mcicr
+Hcrr Mcicr
 Telefon:
 +49 221 900207
-Telefax:
+Telefax;
 +49 221 674271
-Licferantennr:
+Lieferantennr;
 L-66981
 Anlieferadresse:
-56 Lieferstraße, 95783 Stadt
+56 Lieferstrale. 95783 Stadt
 Rechnungsanschrift:
 31 Rechnungsstraße, 61976 Stadt
-Licferbedingung:
+Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -39,18 +40,17 @@ Prototype Design
 04.10.2025
 Projekt
 850.63
-3402.51
+3402.31
 Print Design
 15.09.2025
 Stk
 274.31
 1097.23
-IT Wartung
+Wartung
 25.09.2025
 Monat
 447.51
 1342.52
 Gesamtnettowert ohne MwSt.
 5842.26 €
-Ring
-Menge
+Nr:

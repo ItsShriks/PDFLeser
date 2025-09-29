@@ -11,7 +11,7 @@ david .becker@example. com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE397847703
-Zeichen Nr:
+Zeichen Nr.:
 ZN-959
 Bearbeiter:
 Herr Müller
@@ -25,17 +25,17 @@ Anlieferadresse:
 20 Lieferstraße, 93427 Stadt
 Rechnungsanschrift:
 54 Rechnungsstraße, 62587 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Datenanalyse
 21.09.2025
-Projekt 511.43
+Projekt
+511.43
 1534.28
 Analytics Report
 30.09.2025
@@ -43,5 +43,5 @@ Projekt 326.09
 326.09
 Gesamtnettowert ohne MwSt.
 1860.37 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

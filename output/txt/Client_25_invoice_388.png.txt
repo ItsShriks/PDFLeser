@@ -1,17 +1,17 @@
 Deutsche
 Kunde:
-P
-BcipiecispibHF
+F
+BcispiecispibH
 Telekom
 anna@beispiel.de
 Design & Co
-Kreativstraße 9
+Kreativstraße
 10115 Hamburg
-Bestellnummer: INV-1388
-29.08.2025
-Umsatzsteucr-IdNr:
+Rechnung
+Bestellnummer: INV-1388 | Datum: 29.08.2025
+Umsatzsteuer-IdNr.
 DE185943475
-Zeichen Nr.
+Zeichen Nr:
 ZN-339
 Bearbeiter
 Frau Schmidt
@@ -19,21 +19,23 @@ Telefon
 +49 221 975312
 Telefax
 +49 221 698432
-Lieferantennr:
+Lieferantennr.
 L-38917
 Anlieferadresse
-68 Lieferstraße; 27922 Stadt
+68 Lieferstraße, 27922
 Rechnungsanschrift
-Rechnungsstraße; 53979 Stadt
+Rechnungsstrale. 53979 Stadt
 Lieferbedingung
 DDP
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
-ME
+Menge
+MF
 Preis in €
 Gesamtpreis
-PE
+PF
 Drohnenaufnahmen
 02.10.2025
 Stunde
@@ -45,21 +47,19 @@ Stk
 342.80
 1028.41
 App UI Design
-15.09.2025
-Projckt
+15.09,2025
+Projekt
 1250.78
 3752.34
-UX Rcscarch
+UX Rescarch
 16.09.2025
 Projekt
 785.05
 785.05
 Gesamtnettowert ohne MwSt.
 5985.61 €
-& Co
-Kreativstraße 9
-Tel: +49 221 975312
-Email: anna@beispielde
-Rechugg BDatum:
-Menge
 Design
+Kreativstrabe
+Tel: 449 221 975312
+Email: annatobeispielde
+Stadt

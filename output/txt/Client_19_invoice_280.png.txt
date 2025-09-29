@@ -1,6 +1,7 @@
 BOSCH
 Rechnung
-Bestellnummer: INV-1280 | Datum: 16.08.2025
+Bestellnummer: INV-1280
+Datum: 16.08.2025
 Tech Prime UG
 Paul Wagner
 Weg 91
@@ -8,9 +9,9 @@ Wagner GmbH
 40212 Düsseldorf
 paul.wagner@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE833245388
-Zeichen Nr:
+Zeichen Nr.:
 ZN-989
 Bearbeiter:
 Herr Müller
@@ -21,15 +22,14 @@ Telefax:
 Lieferantennr:
 L-15049
 Anlieferadresse:
-69 Lieferstraße, 49025 Stadt
+Lieferstraße, 49025 Stadt
 Rechnungsanschrift:
 97 Rechnungsstraße, 53351 Stadt
-Lieferbedingung
+Lieferbedingung:
 EXW
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Marketing Strategy
@@ -42,5 +42,5 @@ Projekt 711.74
 1423.48
 Gesamtnettowert ohne MwSt.
 4734.24 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

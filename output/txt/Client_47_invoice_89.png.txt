@@ -1,6 +1,8 @@
+F
+RechnungF
 Bestellnummer: INV-1089
-Rechnung
 Datum: 21.08.2025
+KÖLN
 Prime Vision GmbH
 David Becker
 Allee 90
@@ -12,13 +14,15 @@ DE175081681
 Zeichen Nr::
 ZN-477
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
-+49 221 780441
++49
+221 780441
 Telefax:
-+49 221 404722
++49
+221 404722
 Lieferantennr::
-L-96231
+96231
 Anlieferadresse:
 25 Lieferstraße; 30737 Stadt
 Rechnungsanschrift:
@@ -28,7 +32,6 @@ Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -37,8 +40,7 @@ Content Erstellung
 Stk
 158.95
 476.84
-Domain
-Jahr)
+Domain (1 Jahr)
 03.10.2025
 Jahr
 14.76
@@ -52,7 +54,5 @@ Gesamtnettowert ohne MwSt.: 654.15 €
 Prime Vision GmbH
 Allee 90
 Tel: +49 221 780441
-Email: david.becker@example.com
-TG
-KKÖLN
-Frau
+Email: david_becker@example com
+Menge

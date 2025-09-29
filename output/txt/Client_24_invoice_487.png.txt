@@ -1,18 +1,16 @@
 Kunde:
-1
 Lukas Schmidt
+KÖLN
 Schmidt GmbH
-lukas .schmidt@example.com
+lukas.schmidt@example com
 Next Media GmbH
 Platz 12
 44137 Dortmund
 Bestellnummer:
-INBefhpyn%atum:
-04.09.2025
+INBefhgy Batum: 04.09.2025
 Umsatzsteuer-IdNr.
 DE892193607
-Zeichen
-Nr.
+Zeichen Nr
 ZN-445
 Bearbeiter
 Herr Müller
@@ -23,7 +21,8 @@ Telefax
 Lieferantennr.
 L-53270
 Anlieferadresse
-36 Lieferstraße, 47839 Stadt
+36 Lieferstraße
+47839 Stadt
 Rechnungsanschrift
 3 Rechnungsstraße, 59831 Stadt
 Lieferbedingung
@@ -56,5 +55,5 @@ Gesamtnettowert ohne MwSt.
 Next Media GmbH
 Platz 12
 Tel: +49 221 697741
-Email: lukas.schmidt@example.com
-KÖLN
+Email; lukas schmidt@example.com
+LO

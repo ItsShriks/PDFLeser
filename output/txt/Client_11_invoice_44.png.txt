@@ -6,11 +6,11 @@ Sina Müller
 Musterstraße
 Müller AG
 12345 Musterstadt
-sina.mueller@example. com
+sina. mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE472718300
-Zeichen Nr.
+Zeichen Nr::
 ZN-382
 Bearbeiter:
 Herr Müller
@@ -21,7 +21,7 @@ Telefax:
 Lieferantennr:
 L-41455
 Anlieferadresse:
-85 Lieferstraße; 64288 Stadt
+85 Lieferstraße, 64288 Stadt
 Rechnungsanschrift:
 74 Rechnungsstraße; 98043 Stadt
 Lieferbedingung:
@@ -46,8 +46,7 @@ Stunde
 151.31
 Gesamtnettowert ohne MwSt.
 2815.02 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-Ase
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+BURGER
+KNG

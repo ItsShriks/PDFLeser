@@ -1,14 +1,12 @@
-Rccknung
-cr
+Rscknung
 mer:
-Im:
-zOSCh
+m:
+";OScE
 Vision Consulting AG
 Kevin Becker
-Weg 10
-Beccker GmbH
+Becker GmbH
 50674 Köln
-kevin becker@example.com
+kevin becker@example com
 Umsatzsteuer-IdNr::
 DE374002436
 Zeichen Nr::
@@ -19,12 +17,12 @@ Telefon:
 +49 221 282648
 Telefax:
 449 221 347001
-Lieferantennr: =
+Licfcrantennr::
 L-92860
 Anlieferadresse:
-26 Lieferstraße, 67674 Stadt
+26 Lieferstraße. 67674 Stadt
 Rechnungsanschrift:
-41 Rechnungsstraße, 13084 Stadt
+41 Rechnungsstraße. 13084 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -34,8 +32,7 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PB
-UX Rescarch
+UX Research
 25.09.2025
 Projekt
 892.88
@@ -46,7 +43,9 @@ Projekt
 1056.53
 1056.53
 Gesamtnettowert ohne MwSt.: 2842.29 €
-Vision Consulting AG
-Weg 10_
-Tcl: +49 221 282648
-Email: kevin becker@example.com
+Vision Consuhting AG
+Weg 10
+Tel: 449 221 282648
+Email; kevin becker@exampl
+Weg
+EConl

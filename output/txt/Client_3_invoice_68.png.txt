@@ -3,13 +3,13 @@ Rechnung
 Bestellnummer: INV-1068
 Datum: 10.09.2025
 Firma: Next Consulting GmbH
-Adresse: Platz 7
+Adresse: Platz
 PLZ
 Stadt: 70179 Stuttgart
 Kunde: Eva Müller
 Kontakt: Müller AG
-Email: eva.mueller@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE271712804
+Email: eva. mueller@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE271712804
 Zeichen Nr : ZN-219
 Bearbeiter: Herr Müller
 Telefon: +49 221 541171
@@ -47,5 +47,5 @@ Drone Mapping
 Projekt
 1658.08
 4974.24
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 7181.09 €

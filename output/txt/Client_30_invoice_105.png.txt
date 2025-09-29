@@ -1,32 +1,32 @@
 Rechnung
-[afjzcpder
-Bestellnummer 1808.2025
+faffzcpder
+Bestellnummer ; 808.2025
 Rechnung
 Design & Co
 Tobias Schmidt
-Kreativstraße 9
+Kreativstrale
 Schmidt GmbH
 10115 Hamburg
-tobias.schmidt@example.com
+tobias schmidt@example com
 Rechnungsdetails
-Umsatzstcuer-IdNr::
+Umsatzsteuer-IdNr :
 DE810496623
-Zeichen
+Zeichen Nr::
 ZN-960
 Bearbeiter:
 Frau Schmidt
-Tclefon:
+Telefon:
 449 221 528123
 Telefax:
 +49 221 681667
-Lieferantennr.
+Lieferantennr :
 L-24100
-Anlicferadresse:
+Anlieferadresse:
 79 Lieferstraße, 40784 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 82480 Stadt
+Rcchnungsstraße, 82480 Stadt
 Lieferbedingung:
-Frei Haus
+Frci Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -40,15 +40,13 @@ SEO Audit
 Stk
 222.40
 889.60
-Domain
-Jahr)
+Domain (1 Jahr)
 02.10.2025
 Jahr
-9.67
+9,67
 9.67
 Gesamtnettowert ohne MwSt.: 899.27 €
 Design & Co
-Kreativstraße
+KreativstraBe
 Tel: +49 221 528123
-Email: tobias schmidt@example com
-Nr:
+Email; tobias schmidt@example com

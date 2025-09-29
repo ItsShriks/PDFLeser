@@ -1,25 +1,26 @@
 Rechnung
 Bestellnummer: INV-1204
-Datum: 24.08.2025
+Datum: 24,08.2025
 Firma: Smart Solutions GmbH
-Adresse: Allce 15
+Adresse: Allee 15
 PLZ
 Stadt: 50670 Köln
 Kunde: Anna Beispiel
 Kontakt: Beispiel GmbH
 Email: anna@beispiel.de
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE914344769
-Zeichen Nr:: ZN-334
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE9[4344769
+Zeichen Nr:: 7N-334
 Bearbeiter: Herr Müller
 Telefon: +49 221 467371
 Telefax: +49 221 281485
-Lieferantennr: L-69818
-Anlieferadresse: 68 Lieferstraße;, 44472 Stadt
-Rechnungsanschrift: 76 Rechnungsstraße; 58293 Stadt
+Lieferantennr: [-69818
+Anlieferadresse: 68 Lieferstraße. 44472 Stadt
+Rechnungsanschrift: 76 Rechnungsstraße, 58293 Stadt
 Lieferbedingung: DDP
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -28,14 +29,13 @@ IT Wartung
 04.10.2025
 Monat
 258.35
-1291.77
-Vidco Editing
+1291,77
+Video Editing
 01.10.2025
 Projekt
 213.49
 213.49
-Hosting
-Monate)
+Hosting (3 Monate)
 20.09.2025
 Pauschal
 65.78
@@ -47,6 +47,5 @@ Projekt
 3286.13
 Gesamtnettowert ohne MwSt.
 4988.72 €
-GreR)
-<ais
-Menge
+Gaer)
+4a)

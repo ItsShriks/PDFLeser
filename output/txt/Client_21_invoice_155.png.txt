@@ -2,12 +2,12 @@ Kunde:
 Sarah Weber
 Weber AG
 UNIVERSITÄT BONN
-sarah.weber@example. com
+sarah.weber@example.com
 Creative Tech GmbH
 Bahnhofstraße 9
 04109 Leipzig
 Bestellnummer:
-IReqBu Batum: 
+IRveqhgHn}Batum:
 27.08.2025
 Umsatzsteuer-IdNr.
 DE549255836
@@ -22,9 +22,10 @@ Telefax
 Lieferantennr.
 L-41992
 Anlieferadresse
-4 Lieferstraße; 36956 Stadt
+Lieferstraße; 36956 Stadt
 Rechnungsanschrift
-82 Rechnungsstraße; 61487 Stadt
+82 Rechnungsstraße
+61487 Stadt
 Lieferbedingung
 DDP
 Pos
@@ -40,14 +41,15 @@ Video Production
 Projekt
 360.80
 1443.20
-Social Ads Management
+Social
+Ads Management
 18.09.2025
 Monat
 253.41
 760.22
 Gesamtnettowert ohne MwSt.
-2203,.42 €
+2203.42 €
 Creative Tech GmbH
 Bahnhofstraße 9
-Tel: +49 221 867096
-Email: sarah.weber@example com
+Tel; +49 221 867096 -
+Email; sarah,weber@example com

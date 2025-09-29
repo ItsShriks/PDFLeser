@@ -1,18 +1,17 @@
 Deutsche
 Kunde:
-P
-Mauler Müller
+T
+Maure Müller
 Telekom
-laura.mueller@example com
+laura.mueller@example. com
 Design & Co
 Kreativstraße 9
 10115 Hamburg
 Bestellnummer:
-INBefhgxnbatum: 06.09.2025
+INBefbg8 batum: 06.09.2025
 Umsatzsteuer-IdNr.
 DE731416885
-Zeichen
-Nr.
+Zeichen Nr
 ZN-741
 Bearbeiter
 Herr Meier
@@ -23,10 +22,10 @@ Telefax
 Lieferantennr.
 L-78817
 Anlieferadresse
-28 Lieferstraße, 89531 Stadt
+28 Lieferstraße
+89531 Stadt
 Rechnungsanschrift
-53 Rechnungsstral
-44740 Stadt
+53 Rechnungsstraße, 44740 Stadt
 Lieferbedingung
 DDP
 Pos
@@ -42,7 +41,6 @@ Prototype Design
 Projekt
 834.80
 3339.21
-AI
 Integration
 25.09.2025
 Projekt
@@ -53,10 +51,10 @@ UX Consultation
 Stunde
 222.13
 222.13
-Gesamtnettowert ohne MwSt_
+Gesamtnettowert ohne MwSt.
 11035.62 €
 Design & Co
-Kreativstraße 9
+Kreativstraße
 Tel: +49 221 519546
-Email: laura.mueller@example.com
-ße,
+Email
+laura mueller@example.com

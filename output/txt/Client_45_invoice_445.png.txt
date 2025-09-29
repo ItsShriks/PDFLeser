@@ -1,25 +1,32 @@
-P-hm ,
-025
+früh
+'025
 Vision Consulting AG
 Max Mustermann
-Weg 10
-Musterfirma AG
+Mustertirma AG
 50674 Köln
-max@muster.de
-Umsatzsteuer-IdNr:.: DE362508190
+max@muster de
+Umsatzsteuer-IdNr:: DE362508190
 Zeichen Nr:: ZN-796
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 357100
 Telefax: +49 221 367321
-Lieferantennr: : L-89281
+Lieferantennr:: L-89281
 Anlieferadresse: 93 Lieferstraße, 43352 Stadt
-Rechnungsanschrift: 44 Rechnungsstraße, 59086 Stadt
+Rechnungsanschrift: 44 Rechnungsstraße; 59086 Stadt
 Lieferbedingung: EXW
-Server Einrichtung 15.09.2025 4 Projekt 429.90 1719.61
-2 Video Production 15.09.2025 4 Projekt 656.81 2627.26 - 3
+Server Einrichtung 15.09.2025
+Projekt 429.90 /719.61
+Video Production 15.09.2025
+Projekt 656.81 2627.26
 Fotografie 27.09.2025 4 Stk 556.04 2224.18
-4 Server Setup 29.09.2025 2 Projekt 408.95 817.89
+4 Server
+29.09.2025
+Projekt 408.95 81
+289
 Gesamtnettowert ohne MwSt.: 7388.94 €
 Vision Consulting AG
-Weg 10 = Tel: +49 221 357100
-Email; max@musterdc
+Tel: +49 221 357100
+Email: max(@musterde
+Weg
+Setup
+Wcg

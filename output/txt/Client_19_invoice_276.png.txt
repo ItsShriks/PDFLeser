@@ -7,11 +7,11 @@ Max Mustermann
 Bahnhofstraße 23
 Musterfirma AG
 20095 Hamburg
-max@muster de
+max@muster.de
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE617352842
-Zeichen Nr:
+Zeichen Nr.:
 ZN-857
 Bearbeiter:
 Herr Müller
@@ -22,15 +22,14 @@ Telefax:
 Lieferantennr:
 L-90099
 Anlieferadresse:
-23 Lieferstraße  54798 Stadt
+23 Lieferstraße, 54798 Stadt
 Rechnungsanschrift:
 73 Rechnungsstraße, 21354 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Beratung
@@ -44,5 +43,5 @@ Stk
 1872.49
 Gesamtnettowert ohne MwSt.
 2238.76 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

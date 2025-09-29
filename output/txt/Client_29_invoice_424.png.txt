@@ -1,18 +1,17 @@
 Rechnung
-[afjzeod2z
-Bestellnummer: INV-1424
-Datum: 29.08.2025
+BaJjzcpder
+Bestellnuammer2I 8-2025
 Rechnung
 Prime Design AG
 Alexander Fischer
 Weg 78
 Fischer GmbH
 40213 Düsseldorf
-alexander fischer@example com
+alexander fischer@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE480728019
-Zeichen Nr.=
+Zeichen Nr::
 ZN-725
 Bearbeiter:
 Herr Müller
@@ -20,14 +19,14 @@ Telefon:
 +49 221 410288
 Telefax:
 +49 221 864117
-Lieferantennr
+Lieferantennr: :
 L-89510
 Anlieferadresse:
 17 Lieferstraße, 97228 Stadt
 Rechnungsanschrift:
-89 Rechnungsstra
+89 Rechnungsstral
 53307 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
@@ -37,12 +36,13 @@ ME
 Preis in €
 Gesamtpreis
 PE
-Drone Mapping
+Drone
+Mapping
 18.09.2025
 Projekt
 1622.82
 6491.29
-Marketing
+Marketing Setup
 16.09.2025
 Projekt
 699.48
@@ -59,9 +59,7 @@ Projekt
 1618.42
 Gesamtnettowert ohne MwSt.: 14003.05 €
 Prime Design AG
-78
+Weg 78
 Tel: +49 221 410288
 Email: alexander fischer@example com
 Be,
-Setup
-Weg

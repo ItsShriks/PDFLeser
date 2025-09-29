@@ -1,20 +1,21 @@
 Rechnung
-technische universität
 Bestellnummer:
-tu
+tU tchmisnae universität
+INV-1179
 dortmund
-Dvum79
+Datum:
 08.09.2025
 Delta Vision GmbH
 Lena Schneider
 Bahnhofstraße 65
 Schneider AG
 50676 Köln
-lena schneider@example com
+lena. schneider@example. com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE691255708
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-801
 Bearbeiter:
 Herr Meier
@@ -25,11 +26,10 @@ Telefax:
 Lieferantennr:
 L-47439
 Anlieferadresse:
-94 Lieferstra
-89516 Stadt
+94 Lieferstraße, 89516 Stadt
 Rechnungsanschrift:
 53 Rechnungsstraße, 56516 Stadt
-Lieferbedingung
+Lieferbedingung:
 EXW
 Material
 Preis
@@ -57,6 +57,5 @@ Server Setup
 Projekt
 1270.49
 1270.49
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 4163.41 €
-Be,

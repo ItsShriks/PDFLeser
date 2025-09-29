@@ -7,7 +7,8 @@ Sina Müller
 Hauptstraße 90
 Müller AG
 10115 Berlin
-sina.mueller@example.com
+sina
+mueller@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE158849556
@@ -22,18 +23,20 @@ Telefax:
 Lieferantennr:
 L-87461
 Anlieferadresse:
-33 Lieferstraße; 10391 Stadt
+33 Lieferstraße_
+10391 Stadt
 Rechnungsanschrift:
 40 Rechnungsstraße; 10041 Stadt
 Lieferbedingung:
 EXW
-Pos  Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
-Al Modell Training
+AI Modell Training
 24.09.2025
 Projekt
 1363.90
@@ -50,6 +53,5 @@ Projekt
 1024.08
 Gesamtnettowert ohne MwSt.
 7072.17 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese
-Rechnung sorgfältig auf.
+Vielen Dank für Ihre Bestellung .
+Bitte bewahren Sie diese Rechnung sorgfaltig auf:

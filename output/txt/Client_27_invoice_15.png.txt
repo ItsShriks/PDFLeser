@@ -1,28 +1,31 @@
 Rechnung
 Bestellnummer: INV-1015
+KOLN
 Datum: 10.09.2025
 Rechnung
 Innovate Media KG
-Tim Fischer
+Fischer
 Hauptstraße 5
 Fischer GmbH
 53113 Bonn
-tim fischer@example. com
+tim fischer@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE783407076
-Zeichen Nr.
+Zeichen Nr::
 ZN-492
 Bearbeiter:
 Herr Müller
 Telefon:
-+49 221 355588
++49
+221 355588
 Telefax:
 +49 221 777130
-Lieferantennr:
+Lieferantennr::
 L-95774
 Anlieferadresse:
-98 Lieferstraße, 17704 Stadt
+98 Lieferstraße
+17704 Stadt
 Rechnungsanschrift:
 86 Rechnungsstraße; 42460 Stadt
 Lieferbedingung:
@@ -30,7 +33,6 @@ Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -46,8 +48,10 @@ Monat
 277.37
 277.37
 Gesamtnettowert ohne MwSt.: 1710.44 €
-Innovate Media KG = Hauptstraße 5
+Innovate Media KG -
+Hauptstraße
 Tel: +49 221 355588
-Email: tim fischer@example com
-Ic
-KÖLN
+Email: tim fischergexample com
+LRO
+Tim
+Menge

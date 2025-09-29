@@ -7,11 +7,11 @@ Sophie Schneider
 Hauptstraße 89
 Schneider AG
 10179 Berlin
-sophie.schneider@example. com
+sophie schneider@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE196961843
-Zeichen Nr.
+Zeichen Nr::
 ZN-687
 Bearbeiter:
 Herr Meier
@@ -46,13 +46,11 @@ Projekt
 661.74
 1323.47
 Social Media Kampagne
-28.09.2025
+28,09.2025
 Projekt
 1254.95
-5019.80
+5019,80
 Gesamtnettowert ohne MwSt.
 9252.57 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

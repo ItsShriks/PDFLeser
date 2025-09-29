@@ -21,7 +21,7 @@ Telefax:
 Lieferantennr:
 L-33520
 Anlieferadresse:
-82 Lieferstraße, 33354 Stadt
+82 Lieferstraße; 33354 Stadt
 Rechnungsanschrift:
 11 Rechnungsstraße; 89728 Stadt
 Lieferbedingung:
@@ -57,5 +57,5 @@ Stunde
 748.51
 Gesamtnettowert ohne MwSt.
 8347.79 €
-GEr)
-<gis
+65er)
+4a

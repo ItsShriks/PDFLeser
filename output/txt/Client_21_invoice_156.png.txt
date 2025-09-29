@@ -1,14 +1,14 @@
 tu
-technische universi 
+technische universkxni
 Koch
 Koch AG
 dortmund
-johanna koch@example com
+johanna.koch@example.com
 Next Tech GmbH
 Platz 33
 80335 München
 Bestellnummer:
-18q887Batum:
+18qh88 Batum:
 11.09.2025
 Umsatzsteuer-IdNr.
 DE941764591
@@ -23,9 +23,11 @@ Telefax
 Lieferantennr.
 L-51577
 Anlieferadresse
-97 Lieferstraße; 63013 Stadt
+97 Lieferstraße
+63013 Stadt
 Rechnungsanschrift
-87 Rechnungsstraße, 85435 Stadt
+87 Rechnungsstraße
+85435 Stadt
 Lieferbedingung
 EXW
 Pos
@@ -49,6 +51,6 @@ Monat
 Gesamtnettowert ohne MwSt.
 2540.21 €
 Next Tech GmbH
-Platz 33
+Platz 33 _
 Tel: +49 221 286993
 Email: johanna koch@example com

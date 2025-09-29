@@ -7,10 +7,10 @@ Johanna Koch
 Allee 66
 Koch AG
 04115 Leipzig
-johanna koch@example.com
-Umsatzsteuer-IdNr.=
+johanna. koch@example. com
+Umsatzsteuer-IdNr :
 DE961196186
-Zeichen Nr.:
+Zeichen Nr :
 ZN-126
 Bearbeiter:
 Frau Schmidt
@@ -18,16 +18,17 @@ Telefon:
 +49 221 322003
 Telefax:
 +49 221 412042
-Lieferantennr.:
+Lieferantennr :
 L-79478
 Anlieferadresse:
 77 Lieferstraße, 11860 Stadt
 Rechnungsanschrift:
-22 Rechnungsstraße, 17526 Stadt
+22 Rechnungsstraße; 17526 Stadt
 Lieferbedingung:
 DDP
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -53,8 +54,8 @@ UX Consultation
 Stunde
 100.20
 200.40
-Gesamtnettowert ohne MwSt. : 5676.75 €
+Gesamtnettowert ohne MwSt.: 5676.75 €
 Smart Tech GmbH
 Allee 66
 Tel: +49 221 322003
-Email: johanna koch@example.com
+Email: johanna koch@example com

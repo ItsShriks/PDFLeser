@@ -1,23 +1,24 @@
 Deutsche
 P
 Telekom
-Bestellnummer:
-Rsechmung,
+Rechnung
+Bestellnummer: INV-1067
 Datum: 28.08.2025
 Firma: Meine Firma GmbH
-Adresse: Musterstraße 1
+Adresse: Musterstraße
 PLZ
 Stadt: 12345 Musterstadt
 Kunde: Carina Weber
 Kontakt: Weber AG
 Email: carina.weber@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE340655265
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE340655265
 Zeichen Nr : ZN-711
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 949108
 Telefax: +49 221 111691
 Lieferantennr: L-59387
-Anlieferadresse: 1 Lieferstraße, 61139 Stadt
+Anlieferadresse:
+Lieferstraße, 61139 Stadt
 Rechnungsanschrift: 67 Rechnungsstraße, 40313 Stadt
 Lieferbedingung: Frei Haus
 Material
@@ -50,5 +51,5 @@ Online Marketing
 Stk
 429.13
 2145.65
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 6479.51 €

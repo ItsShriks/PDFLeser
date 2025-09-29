@@ -7,7 +7,8 @@ Simon Schmidt
 Ring 28
 Schmidt GmbH
 80336 München
-simon schmidt@example.com
+simon
+schmidt@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE988486292
@@ -22,12 +23,14 @@ Telefax:
 Lieferantennr:
 L-35135
 Anlieferadresse:
-85 Lieferstraße; 17760 Stadt
+85 Lieferstraße_
+17760 Stadt
 Rechnungsanschrift:
 81 Rechnungsstraße; 15209 Stadt
 Lieferbedingung:
 EXW
-Pos   Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME

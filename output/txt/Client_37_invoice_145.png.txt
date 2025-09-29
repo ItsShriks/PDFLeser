@@ -1,20 +1,20 @@
-rg
-P~hn
-2025
+P~shni9
+'2025
 Delta Tech GmbH
 Johanna Koch
 Bahnhofstraße 33
 Koch AG
 40210 Düsseldorf
-johanna. koch@example com
-Umsatzsteuer-IdNr.
+johanna koch@example.com
+Umsatzsteuer-IdNr::
 DE399648332
 Zeichen Nr::
 ZN-351
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
-+49 221 927399
++49
+221 927399
 Telefax:
 +49 221 138633
 Lieferantennr::
@@ -25,18 +25,17 @@ Rechnungsanschrift:
 86 Rechnungsstraße; 77621 Stadt
 Lieferbedingung:
 DDP
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
 ME
 Preis in €
 Gesamtpreis
-Support
+IT Support
 27.09.2025
 Monat
 125.70
-377.09
+377,09
 UX Design
 28.09.2025
 Projekt
@@ -46,5 +45,5 @@ Gesamtnettowert ohne MwSt.: 2892.85 €
 Delta Tech GmbH
 Bahnhofstraße 33
 Tel: +49 221 927399
-Email: johanna.koch@example. com
-Frau
+Email: johanna koch@example com
+Pos

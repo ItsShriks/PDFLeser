@@ -1,5 +1,5 @@
 Deutsche
-P
+F
 Telekom
 Rechnung
 Bestellnummer: INV-1215
@@ -9,13 +9,13 @@ Sophia Schneider
 Bahnhofstraße 41
 Schneider AG
 40215 Düsseldorf
-sophia.schneider2 @example.com
+sophia.schneider2@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE336917891
-Zeichen Nr.
+Zeichen Nr:
 ZN-354
-Bearbeiter:
+Bearbeiter;
 Frau Schmidt
 Telefon:
 +49 221 128903
@@ -24,9 +24,9 @@ Telefax:
 Lieferantennr:
 L-91071
 Anlieferadresse:
-90 Lieferstraße; 59203 Stadt
+90 Lieferstraße, 59203 Stadt
 Rechnungsanschrift:
-Rechnungsstraße; 51138 Stadt
+71 Rechnungsstraße; 51138 Stadt
 Lieferbedingung:
 DDP
 Pos
@@ -53,5 +53,5 @@ Monat
 490.80
 Gesamtnettowert ohne MwSt.
 3543.86 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung_
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

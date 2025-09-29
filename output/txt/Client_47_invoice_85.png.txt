@@ -1,12 +1,13 @@
 Bestellnummer: INV-1085
-Rechnung
+RechnungF
 Datum: 27.08.2025
 Tech Media UG
 Simon Schmidt
 Weg 3
 Schmidt GmbH
 50678 Köln
-simon.schmidt@example. com
+simon.
+schmidt@example.com
 Umsatzsteuer-IdNr::
 DE146108220
 Zeichen Nr::
@@ -14,9 +15,11 @@ ZN-736
 Bearbeiter:
 Herr Müller
 Telefon:
-+49 221 962340
++49
+221 962340
 Telefax:
-+49 221 452808
++49
+221 452808
 Lieferantennr::
 L-21877
 Anlieferadresse:
@@ -28,7 +31,6 @@ DDP
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -52,7 +54,10 @@ UI Prototyping
 Projekt
 563.45
 563.45
-Gesamtnettowert ohne MwSt.: 13031.17 €
-Tech Media UG - Weg 3 - Tel: +49 221 962340 - Email: simon.schmidt@example com
-"
-AIG
+Gesamtnettowert ohne MwSt:: 13031.17 €
+Tech Media UG
+Weg 3 = Tel: +49 221 962340
+Email: simon schmidt@example
+com
+Ie
+Menge

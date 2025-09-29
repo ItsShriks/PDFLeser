@@ -6,6 +6,8 @@ import time
 import cv2
 import numpy as np
 from PIL import Image
+import csv
+import re
 
 
 def setup_logger(output_dir):
@@ -25,7 +27,7 @@ def setup_logger(output_dir):
     logging.getLogger("").addHandler(console)
 
 
-def compress_image(input_path, compressed_path, max_dpi=50, scale_factor=0.5):
+def compress_image(input_path, compressed_path, max_dpi=10, scale_factor=0.4):
     image = Image.open(input_path)
     new_size = (int(image.width * scale_factor), int(image.height * scale_factor))
     resized_image = image.resize(new_size, Image.Resampling.LANCZOS)
@@ -43,14 +45,8 @@ def draw_bboxes(image_path, result, output_path):
     for detection in result:
         bbox, text, conf = detection
         bbox = np.array(bbox).astype(int)
-
-        # Draw bounding box polygon
         cv2.polylines(image, [bbox], isClosed=True, color=(0, 255, 0), thickness=2)
-
-        # Position for text – above top-left corner if possible, else below
         text_pos = (bbox[0][0], bbox[0][1] - 10 if bbox[0][1] > 20 else bbox[0][1] + 20)
-
-        # Draw recognized text inside bounding box
         cv2.putText(
             image,
             text,
@@ -61,7 +57,6 @@ def draw_bboxes(image_path, result, output_path):
             thickness=1,
             lineType=cv2.LINE_AA,
         )
-
     cv2.imwrite(output_path, image)
     logging.info(f"Saved bbox image with text to {output_path}")
 
@@ -71,7 +66,6 @@ def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
     start_time = time.time()
 
     if compress:
-        # Compress image (resize and reduce dpi)
         base_name = os.path.basename(input_path)
         temp_compressed_path = os.path.join(
             os.path.dirname(output_path), "compressed_" + base_name
@@ -82,13 +76,10 @@ def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
         image_for_ocr = input_path
 
     result = reader.readtext(image_for_ocr, detail=1)
-
-    # Save recognized text to main output file (one .txt per image)
     with open(output_path, "w", encoding="utf-8") as f:
         for _, text, _ in result:
             f.write(text + "\n")
 
-    # Save bounding box image with text in bbox directory, if specified
     if bbox_dir:
         os.makedirs(bbox_dir, exist_ok=True)
         base_name = os.path.basename(input_path)
@@ -98,11 +89,25 @@ def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
     elapsed = time.time() - start_time
     logging.info(f"Finished processing {input_path} in {elapsed:.2f} seconds")
 
-    # Optional: remove temporary compressed image
     if compress and os.path.exists(temp_compressed_path):
         os.remove(temp_compressed_path)
 
     return elapsed
+
+
+def write_index_csv(output_dir, notes=None):
+    files = [f for f in os.listdir(output_dir) if f.lower().endswith(".txt")]
+    index_path = os.path.join(output_dir, "index.csv")
+    with open(index_path, "w", newline="", encoding="utf-8") as csvfile:
+        writer = csv.writer(csvfile)
+        writer.writerow(["Filename", "No. Recognised Objects/items", "Notes"])
+        for fname in files:
+            txt_path = os.path.join(output_dir, fname)
+            with open(txt_path, "r", encoding="utf-8") as f:
+                lines = [line.strip() for line in f.readlines() if line.strip()]
+            num_items = len(lines)
+            note = notes.get(fname, "") if notes else ""
+            writer.writerow([fname, num_items, note])
 
 
 def main():
@@ -137,6 +142,13 @@ def main():
         help="Disable image compression before OCR",
     )
 
+    # Add new optional argument --index to trigger CSV index creation after processing
+    parser.add_argument(
+        "--index",
+        action="store_true",
+        help="Create index.csv with summary of OCR results",
+    )
+
     args = parser.parse_args()
 
     if args.single_file:
@@ -145,7 +157,6 @@ def main():
                 "Cannot use --single_file with --input_directory or --output_directory"
             )
         bbox_dir = args.bbox if args.bbox else None
-
         output_dir = os.path.dirname(args.single_file) or "."
         setup_logger(output_dir)
         reader = easyocr.Reader(args.language.split(","))
@@ -158,7 +169,8 @@ def main():
             bbox_dir=bbox_dir,
             compress=not args.no_compress,
         )
-
+        if args.index:
+            write_index_csv(output_dir)
     else:
         if not (args.input_directory and args.output_directory):
             parser.error(
@@ -169,12 +181,9 @@ def main():
         reader = easyocr.Reader(args.language.split(","))
         total_files = 0
         total_time = 0.0
-
-        bbox_dir = None
-        if args.bbox:
-            bbox_dir = args.bbox
+        bbox_dir = args.bbox if args.bbox else None
+        if bbox_dir:
             os.makedirs(bbox_dir, exist_ok=True)
-
         for filename in os.listdir(args.input_directory):
             if filename.lower().endswith((".png", ".jpg", ".jpeg", ".bmp", ".tiff")):
                 input_path = os.path.join(args.input_directory, filename)
@@ -188,8 +197,9 @@ def main():
                 )
                 total_files += 1
                 total_time += elapsed
-
         logging.info(f"Processed {total_files} files in {total_time:.2f} seconds total")
+        if args.index:
+            write_index_csv(args.output_directory)
 
 
 if __name__ == "__main__":

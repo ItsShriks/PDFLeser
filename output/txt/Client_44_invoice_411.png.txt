@@ -1,8 +1,8 @@
-Rechnu-
+Rechnu
 Bestellnumme
 411
 Datum:
-225
+025
 UNIVERSITÄT BONN
 Next Solutions OHG
 Katharina Koch
@@ -10,23 +10,23 @@ Gasse 11
 Koch AG
 60311 Frankfurt
 katharina koch@example. com
-Umsatzsteuer-IdNr.: DE935552136
+Umsatzsteuer-IdNr.
+DE935552136
 Zeichen Nr.: ZN-716
 Bearbeiter: Herr Meier
 Telefon: +49 221 700636
 Telefax: +49 221 459939
-Lieferantennr.=
-L-67791
+Lieferantennr : L-67791
 Anlieferadresse: 45 Lieferstraße, 41865
 Rechnungsanschrift: 94 Rechnungsstraße,
 Stadt
 90611 Stadt
 Lieferbedingung: DDP
-1 Drone Inspection 29.09.2025 5 Projekt 849.92 4249.61
+Drone Inspection 29.09.2025 5 Projekt 849.92 4249.61
 2 Email Campaign 15.09.2025 5 Projekt
 691.28 3456.38
 Gesamtnettowert ohne MwSt.: 7705.99 €
 Next Solutions OHG
 Gasse 11
 Tel: +49 221 700636
-Email: katharina. koch@example.com
+Email: katharina.koch@example com

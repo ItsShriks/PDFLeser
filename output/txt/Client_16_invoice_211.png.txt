@@ -1,4 +1,4 @@
-KOLN
+{
 Rechnung
 Bestellnummer: INV-1211
 Datum: 03.09.2025
@@ -7,13 +7,13 @@ Peter Kunde
 Allee 99
 Kunde AG
 10178 Berlin
-peter@kunde. de
+peter@kunde de
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE517248996
-Zeichen Nr.
+Zeichen Nr:
 ZN-173
-Bearbeiter:
+Bearbeiter;
 Herr Meier
 Telefon:
 +49 221 141753
@@ -35,7 +35,7 @@ ME
 Preis in €
 GesamtpreisPE
 SEO Audit
-19.09.2025
+19.,09.2025
 Stk
 154.69
 309.38
@@ -51,5 +51,6 @@ Monat
 975.47
 Gesamtnettowert ohne MwSt.
 2573.31 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung_
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
+KKÖLN

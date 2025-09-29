@@ -1,6 +1,6 @@
 Bestellnummer:
 INV-1492
-BOSC-hnung
+BOSC- hnung
 Datum:
 20.08.2025
 Next Consulting GmbH
@@ -8,10 +8,10 @@ Leon Bauer
 Platz
 Bauer GmbH
 70179 Stuttgart
-leon. bauer@example com
-Umsatzsteuer-IdNr.:
+leon.bauer@example com
+Umsatzsteuer-IdNr.=
 DE156892339
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-204
 Bearbeiter:
 Herr Müller
@@ -19,12 +19,12 @@ Telefon:
 +49 221 952562
 Telefax:
 +49 221 920295
-Lieferantennr.=
+Lieferantennr.:
 L-98347
 Anlieferadresse:
 38 Lieferstraße, 50947 Stadt
 Rechnungsanschrift:
-62 Rechnungsstraße, 95140 Stadt
+Rechnungsstraße, 95140 Stadt
 Lieferbedingung:
 Frei Haus
 Material
@@ -57,6 +57,6 @@ Projekt
 1531.02
 Gesamtnettowert ohne MwSt.: 9400.83 €
 Next Consulting GmbH
-Platz 7
+Platz
 Tel: +49 221 952562
-Email: leon.bauer@example. com
+Email: leon.bauer@example.com

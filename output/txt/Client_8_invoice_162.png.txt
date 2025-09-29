@@ -1,5 +1,5 @@
 Rechnung
-Falcöder
+falecöder
 Bestellnummer: INV-1162
 Datum: 09.09.2025
 Delta Solutions GmbH
@@ -7,11 +7,11 @@ Isabel Müller
 Bahnhofstraße 81
 Müller AG
 53117 Bonn
-isabel.mueller@example com
+isabel mueller@example. com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE249229774
-Zeichen Nr:
+Zeichen Nr::
 ZN-401
 Bearbeiter:
 Herr Müller
@@ -26,7 +26,7 @@ Anlieferadresse:
 Rechnungsanschrift:
 61 Rechnungsstraße, 24973 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Material
 Preis in
 Pos
@@ -46,5 +46,6 @@ Analytics Report
 Projekt
 576.39
 1729.16
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 5748.24 €
+Frei

@@ -1,15 +1,15 @@
 Bestellnummer: INV-1500
-Rechnung
+Rechnung"
 Datum: 13.09.2025
 Meine Firma GmbH
 Leonie Müller
 Musterstraße
 Müller AG
 12345 Musterstadt
-leonie.mueller@example com
-Umsatzsteuer-IdNr.:
+leonie mueller@example.com
+Umsatzsteuer-IdNr.=
 DE608966876
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-474
 Bearbeiter:
 Herr Meier
@@ -17,7 +17,7 @@ Telefon:
 +49 221 787413
 Telefax:
 +49 221 920557
-Lieferantennr.=
+Lieferantennr.:
 L-97074
 Anlieferadresse:
 28 Lieferstraße, 37480 Stadt
@@ -53,10 +53,9 @@ Marketing Setup
 Projekt
 309.34
 618.68
-Gesamtnettowert ohne MwSt. : 4690.12 €
+Gesamtnettowert ohne MwSt.: 4690.12 €
 Meine Firma GmbH
-Musterstraße 1
+Musterstraße
 Tel: +49 221 787413
-Email: leonie.mueller@example. com
-"
-Ia
+Email: leonie.mueller@example com
+Ie

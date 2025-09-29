@@ -1,4 +1,4 @@
-Falwcöder
+fallzcöder
 Rechnung
 Bestellnummer: INV-1217
 Datum: 31.08.2025
@@ -7,13 +7,13 @@ Claudia Schneider
 Allee 90
 Schneider AG
 60313 Frankfurt
-claudia.schneider@example. com
+claudia schneider@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE921597130
-Zeichen Nr.
+Zeichen Nr:
 ZN-241
-Bearbeiter:
+Bearbeiter;
 Herr Müller
 Telefon:
 +49 221 120005
@@ -22,7 +22,8 @@ Telefax:
 Lieferantennr:
 L-95986
 Anlieferadresse:
-87 Lieferstraße; 72203 Stadt
+87 Lieferstraße
+72203 Stadt
 Rechnungsanschrift:
 41 Rechnungsstraße; 55945 Stadt
 Lieferbedingung:
@@ -56,5 +57,5 @@ Monat
 585.88
 Gesamtnettowert ohne MwSt.
 8320.38 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank fur Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

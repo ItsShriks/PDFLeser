@@ -9,11 +9,11 @@ Jonas Becker
 Bahnhofstraße 81
 Becker GmbH
 53117 Bonn
-jonas becker2@example com
+jonas becker2@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE161302614
-Zeichen Nr.
+Zeichen Nr::
 ZN-303
 Bearbeiter:
 Herr Meier
@@ -26,7 +26,7 @@ L-83232
 Anlieferadresse:
 86 Lieferstraße, 86216 Stadt
 Rechnungsanschrift:
-83 Rechnungsstraße, 95350 Stadt
+83 Rechnungsstraße; 95350 Stadt
 Lieferbedingung:
 DDP
 Pos Material Bezeichnung
@@ -45,12 +45,13 @@ Corporate Identity
 Projekt
 605.34
 3026.71
-Video Editing
+Video
+Editing
 15.09.2025
 Projekt
 291.75
 1167.02
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 7339.64 €
-Vielen Dank für Ihre Bestellung .
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

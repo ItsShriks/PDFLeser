@@ -7,7 +7,7 @@ Laura Müller
 Hauptstraße 22
 Müller AG
 04113 Leipzig
-laura.mueller@example.com
+laura mueller@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE643622849
@@ -36,7 +36,8 @@ ME
 Gesamtpreis
 PE
 Bezeichnung
-Online Marketing
+Online
+Marketing
 26.09.2025
 Stk
 278.51

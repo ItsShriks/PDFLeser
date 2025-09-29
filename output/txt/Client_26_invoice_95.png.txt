@@ -7,11 +7,11 @@ Isabel Müller
 Ring 6
 Müller AG
 80332 München
-isabel.mueller@example com
+isabel mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE496845285
-Zeichen Nr:
+Zeichen Nr::
 ZN-798
 Bearbeiter:
 Herr Meier
@@ -22,9 +22,10 @@ Telefax:
 Lieferantennr:
 L-99698
 Anlieferadresse:
-32 Lieferstraße, 82397 Stadt
+32 Lieferstraße; 82397 Stadt
 Rechnungsanschrift:
-46 Rechnungsstraße; 66954 Stadt
+46 Rechnungsstraße;
+66954 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -47,8 +48,8 @@ Projekt
 881.96
 Gesamtnettowert ohne MwSt.: 5107.68 €
 Future Media AG
-Ring 6
 Tel: +49 221 423830
 Email: isabel mueller@example com
+7
 1
-L
+Ring

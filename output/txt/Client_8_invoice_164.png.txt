@@ -1,17 +1,17 @@
 Rechnung
-K
 Bestellnummer: INV-1164
-Datum: 30.08.2025
+Datum:
+30.08.2025
 Beta Consulting AG
 Marie Weber
 Hauptstraße 18
 Weber AG
 10178 Berlin
-marie weber@example com
+marie.weber@example. com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE562964315
-Zeichen Nr:
+Zeichen Nr::
 ZN-655
 Bearbeiter:
 Herr Meier
@@ -24,7 +24,7 @@ L-13499
 Anlieferadresse:
 47 Lieferstraße; 93649 Stadt
 Rechnungsanschrift:
-63 Rechnungsstraße, 77245 Stadt
+Rechnungsstraße, 77245 Stadt
 Lieferbedingung:
 EXW
 Material
@@ -59,4 +59,5 @@ Projekt
 4721.39
 Gesamtnettowert ohne MwSt.
 16024.85 €
-KÖLN
+UQ
+KKÖLn

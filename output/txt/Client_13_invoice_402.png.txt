@@ -1,6 +1,6 @@
 Deutsche
 Rechnung
-'
+1
 Bestellnummer: INV-1402
 Telekom
 Datum: 04.09.2025
@@ -9,11 +9,11 @@ Leonie Müller
 Hauptstraße 17
 Müller AG
 60319 Frankfurt
-leonie.mueller@example com
+leonie mueller@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE975798680
-Zeichen Nr.
+Zeichen Nr::
 ZN-644
 Bearbeiter:
 Herr Meier
@@ -24,9 +24,9 @@ Telefax:
 Lieferantennr:
 L-60287
 Anlieferadresse:
-82 Lieferstraße, 67275 Stadt
+82 Lieferstraße; 67275 Stadt
 Rechnungsanschrift:
-88 Rechnungsstraße, 70581 Stadt
+88 Rechnungsstraße; 70581 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -50,4 +50,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 2954.75 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

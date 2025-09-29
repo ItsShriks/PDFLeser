@@ -7,14 +7,14 @@ Jonas Becker
 Bahnhofstraße 41
 Becker GmbH
 40215 Düsseldorf
-jonas becker@example.com
+jonas becker@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE527511780
-Zeichen Nr:
+Zeichen Nr::
 ZN-472
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 690029
 Telefax:
@@ -22,8 +22,7 @@ Telefax:
 Lieferantennr:
 L-13887
 Anlieferadresse:
-11 Lieferstraße; 5631
-Stadt
+11 Lieferstraße; 56317 Stadt
 Rechnungsanschrift:
 99 Rechnungsstraße; 90457 Stadt
 Lieferbedingung:
@@ -36,13 +35,12 @@ ME
 Preis in €
 Gesamtpreis
 PE
-Ul Prototyping
+UI Prototyping
 01.10.2025
 Projekt
 218.78
 1093.88
-Domain
-Jahr)
+Domain (1 Jahr)
 26.09.2025
 Jahr
 19.57
@@ -55,6 +53,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 12183.54 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-Frau
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

@@ -7,11 +7,11 @@ Claudia Schneider
 Hauptstraße 12
 Schneider AG
 10117 Berlin
-claudia.schneider@example. com
+claudia schneider@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE379436007
-Zeichen Nr:
+Zeichen Nr::
 ZN-795
 Bearbeiter:
 Herr Meier
@@ -50,8 +50,7 @@ SEO Audit
 Stk
 336.24
 1344.95
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 4563.66 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

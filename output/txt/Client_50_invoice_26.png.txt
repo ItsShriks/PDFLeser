@@ -1,28 +1,29 @@
 Bestellnummer:
-BOSCH Rechnungpanoms
+BOSCH Rechnungoanme
 22408.2026
 Alpha Tech GmbH
 Nina Richter
 Hauptstraße 12
 Richter AG
-10117 Berlin
-nina richter@example.com
+1011
+Berlin
+nina richter@example com
 Umsatzsteuer-IdNr::
 DE336546956
 Zeichen Nr::
 ZN-609
 Bearbeiter:
-Herr Mcicr
+Herr Meer
 Telefon:
 +49 221 134349
 Telefax:
 449 221 833618
-Lieferantennr: =
+Licfcrantennr::
 L-87705
 Anlieferadresse:
-98 Lieferstraße, 43553 Stadt
+98 Lieferstraße. 43553 Stadt
 Rechnungsanschrift:
-72 Rechnungsstraße, 89852 Stadt
+72 Rechnungsstraße. 89852 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -32,7 +33,6 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PB
 Product Photography
 03.10.2025
 Stk
@@ -57,4 +57,4 @@ Gesamtnettowert ohne MwSt.: 11893.48 €
 Alpha Tech GmbH
 Hauptstraße 12
 Tel: +49 221 134349
-Email: nina richter@example com
+Email: nina richtera example com

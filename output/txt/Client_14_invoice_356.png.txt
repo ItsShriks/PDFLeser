@@ -7,11 +7,11 @@ Benjamin Bauer
 Hauptstraße 90
 Bauer GmbH
 10115 Berlin
-benjamin .bauer@example.com
+benjamin.bauer@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE114728041
-Zeichen Nr:
+Zeichen Nr::
 ZN-317
 Bearbeiter:
 Frau Schmidt
@@ -25,7 +25,7 @@ Anlieferadresse:
 33 Lieferstraße, 61995 Stadt
 Rechnungsanschrift:
 75 Rechnungsstraße, 69041 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Material
 Preis in
@@ -55,4 +55,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 7821.42 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

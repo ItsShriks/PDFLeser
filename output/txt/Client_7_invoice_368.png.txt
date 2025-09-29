@@ -1,5 +1,4 @@
 Rechnung
-K
 Bestellnummer: INV-1368
 Datum: 10.09.2025
 Beta Tech Solutions AG
@@ -7,7 +6,7 @@ Claudia Schneider
 Hauptstraße 90
 Schneider AG
 10115 Berlin
-claudia.schneider@example.com
+claudia schneider@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE445707995
@@ -22,22 +21,24 @@ Telefax:
 Lieferantennr:
 L-72305
 Anlieferadresse:
-78 Lieferstraße, 73055 Stadt
+78 Lieferstraße; 73055 Stadt
 Rechnungsanschrift:
-51 Rechnungsstraße; 16887 Stadt
+51 Rechnungsstraße
+6887 Stadt
 Lieferbedingung:
 EXW
 Material
 Preis in
+Pos
 Liefertermin
 Menge
 ME
 Gesamtpreis
 PE
 Bezeichnung
-Ul Prototyping
+UI Prototyping
 15.09.2025
-Projekt
+Proiekt
 274.88
 274.88
 UX Research
@@ -57,5 +58,5 @@ Projekt
 2439.85
 Gesamtnettowert ohne MwSt.
 4966.57 €
-KÖLN
-Pos
+UQ
+KKÖLn

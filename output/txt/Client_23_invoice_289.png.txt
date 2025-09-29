@@ -1,8 +1,9 @@
 Kunde:
-Falecöder
-'Kohanna Koch
+fallzcödee
+Kobanna Koch
 johanna koch@example.com
-Delta Vision GmbH
+Delta
+Vision GmbH
 Bahnhofstraße 65
 50676 Köln
 Bestellnummer:
@@ -17,10 +18,11 @@ Telefon
 +49 221 285414
 Telefax
 +49 221 982390
-Lieferantennr
+Lieferantennr.
 L-24931
 Anlieferadresse
-43 Lieferstraße, 75984 Stadt
+43 Lieferstraße;
+75984 Stadt
 Rechnungsanschrift
 98 Rechnungsstraße, 96479 Stadt
 Lieferbedingung
@@ -38,7 +40,7 @@ Video Production
 Projekt
 411.33
 1645.32
-Wartung
+IT Wartung
 30.09.2025
 Monat
 163.14
@@ -58,4 +60,4 @@ Gesamtnettowert ohne MwSt.
 Delta Vision GmbH
 Bahnhofstraße 65
 Tel: +49 221 285414
-Email: johanna koch@example.com
+Email: johanna koch@example com

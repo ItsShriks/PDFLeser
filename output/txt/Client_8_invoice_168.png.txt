@@ -1,5 +1,5 @@
 Rechnung
-Falcöder
+falecöder
 Bestellnummer: INV-1168
 Datum: 18.08.2025
 Future Vision AG
@@ -9,9 +9,9 @@ Schneider AG
 44135 Dortmund
 lena schneider@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE182987740
-Zeichen Nr:
+Zeichen Nr::
 ZN-440
 Bearbeiter:
 Herr Meier
@@ -24,7 +24,7 @@ L-87688
 Anlieferadresse:
 22 Lieferstraße, 57009 Stadt
 Rechnungsanschrift:
-75 Rechnungsstraße; 12716 Stadt
+75 Rechnungsstraße, 12716 Stadt
 Lieferbedingung:
 DDP
 Material

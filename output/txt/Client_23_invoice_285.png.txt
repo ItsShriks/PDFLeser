@@ -6,7 +6,7 @@ Creative Tech GmbH
 Bahnhofstraße 12
 53120 Bonn
 Bestellnummer:
-INBsfbgyn%atum: 31.08.2025
+nnBsgbgyn%atum: 31.08.2025
 Umsatzsteuer-IdNr.
 DE827785612
 Zeichen Nr.
@@ -17,10 +17,11 @@ Telefon
 +49 221 603373
 Telefax
 +49 221 752574
-Lieferantennr
+Lieferantennr.
 L-23631
 Anlieferadresse
-28 Lieferstraße, 88490 Stadt
+28 Lieferstraße
+88490 Stadt
 Rechnungsanschrift
 Rechnungsstraße; 47670 Stadt
 Lieferbedingung
@@ -38,8 +39,7 @@ Drone Mapping
 Projekt
 1240.35
 6201.75
-Hosting
-Monate)
+Hosting (3 Monate)
 28.09.2025
 Pauschal
 52.77
@@ -57,6 +57,7 @@ Projekt
 Gesamtnettowert ohne MwSt.
 9583.15 €
 Creative Tech GmbH
-Bahnhofstraße 12 = Tel: +49 221 603373
-Email: miriam richter@example.com
-(GuRs 
+Bahnhofstraße 12
+Tel: +49 221 603373
+Email: miriam richter@example com
+(uRs;

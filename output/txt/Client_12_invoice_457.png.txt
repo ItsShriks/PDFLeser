@@ -7,11 +7,11 @@ Jonas Becker
 Allee 44
 Becker GmbH
 10119 Berlin
-jonas becker@example.com
+jonas becker@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE781978700
-Zeichen Nr:
+Zeichen Nr::
 ZN-689
 Bearbeiter:
 Herr Müller
@@ -58,5 +58,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 8624.99 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

@@ -21,9 +21,10 @@ Telefax:
 Lieferantennr:
 L-99119
 Anlieferadresse:
-5 Lieferstraße, 63479 Stadt
+5 Lieferstraße; 63479 Stadt
 Rechnungsanschrift:
-19 Rechnungsstraße; 26693 Stadt
+19 Rechnungsstraße
+26693 Stadt
 Lieferbedingung:
 Frei Haus
 Material
@@ -57,4 +58,4 @@ Stk
 454.66
 Gesamtnettowert ohne MwSt.
 5774.83 €
-(uRs8
+(ufs 

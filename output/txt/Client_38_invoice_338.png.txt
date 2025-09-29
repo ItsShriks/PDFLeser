@@ -7,10 +7,10 @@ Benjamin Bauer
 Ring 45
 Bauer GmbH
 80331 München
-benjamin bauer@example com
-Umsatzsteuer-IdNr.=
+benjamin bauer@example.com
+Umsatzsteuer-IdNr :
 DE928352763
-Zeichen Nr.:
+Zeichen Nr :
 ZN-279
 Bearbeiter:
 Frau Schmidt
@@ -18,7 +18,7 @@ Telefon:
 +49 221 236951
 Telefax:
 +49 221 803078
-Lieferantennr.:
+Lieferantennr :
 L-48833
 Anlieferadresse:
 51 Lieferstraße, 66805 Stadt
@@ -27,7 +27,8 @@ Rechnungsstraße, 38036 Stadt
 Lieferbedingung:
 EXW
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -53,8 +54,8 @@ Grafikdesign
 Stk
 319.62
 639.24
-Gesamtnettowert ohne MwSt. : 7263.39 €
+Gesamtnettowert ohne MwSt.: 7263.39 €
 Delta Media UG
 Ring 45
 Tel: +49 221 236951
-Email: benjamin bauer@example.com
+Email: benjamin bauer@example com

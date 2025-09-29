@@ -1,5 +1,5 @@
 Rechnung
-Falcöder
+falecöder
 Bestellnummer: INV-1178
 Datum: 29.08.2025
 Delta Vision GmbH
@@ -9,9 +9,10 @@ Schneider AG
 50676 Köln
 claudia schneider@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE531222157
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-621
 Bearbeiter:
 Herr Meier
@@ -22,15 +23,13 @@ Telefax:
 Lieferantennr:
 L-22701
 Anlieferadresse:
-43 Lieferstral
-61161 Stadt
+43 Lieferstraße, 61161 Stadt
 Rechnungsanschrift:
 56 Rechnungsstraße, 81145 Stadt
 Lieferbedingung:
 EXW
 Material
 Preis
-Pos
 Liefertermin
 Menge
 ME
@@ -49,6 +48,6 @@ Stk
 468.54
 468.54
 Photography
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 1445.09 €
-Be,
+Pos

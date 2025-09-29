@@ -7,11 +7,11 @@ Florian Schmidt
 Hauptstraße 22
 Schmidt GmbH
 04113 Leipzig
-florian.schmidt@example.com
+florian schmidt@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE691665818
-Zeichen Nr:
+Zeichen Nr::
 ZN-218
 Bearbeiter:
 Herr Müller
@@ -22,7 +22,7 @@ Telefax:
 Lieferantennr:
 L-85895
 Anlieferadresse:
-33 Lieferstraße; 22321 Stadt
+33 Lieferstraße, 22321 Stadt
 Rechnungsanschrift:
 85 Rechnungsstraße; 25310 Stadt
 Lieferbedingung:
@@ -54,9 +54,8 @@ App UI Design
 26.09.2025
 Projekt
 1460.03
-2920.06
+2920,06
 Gesamtnettowert ohne MwSt.
 14882.74 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

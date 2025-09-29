@@ -6,7 +6,8 @@ Nina Richter
 Hauptstraße 90
 Richter AG
 10115 Berlin
-nina richter@example.com
+nina
+richter@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE838881920
@@ -21,12 +22,14 @@ Telefax:
 Lieferantennr:
 L-49194
 Anlieferadresse:
-56 Lieferstraße; 16113 Stadt
+56 Lieferstraße
+16113 Stadt
 Rechnungsanschrift:
 84 Rechnungsstraße; 73161 Stadt
 Lieferbedingung:
 EXW
-Pos   Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME
@@ -47,10 +50,9 @@ Prototype Testing
 Projekt
 566.27
 2831.33
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 7687.84 €
 Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese
-Rechnung sorgfältig auf.
-Grer)
-<cis
+Bitte bewahren Sie diese Rechnung sorgfaltig auf:
+(5ER)
+0a

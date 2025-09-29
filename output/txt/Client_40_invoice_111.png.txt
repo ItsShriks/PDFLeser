@@ -1,30 +1,31 @@
-Rooknung
-mer: INV-11l1
-lm: 29.08.2025
+Bavknung
+mer: INV-1111
+Im: 29.08.2025
 Alpha Vision GmbH
-Sebastian Wagner
+Sebastian
 Platz 18
 Wagner GmbH
 80337 München
-sebastian.wagner@example.com
+sebastian.wagner@example com
 Umsatzsteuer-IdNr::
 DE999165487
 Zeichen Nr::
 ZN-643
 Bearbeiter:
-Herr Mcicr
+Herr Meier
 Telefon:
 +49 221 883456
 Telefax:
 449 221 149509
-Lieferantennr: =
+Licfcrantennr::
 L-90854
 Anlieferadresse:
-15 Lieferstraße, 48951 Stadt
+15 Lieferstraße. 48951 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 99639 Stadt
+Rechnungsstrale_
+99639 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -32,7 +33,6 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PB
 Server Einrichtung
 29.09.2025
 Projekt
@@ -44,8 +44,13 @@ Projekt
 673.45
 3367.26
 Gesamtnettowert ohne MwSt.: 6287.57 €
-Alpha Vision GmbH
-Platz 18
-Tel: +49 221 883456
-Email: sebastian,wagner@example com
+Alpha Vision Gmbll
+Plau 18
+Tel: 449 22
+883456
+Fmail: scbastian-wagnerioexamnpl
+{er 
 @a
+Wagner
+Frcl
+Ie con

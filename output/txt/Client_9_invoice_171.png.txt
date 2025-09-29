@@ -6,11 +6,12 @@ Lukas Schmidt
 Allee 21
 Schmidt GmbH
 04111 Leipzig
-lukas. schmidt@example com
+lukas.schmidt@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE852686905
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-402
 Bearbeiter:
 Herr Meier
@@ -21,10 +22,9 @@ Telefax:
 Lieferantennr:
 L-26758
 Anlieferadresse:
-56 Lieferstra
-43331 Stadt
+56 Lieferstraße, 43331 Stadt
 Rechnungsanschrift:
-22 Rechnungsstraße  28647 Stadt
+22 Rechnungsstraße, 28647 Stadt
 Lieferbedingung:
 Frei Haus
 Material
@@ -53,7 +53,6 @@ Projekt
 1459.03
 5836.11
 Entwicklung
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 9498.48 €
-(us 
-Be,
+(ufs 

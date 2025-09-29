@@ -1,18 +1,17 @@
 Rechnung
-[afjzeod2z
-Bestellnummer: INV-1426
-Datum: 31.08.2025
+BaJjzcpder
+Bestellnuammer3 IMY-2025
 Rechnung
 Delta Solutions GmbH
 Vanessa Richter
 Bahnhofstraße 81
 Richter AG
 53117 Bonn
-vanessa .richter@example. com
+vanessa richter@example. com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE444528522
-Zeichen Nr.=
+Zeichen Nr::
 ZN-889
 Bearbeiter:
 Frau Schmidt
@@ -20,14 +19,13 @@ Telefon:
 +49 221 395862
 Telefax:
 +49 221 578950
-Lieferantennr
+Lieferantennr: :
 L-76105
 Anlieferadresse:
 48 Lieferstraße, 77078 Stadt
 Rechnungsanschrift:
-63 Rechnungsstra
-60000 Stadt
-Lieferbedingung
+Rechnungsstraße, 60000 Stadt
+Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
@@ -57,9 +55,8 @@ Server Einrichtung
 Projekt
 1157.74
 1157.74
-Gesamtnettowert ohne MwSt. : 11155.94 €
+Gesamtnettowert ohne MwSt.: 11155.94 €
 Delta Solutions GmbH
 Bahnhofstraße 81
 Tel: +49 221 395862
 Email: vanessa richter@example com
-Be,

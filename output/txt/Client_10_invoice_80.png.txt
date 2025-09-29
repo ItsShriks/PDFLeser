@@ -1,40 +1,41 @@
 Rechnung
 früh
-Bestellnummer: INV-1080
+Bestellnumumer; INV-1080
 Datum: 23.08.2025
 Next Solutions OHG
 Alexander Fischer
-Gasse ] 1
+Gasse |l
 Fischer GmbH
-60311 Frankfurt
-alexander fischer@example.com
+60311 Frank furt
+alexander fischer@examplecom
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ):
 DE992759894
-Zcichen Nr:
+Zeichen
 ZN-566
 Bcarbeiter:
 Frau Schmidt
 Telefon:
 +49 221 587357
-Telefax:
+Telefax;
 +49 221 972625
-Licferantennr:
+Lieferantennr;
 L-26721
 Anlieferadresse:
-28 Lieferstraße, 13583 Stadt
+28 Lieferstrale. 13583 Stadt
 Rechnungsanschrift:
 91 Rechnungsstraße, 10853 Stadt
-Licferbedingung:
+Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
 PE
-Prototype
+Prototype Design
 25.09.2025
 Projekt
 702.82
@@ -52,9 +53,8 @@ Projekt
 Grafikdesign
 15.09.2025
 Stk
-178.27
-356.54
-Gesamtnettowert ohne MwSt
+178,27
+356,.54
+Gesamtnettowert ohne MwSt.
 9538.30 €
-Menge
-Design
+Nr:

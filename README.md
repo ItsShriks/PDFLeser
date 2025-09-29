@@ -65,6 +65,23 @@ python src/train_yolo.py -h
 4. Inference Script in Progress 🚧
 
 ---
+## EasyOCR Batch Extraction & Indexing
+A utility script lets you batch extract text from invoice images using EasyOCR (supports PNG, JPEG, BMP, TIFF). The script features image compression, bounding box visualization, and now also automatic generation of an index.csv file.
+Postprocessing Index Feature:
+After OCR runs (single file or directory), use the  --index  option to create an index CSV file for summary and dataset analysis.
+Example
+```bash
+python src/easyocr_extract.py \
+    --input_directory dataset/images/val \
+    --output_directory results/ocr_text \
+    --bbox results/bbox \
+    --index
+```
+The resulting index.csv (created in your output directory) contains columns:
+	•	Filename
+	•	No. Recognised Objects/items
+	•	Notes
+Let this help summarize and navigate your OCR outputs – useful for verification or dataset curation.
 
 ## 👨‍💻 Author
 

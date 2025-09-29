@@ -8,11 +8,11 @@ Clara Koch
 Allee 15
 Koch AG
 50670 Köln
-clara. koch@example com
+clara koch@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE392839103
-Zeichen Nr:
+Zeichen Nr::
 ZN-713
 Bearbeiter:
 Herr Meier
@@ -41,12 +41,14 @@ Drone Mapping
 Projekt
 486.03
 1944.13
-Prototype Testing
+Prototype
 01.10.2025
 Projekt
 435.91
 871.82
 Gesamtnettowert ohne MwSt.: 2815.95 €
-Smart Solutions GmbH
-Allee 15 - Tel: +49 221 331010
+Smart Solutions GmbH _
+Allee 15
+Tel: +49 221 331010 ~
 Email: clara koch@example com
+Testing

@@ -6,12 +6,12 @@ Creative Solutions GmbH
 Lea Weber
 Bahnhofstraße 17
 Weber AG
-50668 Köln
-lea.weber@example.com
+50668
+lea.weber@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE397972818
-Zeichen Nr:
+Zeichen Nr::
 ZN-173
 Bearbeiter:
 Herr Müller
@@ -22,7 +22,7 @@ Telefax:
 Lieferantennr:
 L-80126
 Anlieferadresse:
-57 Lieferstraße, 18886 Stadt
+57 Lieferstraße; 18886 Stadt
 Rechnungsanschrift:
 10 Rechnungsstraße; 22781 Stadt
 Lieferbedingung:
@@ -50,14 +50,16 @@ Beratung
 Stunde
 95.44
 190.88
-Ul Prototyping
+UI Prototyping
 29.09.2025
 Projekt
 374.09
 1870.43
-Gesamtnettowert ohne MwSt. : 6660.20 €
+Gesamtnettowert ohne MwSt.: 6660.20 €
 Creative Solutions GmbH
-Bahnhofstraße 17 _ Tel: +49 221 917996
-Email: lea.weber@example.com
-1
-L
+Bahnhofstraße 17
+Tel: +49 221 917996
+Email: lea weber@example com
+7
+[
+Koln

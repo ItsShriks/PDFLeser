@@ -1,5 +1,6 @@
 Rechnung
 Bestellnummer: INV-1097
+KOLN
 Datum: 18.08.2025
 Rechnung
 Alpha Vision GmbH
@@ -9,9 +10,9 @@ Fischer GmbH
 80337 München
 alexander fischer@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE269794945
-Zeichen Nr:
+Zeichen Nr::
 ZN-963
 Bearbeiter:
 Frau Schmidt
@@ -22,7 +23,7 @@ Telefax:
 Lieferantennr:
 L-64007
 Anlieferadresse:
-64 Lieferstraße, 76028 Stadt
+64 Lieferstraße; 76028 Stadt
 Rechnungsanschrift:
 37 Rechnungsstraße; 61768 Stadt
 Lieferbedingung:
@@ -50,10 +51,9 @@ Data Reporting
 Projekt
 954.34
 4771.70
-Gesamtnettowert ohne MwSt. : 8159.77 €
+Gesamtnettowert ohne MwSt.: 8159.77 €
 Alpha Vision GmbH
-Platz 18 ~
+Platz 18
 Tel: +49 221 955479
 Email: alexander fischer@example com
-Ic
-KÖLN
+ERO

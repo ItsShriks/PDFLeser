@@ -1,26 +1,29 @@
-Rechn:: 
+Rechn:
 Bestellnumme
-INV-1=
-Qeutsche
-Datun:
-2.38
-2elekom
+INV-1
+eutsche
+Jatun:
+208.
+zofelekom
 Tech Media UG
 Clara Koch
 Weg 3
 Koch AG
 50678 Köln
-clara. koch@example.com
-Umsatzsteuer-IdNr.
+clara
+koch@example com
+Umsatzsteuer-IdNr::
 DE877589202
 Zeichen Nr::
 ZN-178
 Bearbeiter:
 Herr Müller
 Telefon:
-+49 221 161611
++49
+221 161611
 Telefax:
-+49 221 443443
++49
+221 443443
 Lieferantennr::
 L-77872
 Anlieferadresse:
@@ -29,7 +32,6 @@ Rechnungsanschrift:
 71 Rechnungsstraße; 93634 Stadt
 Lieferbedingung:
 EXW
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -53,6 +55,8 @@ Stk
 815.68
 Gesamtnettowert ohne MwSt.: 3332.02 €
 Tech Media UG
+Weg 3
 Tel: +49 221 161611
-Email: clara.koch@example.com
-Weg
+Email: clara kochoexample
+com
+Pos

@@ -1,27 +1,27 @@
 Deutsche
-P
+'P
 Telekom
 Rechnung
 Bestellnummer: INV-1467
 Datum: 22.08.2025
 Firma: Creative Solutions GmbH
 Adresse: Bahnhofstraße 17
-PLZ / Stadt: 50668 Köln
+PLZ
+Stadt: 50668 Köln
 Kunde: Max Mustermann
 Kontakt: Musterfirma AG
-Email: max@muster. de
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE401073071
+Email: max@muster de
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE401073071
 Zeichen Nr : ZN-813
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 477009
 Telefax: +49 221 521544
 Lieferantennr: L-39306
 Anlieferadresse: 19 Lieferstraße, 41410 Stadt
-Rechnungsanschrift: 2 Rechnungsstraße, 20418 Stadt
+Rechnungsanschrift: 2 Rechnungsstraße; 20418 Stadt
 Lieferbedingung: Frei Haus
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -45,3 +45,4 @@ Projekt
 503.38
 Gesamtnettowert ohne MwSt.
 1376.63 €
+Pos

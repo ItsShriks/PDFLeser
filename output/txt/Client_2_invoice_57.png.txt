@@ -1,17 +1,17 @@
 Deutsche
-P
+9P
 Telekom
 Rechnung
 Bestellnummer: INV-1057
 Datum: 12.09.2025
 Firma: Future Tech AG
-Adresse: Ring 14
+Adresse:
 PLZ / Stadt: 70178 Stuttgart
 Kunde: Eva Müller
 Kontakt: Müller AG
-Email: eva. mueller@example.com
+Email: evamueller@example. com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE142570653
-Zeichen Nr: ZN-822
+Zeichen Nr:: ZN-822
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 142096
 Telefax: +49 221 689572
@@ -35,7 +35,7 @@ Projekt
 2270.54
 Kampagne
 UX Consultation
-24.09.2025
+24,09.2025
 Stunde
 173.28
 866.40
@@ -43,7 +43,7 @@ Webseitengestaltung
 30.09.2025
 Stk
 371.31
-1485.23
+485.23
 App Entwicklung
 24.09.2025
 Projekt
@@ -51,3 +51,4 @@ Projekt
 6637.91
 Gesamtnettowert ohne MwSt.
 11260.08 €
+Ring

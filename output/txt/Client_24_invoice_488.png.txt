@@ -1,20 +1,19 @@
 Kunde:
-1
 Marc Schmidt
+KÖLN
 Schmidt GmbH
-marc. schmidt@example com
+marc.schmidt@example. com
 Nova Design UG
 Ring 55
 70174 Stuttgart
 Bestellnummer:
-INBefhggn%atum: 16.08.2025
+INBefbgg %atum: 16.08.2025
 Umsatzsteuer-IdNr.
 DE528633485
-Zeichen
-Nr.
+Zeichen Nr
 ZN-431
 Bearbeiter
-Frau Schmidt
+Schmidt
 Telefon
 +49 221 487636
 Telefax
@@ -22,10 +21,10 @@ Telefax
 Lieferantennr.
 L-86093
 Anlieferadresse
-72 Lieferstraße, 59047 Stadt
+72 Lieferstraße
+59047 Stadt
 Rechnungsanschrift
-47
-Rechnungsstraße, 17492 Stadt
+47 Rechnungsstraße, 17492 Stadt
 Lieferbedingung
 EXW
 Pos
@@ -40,17 +39,17 @@ UX Design
 04.10.2025
 Projekt
 986.57
-1973.14
 UX Research
 27.09.2025
 Projekt
 979.64
 3918.56
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 5891.70 €
 Nova Design UG
-55
+Ring 55
 Tel: +49 221 487636
-Email: marc.schmidt@example com
-KÖLN
-Ring
+Email: marc schmidt@example com
+LO
+Frau
+1973.

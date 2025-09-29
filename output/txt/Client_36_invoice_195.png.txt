@@ -1,15 +1,15 @@
 Rashnung
-INV-1195
-cum: 05.09.2025
+mmer: INV-1195
+Btum: 05.09.2025
 Innovate Tech UG
 Mia Weber
 Hauptstraße
 Weber AG
 04107 Leipzig
 mia.weber@example. com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE927831059
-Zeichen Nr.
+Zeichen Nr.=
 ZN-869
 Bearbeiter:
 Herr Meier
@@ -17,10 +17,10 @@ Telefon:
 +49 221 465865
 Telefax:
 +49 221 171826
-Lieferantennr.
+Lieferantennr :
 L-72349
 Anlieferadresse:
-60 Lieferstraße; 54200 Stadt
+60 Lieferstraße, 54200 Stadt
 Rechnungsanschrift:
 50 Rechnungsstraße; 34539 Stadt
 Lieferbedingung:
@@ -44,7 +44,7 @@ Stk
 1131.06
 Gesamtnettowert ohne MwSt.: 2251.33 €
 Innovate Tech UG
-Hauptstraße 7 _
+Hauptstraße
 Tel: +49 221 465865
-Email: mia.weber@example.com
-':irammer'
+Email: mia.weber@example com
+"3

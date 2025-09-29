@@ -5,27 +5,28 @@ UNIVERSITÄT BONN
 Rechnung
 Future Vision AG
 Max Mustermann
-22
 Musterfirma AG
 44135 Dortmund
-max@muster.de
+max@muster de
 Rechnungsdetails
-Umsatzstcuer-IdNr :
+Umsatzsteuer-IdNr :
 DE441754422
-Zeichen
+Zeichen Nr::
 ZN-830
 Bearbeiter:
 Herr Müller
-Tclefon:
+Telefon:
 449 221 643828
 Telefax:
 +49 221 770090
-Lieferantennr.
+Lieferantennr :
 L-38491
-Anlicferadresse:
-48 Lieferstraße, 62901 Stadt
+Anlieferadresse:
+48 Lieferstraße
+62901 Stadt
 Rechnungsanschrift:
-47 Rechnungsstraße, 10765 Stadt
+47 Rcchnungsstraße
+Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -44,12 +45,12 @@ Stunde
 Hosting (3 Monate)
 03.10.2025
 Pauschal
-67.49
-134.98
-Gesamtnettowert ohne MwSt.: 588.55 €
+67,49
+134,98
+esamtnettowert ohne MwSt.: 588.55 €
 Future Vision AG
-Ring 22
-Tel: +49 221 643828
-Email: max@muster de
-Ring 3
-Nr:
+Tel; +49 221 643828
+Email; max@musterde
+Ring
+10765
+Ring ,

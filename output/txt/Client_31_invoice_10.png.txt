@@ -1,16 +1,13 @@
 Racknuna
-23
-nmer
-um:
-N 
-;SCH
+pmer
+2%;SCH
 Beta Media AG
 Tim Fischer
 Hauptstraße 22
 Fischer GmbH
 04113 Leipzig
-tim fischer@example
-Umsatzsteuer-IdNr.
+tim fischer@example com
+Umsatzsteuer-IdNr::
 DE591697166
 Zeichen Nr::
 ZN-663
@@ -23,9 +20,9 @@ Telefax:
 Lieferantennr.
 L-26388
 Anlieferadresse:
-Lieferstraße; 20743 Stadt
+Lieferstraße, 20743 Stadt
 Rechnungsanschrift:
-63 Rechnungsstraße; 61985 Stadt
+Rechnungsstraße; 61985 Stadt
 Lieferbedingung:
 DDP
 Pos
@@ -38,7 +35,7 @@ Gesamtpreis
 Analytics Report
 26.09.2025
 Projekt
-639.04
+639.,04
 2556.17
 Cloud Hosting
 02.10.2025
@@ -50,7 +47,7 @@ Brand Design
 Projekt
 703.82
 703.82
-App UI Design
+UI Design
 02.10.2025
 Projekt
 598.87
@@ -59,5 +56,6 @@ Gesamtnettowert ohne MwSt.: 5878.03 €
 Beta Media AG
 Hauptstraße 22
 Tel: +49 221 167283
-Email: tim fischer@example. com
-com
+Email
+tim fischer@example com
+App

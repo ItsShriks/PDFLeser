@@ -7,11 +7,13 @@ Philipp Fischer
 Weg 24
 Fischer GmbH
 53115 Bonn
-philipp fischer@example com
+philipp fischer@example 
+com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE763951298
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-327
 Bearbeiter:
 Herr Müller
@@ -22,15 +24,13 @@ Telefax:
 Lieferantennr:
 L-85282
 Anlieferadresse:
-93 Lieferstra
-45194 Stadt
+93 Lieferstraße, 45194 Stadt
 Rechnungsanschrift:
 59 Rechnungsstraße, 86722 Stadt
 Lieferbedingung:
 Frei Haus
 Material
 Preis
-Pos
 Liefertermin
 Menge
 ME
@@ -61,4 +61,4 @@ Monat
 234.85
 939.38
 Support
-Be,
+Pos

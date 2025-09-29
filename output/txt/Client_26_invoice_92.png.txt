@@ -8,11 +8,11 @@ Sarah Weber
 Weg 24
 Weber AG
 53115 Bonn
-sarah.weber@example.com
+sarah weber@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE450742531
-Zeichen Nr:
+Zeichen Nr::
 ZN-372
 Bearbeiter:
 Frau Schmidt
@@ -25,7 +25,7 @@ L-96955
 Anlieferadresse:
 21 Lieferstraße; 43462 Stadt
 Rechnungsanschrift:
-11 Rechnungsstraße, 56468 Stadt
+11 Rechnungsstraße; 56468 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -57,6 +57,7 @@ Monat
 183.25
 549.74
 Gesamtnettowert ohne MwSt.: 3125.54 €
-Vision Solutions AG
-Weg 24 _ Tel: +49 221 580288
+Vision Solutions AG -
+Weg 24
+Tel: +49 221 580288 ~
 Email: sarah weber@example com

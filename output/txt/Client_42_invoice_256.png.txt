@@ -1,28 +1,30 @@
-R
+P
 hnung
-nmer: INV-1256
+F
+imer: INV-1256
 um: 21.08.2025
 Beta Solutions AG
 Maximilian Wagner
 Bahnhofstraße 23
 Wagner GmbH
 20095 Hamburg
-maximilian.wagner@example.com
-Umsatzsteuer-IdNr: : DE930413699
+maximilian.wagner@example com
+Umsatzsteuer-IdNr:: DE930413699
 Zeichen Nr:: ZN-241
 Bearbeiter: Herr Meier
 Telefon: +49 221 345807
 Telefax: +49 221 866562
-Lieferantennr : L-22788
+Lieferantennr:: L-22788
 Anlieferadresse: 84 Lieferstraße; 68995 Stadt
-Rechnungsanschrift: 13 Rechnungsstraße; 59581
+Rechnungsanschrift: 13 Rechnungsstraße
+59581
 Stadt
 Lieferbedingung: DDP
 Marketing Setup 30.09.2025 2 Projekt 151.23 302.46
 2 SEO Audit 20.09.2025 2 Stk 132.89 265.78
-Gesamtnettowert ohne MwSt. : 568.24 €
-Beta Solutions AG - Bahnhofstraße 23
+Gesamtnettowert ohne MwSt.: 568.24 €
+Beta Solutions AG
+Bahnhofstraße 23
 Tel: +49 221 345807
-Email: maximilian.wagner@example.com
-FC
-KÖLN
+Email: maximilian.wagner@example com
+KKÖLN

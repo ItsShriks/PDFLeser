@@ -1,5 +1,4 @@
 Rechnung
-FC
 Bestellnummer: INV-1401
 Datum: 29.08.2025
 Tech Nova UG
@@ -9,9 +8,9 @@ Beispiel GmbH
 20099 Hamburg
 anna@beispiel.de
 Rechnungsdetails
-Umsatzsteuer-IdNr:
-DE8OO105165
-Zeichen Nr.
+Umsatzsteuer-IdNr: :
+DE800105165
+Zeichen Nr::
 ZN-597
 Bearbeiter:
 Herr Meier
@@ -22,9 +21,9 @@ Telefax:
 Lieferantennr:
 L-12276
 Anlieferadresse:
-48 Lieferstraße, 97590 Stadt
+48 Lieferstraße; 97590 Stadt
 Rechnungsanschrift:
-44 Rechnungsstraße, 25079 Stadt
+44 Rechnungsstraße; 25079 Stadt
 Lieferbedingung:
 DDP
 Pos
@@ -48,5 +47,6 @@ Projekt
 Gesamtnettowert ohne MwSt.
 12070.40 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
-ÖLN
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+[C
+KÖLN

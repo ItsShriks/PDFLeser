@@ -1,7 +1,8 @@
 Rechnung
-[jajjpeod2z
+[jajpcpder
 Bestellnummer: INV-1456
-Datum: 11.09.2025
+Datum:
+/1.09.2025
 Innovate Media KG
 Benjamin Bauer
 Hauptstraße 5
@@ -11,7 +12,7 @@ benjamin bauer@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE767769039
-Zeichen Nr:
+Zeichen Nr::
 ZN-716
 Bearbeiter:
 Herr Meier
@@ -48,5 +49,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 7859.53 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

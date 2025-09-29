@@ -1,38 +1,37 @@
+Rechn" na
 Bestellnumme
-Rechn  na
-INV-1=
-%eutsche
-atuz
+INV-1
+9eutsche
+atun
 0.-8.
 2elekom
 Smart Solutions GmbH
 Benjamin Bauer
-Allee 15
+Allee
 Bauer GmbH
 50670 Köln
 benjamin bauer@example.com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE689386106
-Zeichen Nr.
+Zeichen Nr.=
 ZN-537
 Bearbeiter:
-Frau Schmidt
+Schmidt
 Telefon:
 +49 221 594846
 Telefax:
 +49 221 233216
-Lieferantennr.
+Lieferantennr :
 L-10741
 Anlieferadresse:
 26 Lieferstraße; 81252 Stadt
 Rechnungsanschrift:
-Rechnungsstraße; 36569 Stadt
+7 Rechnungsstraße, 36569 Stadt
 Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -51,13 +50,16 @@ Email Campaign
 Projekt
 133.67
 401.00
-Machine Learning Modell
+Machine
+earning Modell
 27.09.2025
 Projekt
 1289.19
 2578.38
 Gesamtnettowert ohne MwSt.: 8285.74 €
 Smart Solutions GmbH
-Allee 15
+Allee 15 _
 Tel: +49 221 594846
 Email: benjamin bauer@example com
+Frau
+Menge

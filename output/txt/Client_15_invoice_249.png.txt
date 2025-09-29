@@ -1,5 +1,5 @@
 Rechnung
-FC
+GC
 Bestellnummer: INV-1249
 Datum: 06.09.2025
 Creative Tech GmbH
@@ -9,23 +9,23 @@ Koch AG
 53120 Bonn
 clara koch@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE531221955
-Zeichen Nr.=
+Zeichen Nr;:
 ZN-215
-Bcarbeiter:
-Schmidt
+Bearbeiter:
+Frau Schmidt
 Telefon:
 +49 221 194694
 Telefax:
 +49 221 246265
-Licfcrantennr:
+Licferantennr:
 L-10302
 Anlieferadresse:
-49 Lieferstraße; 33973 Stadt
+49 Lieferstraße. 33973 Stadt
 Rechnungsanschrift:
-18 Rechnungsstraße; 76460 Stadt
-Lieferbedingung:
+18 Rechnungsstraße. 76460 Stadt
+Lieferbedingung;
 EXW
 Pos
 Material Bezeichnung
@@ -36,10 +36,10 @@ Preis in €
 Gesamtpreis
 PE
 App Entwicklung
-01.10.2025
-Projekt
-973.37
-2920.12
+01,10.2025
+Projckt
+973,37
+2920,12
 Social Ads Management
 16.09.2025
 Monat
@@ -49,12 +49,9 @@ Corporate Identity
 01.10.2025
 Projekt
 336.24
-1344.95
+1344,.95
 Gesamtnettowert ohne MwSt.
 5364.43 €
-Vielen Dank fur Ihren
-Bitte bewahren Sie diese Rechnung für Ihre
-Unterlagen auf.
-ÖLN
-Frau
-Auftrag
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung fur Ihre Unterlagen auf:
+KÖLN

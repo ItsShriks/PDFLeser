@@ -1,27 +1,27 @@
 Deutsche
-P
+F
 Telekom
 Rechnung
 Bestellnummer: INV-1464
 Datum: 02.09.2025
 Firma: Vision IT GmbH
 Adresse: Platz 56
-PLZ / Stadt: 70173 Stuttgart
+PLZ
+Stadt: 70173 Stuttgart
 Kunde: Sarah Weber
 Kontakt: Weber AG
-Email: sarah.weber@example.com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE971093096
-Zeichen Nr : ZN-741
+Email: sarah weber@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr .): DE971093096
+Zeichen Nr.: ZN-741
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 864001
 Telefax: +49 221 845122
 Lieferantennr: L-83346
-Anlieferadresse: 55 Lieferstraße, 88263 Stadt
+Anlieferadresse: 55 Lieferstraße; 88263 Stadt
 Rechnungsanschrift: 74 Rechnungsstraße; 32271 Stadt
 Lieferbedingung: DDP
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -38,5 +38,6 @@ Logo Erstellung
 Stk
 175.40
 175.40
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 7128.42 €
+Pos

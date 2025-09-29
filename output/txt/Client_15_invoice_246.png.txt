@@ -2,30 +2,30 @@ Rechnung
 BOSCH
 Bestellnummer: INV-1246
 Datum: 11.09.2025
-Creative Solutions GmbH
+Crcative Solutions GmbH
 Sebastian Wagner
 Bahnhofstraße 17
 Wagner GmbH
 50668 Köln
-sebastian wagner@example.com
+sebastian.wagner@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE436398973
-Zeichen Nr.=
+Zeichen Nr;:
 ZN-915
-Bcarbeiter:
+Bearbeiter:
 Herr Mcicr
 Telefon:
 +49 221 543248
 Telefax:
 +49 221 503285
-Licfcrantennr:
-L-89669
+Licferantennr:
+[-89669
 Anlieferadresse:
 73 Lieferstraße; 50763 Stadt
 Rechnungsanschrift:
-33 Rechnungsstraße; 16397 Stadt
-Lieferbedingung:
+33 Rechnungsstraße. 16397 Stadt
+Lieferbedingung;
 Frci Haus
 Pos
 Material Bezeichnung
@@ -36,18 +36,17 @@ Preis in €
 Gesamtpreis
 PE
 Content Management
-16.09.2025
+16,09,2025
 Monat
 237.96
-475.91
-Machine Learning Modell
+475,91
+Machine
+earning Modell
 17.09.2025
 Projekt
 1024.72
 4098.89
 Gesamtnettowert ohne MwSt.
 4574.80 €
-Vielen Dank fur Ihren
-Bitte bewahren Sie diese Rechnung für Ihre
-Unterlagen auf.
-Auftrag
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung fur Ihre Unterlagen auf:

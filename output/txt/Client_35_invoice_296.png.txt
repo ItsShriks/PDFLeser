@@ -1,53 +1,53 @@
-Reahn 
+Re
+hn
 g
 Bestell
-IN'
 22.
-gafjzcoder
+iJafezödzr
 Beta Media AG
 Jonas Becker
 Hauptstraße 22
 Becker GmbH
 04113 Leipzig
-jonas becker2@example.com
+jonas becker2@example com
 Umsatzsteuer-IdNr::
 DE788739064
 Zeichen Nr::
 ZN-617
 Bearbeiter:
-Herr Mcicr
+Herr Meier
 Telefon:
 +49 221 822861
 Telefax:
 +49 221 149074
-Lieferantennr:
+Lieferantennr::
 L-52710
 Anlieferadresse:
-86 Lieferstraße; 39192 Stadt
+86 Licferstraße. 39192 Stadt
 Rechnungsanschrift:
-33 Rechnungsstraße; 86431 Stadt
+33 Rechnungsstraße, 86431 Stadt
 Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
-PB
-System Support
-19.09.2025
+System
+19,09,2025
 Monat
 134.88
 269.77
 App UI Design
-15.09.2025
-Projekt
-520.67
+15,09,2025
+Projckt
+520,.67
 2603.35
 Gesamtnettowert ohne MwSt.: 2873.12 €
 Beta Media AG
-Hauptstraßc 22
+Hauptstraße 22
 Tel: +49 221 822861
 Email: jonas becker2@example.com
-Menge
+Support

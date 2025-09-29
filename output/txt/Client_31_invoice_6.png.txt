@@ -1,17 +1,18 @@
 Rechnr
-5
-uv-ao eutsche
+9
+coeutsche
 Bestellnumme
-Jatu.n:
-4.29
-szsselekom
+INV-1
+Jatud
+4.29.
+szfelekom
 Delta Tech GmbH
 Vanessa Richter
 Bahnhofstraße 33
 Richter AG
 40210 Düsseldorf
 vanessa richter@example com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE690830800
 Zeichen Nr::
 ZN-527
@@ -28,7 +29,7 @@ Anlieferadresse:
 Rechnungsanschrift:
 43 Rechnungsstraße; 88783 Stadt
 Lieferbedingung:
-Haus
+Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -44,7 +45,7 @@ Projekt
 Prototype Testing
 27.09.2025
 Projekt
-264.40
+264,40
 793.19
 Drone Mapping
 16.09.2025
@@ -52,8 +53,9 @@ Projekt
 895.98
 2687.95
 Gesamtnettowert ohne MwSt.: 3798.01 €
-Delta Tech GmbH
+Delta
+GmbH
 Bahnhofstraße 33
 Tel: +49 221 173593
 Email: vanessa richter@example com
-Frei
+Tecn '

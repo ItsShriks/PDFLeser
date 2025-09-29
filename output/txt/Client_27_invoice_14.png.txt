@@ -8,22 +8,23 @@ Fabian Bauer
 Allee 34
 Bauer GmbH
 50667 Köln
-fabian bauer@example. com
+fabian bauer@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE473281766
-Zeichen Nr.
+Zeichen Nr::
 ZN-261
 Bearbeiter:
 Frau Schmidt
 Telefon:
-+49 221 978175
++49
+221 978175
 Telefax:
 +49 221 906755
-Lieferantennr:
+Lieferantennr::
 L-42933
 Anlieferadresse:
-22 Lieferstraße, 86950 Stadt
+22 Lieferstraße; 86950 Stadt
 Rechnungsanschrift:
 55 Rechnungsstraße; 22009 Stadt
 Lieferbedingung:
@@ -41,7 +42,8 @@ Brand Design
 Projekt
 1099.81
 5499.06
-Content Erstellung
+Content
+Erstellung
 24.09.2025
 Stk
 311.19
@@ -57,6 +59,7 @@ Projekt
 664.88
 3324.41
 Gesamtnettowert ohne MwSt.: 10948.43 €
-Nova Consulting GmbH
-Allee 34 - Tel: +49 221 978175
-Email: fabian bauer@example com
+Nova Consulting GmbH _
+Tel: +49 221 978175
+Email: fabian bauermexample com
+Allee

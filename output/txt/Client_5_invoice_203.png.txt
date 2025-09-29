@@ -3,36 +3,36 @@ technische universität
 dortmund
 Rechnung
 Bestellnummer: INV-1203
-Datum: 29.08.2025
-Firma: Crcative Tech GmbH
+Datum: 29,08.2025
+Firma: Creative Tech GmbH
 Adresse: Bahnhofstraße 12
 PLZ
 Stadt: 53120 Bonn
 Kunde: Peter Kunde
 Kontakt: Kunde AG
-Email: peter@kunde.de
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE145089301
+Email: peter@kunde de
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DEI45089301
 Zeichen Nr:: ZN-752
 Bearbeiter: Herr Meier
 Telefon: +49 221 724664
 Telefax: +49 221 183330
-Lieferantennr: L-33489
-Anlieferadresse: 48 Lieferstraße; 85778 Stadt
-Rechnungsanschrift: 12 Rechnungsstraße; 84051 Stadt
+Lieferantennr: [-33489
+Anlieferadresse: 48 Lieferstraße. 85778 Stadt
+Rechnungsanschrift: 12 Rechnungsstraße, 84051 Stadt
 Lieferbedingung: EXW
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
 PE
-Server
-Einrichtung
+Server Einrichtung
 30.09.2025
 Projekt
-1246.45
-3739.34
+1246,45
+3739,.34
 UX Design
 30.09.2025
 Projekt
@@ -45,4 +45,3 @@ Projekt
 4479.27
 Gesamtnettowert ohne MwSt.
 12525.16 €
-Menge

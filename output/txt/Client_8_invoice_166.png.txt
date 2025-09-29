@@ -1,7 +1,7 @@
 Rechnung
-K
 Bestellnummer: INV-1166
-Datum: 25.08.2025
+Datum:
+25.08.2025
 Alpha Vision GmbH
 Leon Bauer
 Platz 18
@@ -11,7 +11,7 @@ leon bauer@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE322946135
-Zeichen Nr:
+Zeichen Nr::
 ZN-417
 Bearbeiter:
 Frau Schmidt
@@ -22,7 +22,7 @@ Telefax:
 Lieferantennr:
 L-98625
 Anlieferadresse:
-78 Lieferstraße; 47052 Stadt
+78 Lieferstraße, 47052 Stadt
 Rechnungsanschrift:
 82 Rechnungsstraße, 46499 Stadt
 Lieferbedingung:
@@ -59,4 +59,5 @@ Stk
 1044.03
 Gesamtnettowert ohne MwSt.
 12830.40 €
-KÖLN
+UQ
+KKÖLn

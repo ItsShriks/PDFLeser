@@ -1,15 +1,15 @@
 P
-INV-1307
-"atum: 14.09.2025
+ummer: INV-1307
+vatum: 14.09.2025
 Creative Solutions GmbH
 Miriam Richter
 Bahnhofstraße 17
 Richter AG
 50668 Köln
-miriam richter@example com
+miriam richter@example. com
 Umsatzsteuer-IdNr.:
 DE510076385
-Zeichen Nr
+Zeichen Nr.:
 ZN-537
 Bearbeiter:
 Frau Schmidt
@@ -17,7 +17,7 @@ Telefon:
 +49 221 847813
 Telefax:
 +49 221 197381
-Lieferantennr.
+Lieferantennr :
 L-82055
 Anlieferadresse:
 50 Lieferstraße, 62482 Stadt
@@ -45,6 +45,7 @@ Projekt
 Gesamtnettowert ohne MwSt.: 1654.50 €
 Creative Solutions GmbH
 Bahnhofstraße 17
-Tel: +49 221 847813
-Email: miriam. richter@example com
-Pechnung
+Tel:
++49 221 847813
+Email: miriam.richter@example.com
+"chnuag

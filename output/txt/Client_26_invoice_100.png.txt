@@ -8,11 +8,11 @@ Nina Richter
 Allee 99
 Richter AG
 10178 Berlin
-nina richter@example.com
+nina richter@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE780585435
-Zeichen Nr:
+Zeichen Nr::
 ZN-410
 Bearbeiter:
 Herr Müller
@@ -23,7 +23,7 @@ Telefax:
 Lieferantennr:
 L-96860
 Anlieferadresse:
-39 Lieferstraße, 66086 Stadt
+39 Lieferstraße; 66086 Stadt
 Rechnungsanschrift:
 15 Rechnungsstraße; 34841 Stadt
 Lieferbedingung:

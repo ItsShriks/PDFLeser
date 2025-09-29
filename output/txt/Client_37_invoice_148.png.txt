@@ -1,8 +1,8 @@
 Rechnung
-un
-nererd-Iiassche universität
-Dati
-m:
+um
+~technische universität
+Dati m:
+08
 28,08.2025and
 Alpha Vision GmbH
 Lukas Schmidt
@@ -10,14 +10,15 @@ Platz 18
 Schmidt GmbH
 80337 München
 lukas.schmidt@example.com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE626034376
 Zeichen Nr::
 ZN-134
 Bearbeiter:
 Herr Meier
 Telefon:
-+49 221 589166
++49
+221 589166
 Telefax:
 +49 221 860977
 Lieferantennr::
@@ -28,10 +29,8 @@ Rechnungsanschrift:
 80 Rechnungsstraße; 75750 Stadt
 Lieferbedingung:
 DDP
-Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -41,9 +40,11 @@ Projekt
 702.41
 3512.06
 Social Ads Management
-04.10.2025
+04 .
+10.2025
 Monat
-628.23
+628.
+23
 628.23
 Server Setup
 23.09.2025
@@ -51,7 +52,9 @@ Projekt
 494.62
 1978.49
 Gesamtnettowert ohne MwSt.: 6118.78 €
-Alpha Vision GmbH
+Alpha Vision GmbH 
 Platz 18
 Tel: +49 221 589166
-Email: lukas.schmidt@example.com
+Email: lukas schmidtoexample com
+Pos
+Menge

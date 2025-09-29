@@ -6,7 +6,7 @@ Katharina Koch
 Bahnhofstraße 23
 Koch AG
 20095 Hamburg
-katharina.koch@example.com
+katharina koch@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE368381715
@@ -21,7 +21,7 @@ Telefax:
 Lieferantennr:
 L-89698
 Anlieferadresse:
-83 Lieferstraße, 64221 Stadt
+83 Lieferstraße; 64221 Stadt
 Rechnungsanschrift:
 36 Rechnungsstraße; 73251 Stadt
 Lieferbedingung:
@@ -47,5 +47,5 @@ Monat
 450.89
 Gesamtnettowert ohne MwSt.
 934.47 €
-GEr)
-<gis
+65er)
+4a

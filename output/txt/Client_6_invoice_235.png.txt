@@ -4,10 +4,10 @@ Bestellnummer: INV-1235
 Datum: 22.08.2025
 Vision Consulting AG
 Sophia Schneider
-10
+Weg 10
 Schneider AG
 50674 Köln
-sophia.schneider2 @example com
+sophia schneider2 @example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
 DE599495890
@@ -15,16 +15,17 @@ Zeichen Nr:
 ZN-558
 Bearbeiter:
 Frau Schmidt
-Telefon:
+Telefon;
 +49 221 124046
 Telefax:
 +49 221 894293
 Lieferantennr:
 L-22152
 Anlieferadresse:
-10 Lieferstraße; 61001 Stadt
+10 Lieferstraße
+61001 Stadt
 Rechnungsanschrift:
-77 Rechnungsstraße; 54596 Stadt
+77 Rechnungsstraße, 54596 Stadt
 Lieferbedingung:
 EXW
 Material
@@ -53,4 +54,3 @@ Projekt
 458.68
 Gesamtnettowert ohne MwSt.
 2460.50 €
-Weg

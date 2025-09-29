@@ -2,17 +2,17 @@ Rechnur
 Bestellnumme
 302
 Datum:
-125
-UNIVERSITÄT BONN
+025
+UNIVERSITAT BONN
 Smart Vision GmbH
 Peter Kunde
 Allee 44
 Kunde AG
 10119 Berlin
-peter@kunde.de
-Umsatzsteuer-IdNr .:
+peter@kunde de
+Umsatzsteuer-IdNr.:
 DE414713232
-Zeichen Nr
+Zeichen Nr.:
 ZN-487
 Bearbeiter:
 Herr Meier
@@ -20,7 +20,7 @@ Telefon:
 +49 221 682005
 Telefax:
 +49 221 904846
-Lieferantennr.
+Lieferantennr :
 L-70224
 Anlieferadresse:
 78 Lieferstraße, 87001 Stadt
@@ -58,5 +58,6 @@ Stk
 Gesamtnettowert ohne MwSt.: 4559.28 €
 Smart Vision GmbH
 Allee 44
-Tel: +49 221 682005
+Tel: +49 221
+682005
 Email: peter@kunde de

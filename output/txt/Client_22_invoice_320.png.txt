@@ -1,14 +1,13 @@
 Kunde:
 Julia Schneider
 Schneider AG
-julia.schneider@example.com
+julia schneider@example.com
 Innovate Media KG
 Hauptstraße 5
 53113 Bonn
 Bestellnummer:
-IMesh28 Batum:
-14.09.2025
-Umsatzsteuer-IdNr:
+1Megh28gatum: 14.09.2025
+Umsatzsteuer-IdNr.
 DE930218964
 Zeichen Nr.
 ZN-269
@@ -21,9 +20,9 @@ Telefax
 Lieferantennr:
 L-31956
 Anlieferadresse
-9 Lieferstraße; 20893 Stadt
+Lieferstraße; 20893 Stadt
 Rechnungsanschrift
-99 Rechnungsstraße; 67349 Stadt
+99 Rechnungsstraße, 67349 Stadt
 Lieferbedingung
 Frei Haus
 Pos
@@ -45,13 +44,15 @@ Projekt
 928.03
 1856.06
 Marketing Setup
-28.09.2025
+28,09.2025
 Projekt
 364.44
 364.44
 Gesamtnettowert ohne MwSt.
 5787.68 €
 Innovate Media KG
-Hauptstraße 5
-Tel: +49 221 840710 = Email: julia schneider@example. com
-(GuRs 
+Hauptstraße
+Tel: +49 221 840710 
+Email: julia schneideroexamp
+com
+(uis 

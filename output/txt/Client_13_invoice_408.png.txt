@@ -1,6 +1,6 @@
 Deutsche
 Rechnung
-'
+1
 Bestellnummer: INV-1408
 Telekom
 Datum: 22.08.2025
@@ -9,11 +9,11 @@ Philipp Fischer
 Ring 50
 Fischer GmbH
 44143 Dortmund
-philipp fischer@example.com
+philipp fischer@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE161991688
-Zeichen Nr.
+Zeichen Nr::
 ZN-322
 Bearbeiter:
 Herr Müller
@@ -24,8 +24,7 @@ Telefax:
 Lieferantennr:
 L-55698
 Anlieferadresse:
-80
-Lieferstraße, 18596 Stadt
+80 Lieferstraße, 18596 Stadt
 Rechnungsanschrift:
 96 Rechnungsstraße, 79416 Stadt
 Lieferbedingung:
@@ -56,4 +55,4 @@ Stk
 Gesamtnettowert ohne MwSt.
 7732.80 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

@@ -1,31 +1,31 @@
-Rooknung
+Bavknung
 mer: INV-1118
-lm: 01.09.2025
+Im: 01.09.2025
 Delta Media UG
 Kevin Becker
 Ring 45
-Beccker GmbH
-8033
-München
-kevin becker@example.com
+Becker GmbH
+80331 München
+kevin becker@example com
 Umsatzsteuer-IdNr::
 DE704699287
 Zeichen Nr::
 ZN-546
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 734435
 Telefax:
 449 221 715391
-Lieferantennr: =
+Licfcrantennr::
 L-76521
 Anlieferadresse:
-40 Lieferstraße, 73478 Stadt
+40 Lieferstraße. 73478 Stadt
 Rechnungsanschrift:
-29 Rechnungsstraße, 89416 Stadt
+29 Rechnungsstrale_
+89416 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -33,7 +33,6 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-PR
 Marketing Strategy
 26.09.2025
 Projekt
@@ -44,13 +43,12 @@ Social Ads Management
 Monat
 574.70
 2873.48
-Server
-Einrichtung
+Server Einrichtung
 23.09.2025
 Projekt
 842.83
 1685.65
-Integration
+Al Integration
 02.10.2025
 Projekt
 630.87
@@ -58,7 +56,9 @@ Projekt
 Gesamtnettowert ohne MwSt.: 7252.35 €
 Delta Media UG
 Tel: +49 221 734435
-Email: kevin becker@example com
-@a
-Frau
+Email: kevin becker@exampl
+oun
+{er 
+4a
+Frcl
 Ring

@@ -1,48 +1,48 @@
 Rechnung
-Bestellnummer: IN
-Datum: 01_
+Bestellnummer:
+Datum: 01-
 UNIVERSITÄT BONN
 Delta Solutions GmbH
 Peter Kunde
 Bahnhofstraße 81
 Kunde AG
-53117 Bonn
-peter@kunde.de
+5311
+Bonn
+peter@kunde de
 Umsatzsteuer-IdNr::
-DE714516785
+DE7/4516785
 Zeichen Nr::
 ZN-277
 Bearbeiter:
-Herr
-Müller
+Herr Müller
 Telefon:
 +49 221 417219
 Telefax:
 +49 221 498476
-Lieferantennr:
-L-79976
+Lieferantennr::
+1-79976
 Anlieferadresse:
-34 Licferstraße; 62184 Stadt
+34 Lieferstraße. 62184 Stadt
 Rechnungsanschrift:
-16 Rechnungsstraße; 44708 Stadt
+16 Rechnungsstraße, 44708 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
-PB
-App UI Design
-19.09.2025
-Projekt
+App Ul Design
+19,09,2025
+Projckt
 797.16
-2391.49
+2391,49
 Grafikdesign
-02.10.2025
+02,10.2025
 Stk
-242.90
+242,90
 242.90
 Server Einrichtung
 29.09.2025
@@ -53,5 +53,5 @@ Gesamtnettowert ohne MwSt.: 6942.59 €
 Delta Solutions GmbH
 Bahnhofstraße 81
 Tel: +49 221 417219
-Email: peter@kunde .de
-Menge
+Emall
+pctertkunde.de

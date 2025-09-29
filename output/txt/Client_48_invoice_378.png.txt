@@ -1,7 +1,6 @@
-Bestellnummer:
 Deutsche
-INV-1378
-2
+Bestellnumner
+2 2
 Telekom Rechnung
 Datum:
 19.08.2025
@@ -10,8 +9,8 @@ Lea Koch
 Allee 66
 Koch AG
 04115 Leipzig
-lea koch@example.com
-Umsatzsteuer-IdNr.=
+lea.koch@example com
+Umsatzsteuer-IdNr :
 DE193449879
 Zeichen Nr :
 ZN-279
@@ -21,7 +20,7 @@ Telefon:
 +49 221 427796
 Telefax:
 +49 221 729139
-Lieferantennr.:
+Lieferantennr :
 L-90918
 Anlieferadresse:
 38 Lieferstraße, 80855 Stadt
@@ -30,7 +29,8 @@ Rechnungsanschrift:
 Lieferbedingung:
 DDP
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -60,4 +60,4 @@ Gesamtnettowert ohne MwSt.: 5096.58 €
 Smart Tech GmbH
 Allee 66
 Tel: +49 221 427796
-Email: lea. koch@example.com
+Email: lea koch@example com

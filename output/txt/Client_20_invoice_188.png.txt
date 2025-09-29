@@ -7,36 +7,35 @@ Katharina Koch
 Bahnhofstraße 23
 Koch AG
 20095 Hamburg
-katharina koch@example.com
+katharina_koch@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
-DE763942852
-Zcichen Nr::
+Umsatzstcucr-IdNr :
+DF763942852
+Zeichen Nr::
 ZN-714
-Bcarbeiter:
-Herr Mcicr
-Telefon:
-+49 221 962300
-Teletax:
-+49 221 891201
+Bearbeiter;
+Herr Meier
+Tclefon:
+449 221 962300
+Telefax:
+449 221 891201
 Lieferantennr:
 L-34964
-Anlicferadresse:
-48 Lieferstraße; 30544 Stadt
-Rechnungsanschrift:
-99
-Rechnungsstraße; 70401 Stadt
+Anlieferadresse:
+48 Lieferstraße. 30544 Stadt
+Rechnungsanschrift;
+99 Rechnungsstraße; 70401 Stadt
 Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
 Beratung
-15.09.2025
+15,09,2025
 Stunde
 160.58
 642.32
@@ -57,6 +56,6 @@ Stk
 1264.32
 Gesamtnettowert ohne MwSt.
 6911.00 €
-Vielen Dank fur Ihre
-Bestellung:
-Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Viclen Dank tur Ibre
+Bestellung.
+Bitte bewahren Sie dicse Rechnung sorgfältig auf.

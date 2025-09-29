@@ -1,27 +1,27 @@
 früh
 Rechnung
 Bestellnummer: INV-1209
-Datum: 14.09.2025
-Firma: Tech Primc UG
-Adresse:
-91
+Datum: 14,09.2025
+Firma: Tech Prime UG
+Adresse: Weg 91
 PLZ
 Stadt: 40212 Düsseldorf
 Kunde: Laura Müller
 Kontakt: Müller AG
-Email: laura.mueller@example.com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr-): DE122230875
+Email: laura.mueller@example con
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DEI22230875
 Zeichen Nr:: ZN-799
 Bearbeiter: Herr Meier
 Telefon: +49 221 299707
 Telefax: +49 221 944315
-Lieferantennr: L-66434
-Anlieferadresse: 44 Lieferstraße; 84117 Stadt
-Rechnungsanschrift: 82 Rechnungsstraße; 70009 Stadt
+Lieferantennr: [-66434
+Anlieferadresse: 44 Lieferstraße. 84117 Stadt
+Rechnungsanschrift: 82 Rechnungsstraße, 70009 Stadt
 Lieferbedingung: DDP
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -29,7 +29,7 @@ PE
 UX Design
 23.09.2025
 Projekt
-1139.45
+1139,45
 3418.34
 Drone Inspection
 03.10.2025
@@ -40,13 +40,11 @@ Online Marketing
 01.10.2025
 Stk
 392.45
-784.90
+784,.90
 Drone Mapping
 24.09.2025
 Projekt
 465.24
 465.24
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt .
 5214.29 €
-Weg
-Menge

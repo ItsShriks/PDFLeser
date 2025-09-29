@@ -1,33 +1,32 @@
-Roshnung
-INV-1418
-vatum: 27.08.2025
+Peshnung
+ummer: INV-1418
+'atum: 27.08.2025
 Vision Solutions AG
 Claudia Schneider
 Weg 24
 Schneider AG
 53115 Bonn
-claudia. schneider@example com
-Umsatzsteuer-IdNr.: DE604574983
+claudia schneider@example.com
+Umsatzsteuer-IdNr.
+DE604574983
 Zeichen Nr.: ZN-350
 Bearbeiter: Herr Müller
 Telefon: +49 221 843564
 Telefax: +49 221 493663
-Lieferantennr.=
-L-50988
+Lieferantennr : L-50988
 Anlieferadresse: 89 Lieferstraße, 41029
 Rechnungsanschrift: 49 Rechnungsstraße,
 Stadt
 78109 Stadt
 Lieferbedingung: DDP
-1 Domain (1 Jahr) 15.09.2025 3 Jahr 8.20 24.61
-2 App Entwicklung 17.09.2025
-4 Projekt 1519.39
+Domain (1 Jahr) 15.09.2025 3 Jahr 8.20 24.61
+2 App Entwicklung 17.09.2025 4 Projekt 1519.39
 6077.58
-3 Drone Inspection 02.10.2025 1 Projekt 1118.69 1118.69
+3 Drone Inspection 02.10.2025
+Projekt 1118.69 1118.69
 Gesamtnettowert ohne MwSt.: 7220.88 €
 Vision Solutions AG
-24
+Weg 24
 Tel: +49 221 843564
-Email: claudia.schneider@example.com
-'?mesummen
-Weg
+Email: claudia. schneider@example. com
+8

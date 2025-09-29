@@ -8,9 +8,9 @@ PLZ
 Stadt: 80335 München
 Kunde: Lea Weber
 Kontakt: Weber AG
-Email: lea.weber@example. com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE433922793
-Zeichen Nr .: ZN-261
+Email: lea.weber@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE433922793
+Zeichen Nr : ZN-261
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 118572
 Telefax: +49 221 388112
@@ -39,5 +39,5 @@ UX Design
 Projekt
 941.00
 4705.02
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 6585.59 €

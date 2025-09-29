@@ -1,14 +1,14 @@
 Deutsche
 Bestellnummer:
-'@
+'
 Telekom Rechnung
-Datum: 2418.2029
+Datum: 2418.2020
 Nova Vision UG
-Tim Fischer
+Fischer
 Ring 39
 Fischer GmbH
 44139 Dortmund
-tim fischer@example com
+tim fischer@example.com
 Umsatzsteuer-IdNr::
 DE379728201
 Zeichen Nr::
@@ -16,9 +16,11 @@ ZN-598
 Bearbeiter:
 Herr Müller
 Telefon:
-+49 221 433629
++49
+221 433629
 Telefax:
-+49 221 119124
++49
+221 119124
 Lieferantennr::
 L-46590
 Anlieferadresse:
@@ -30,7 +32,6 @@ Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -54,6 +55,10 @@ Product Photography
 Stk
 531.09
 2655.44
-Gesamtnettowert ohne MwSt : 6763.39 €
-Nova Vision UG - Ring 39 _ Tel: +49 221 433629 
-Email: tim fischer@example. com
+Gesamtnettowert ohne MwSt.: 6763.39 €
+Nova Vision UG - Ring 39
+Tel: +49 221 433629
+Email: tim fischer@exampl
+com
+Tim
+Menge

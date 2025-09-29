@@ -1,7 +1,5 @@
-(
 Rechnung
 Bestellnummer: INV-1020
-4
 Datum: 07.09.2025
 Rechnung
 Future Solutions AG
@@ -9,31 +7,30 @@ Philipp Fischer
 Ring 50
 Fischer GmbH
 44143 Dortmund
-philipp. fischer@example.com
+philipp fischer@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE250707883
-Zeichen Nr.
+Zeichen Nr::
 ZN-772
 Bearbeiter:
 Frau Schmidt
 Telefon:
-+49 221 205665
++49
+221 205665
 Telefax:
-+49 221 864470
-Lieferantennr:
+449 221 864470
+Lieferantennr::
 L-62627
 Anlieferadresse:
-99 Lieferstraße, 99445 Stadt
+99 Lieferstraße; 99445 Stadt
 Rechnungsanschrift:
-84
-Rechnungsstraße; 43617 Stadt
+84 Rechnungsstraße; 43617 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -43,7 +40,7 @@ Marketing Setup
 Projekt
 361.04
 1805.21
-Al Integration
+Integration
 15.09.2025
 Projekt
 2055.50
@@ -58,10 +55,11 @@ SEO Optimierung
 Stk
 183.51
 550.53
-Gesamtnettowert ohne MwSt.: 8710.85 €
+Gesamtnettowert ohne MwSt. : 8710.85 €
 Future Solutions AG
-Ring 50
-Tel: +49 221 205665
-Email: philipp fischer@example.com
-@YER)
-@a
+50 = Tel: +49 221 205665
+Email: philipp fischer@example com
+Gayer) 
+4a
+Menge
+Ring

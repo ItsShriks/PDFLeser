@@ -7,22 +7,23 @@ Isabel Müller
 Hauptstraße 18
 Müller AG
 10178 Berlin
-isabel.mueller@example.com
+isabel.mueller@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE783419916
-Zeichen Nr.
+Zeichen Nr::
 ZN-985
 Bearbeiter:
 Frau Schmidt
 Telefon:
-+49 221 460253
++49
+221 460253
 Telefax:
-+49 221 638310
-Lieferantennr:
+449 221 638310
+Lieferantennr::
 L-21711
 Anlieferadresse:
-53 Lieferstraße, 45053 Stadt
+53 Lieferstraße; 45053 Stadt
 Rechnungsanschrift:
 93 Rechnungsstraße; 37138 Stadt
 Lieferbedingung:
@@ -30,7 +31,6 @@ DDP
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -46,7 +46,13 @@ Projekt
 775.58
 775.58
 Gesamtnettowert ohne MwSt.: 1909.75 €
-Beta Consulting AG - Hauptstraße 18 - Tel: +49 221 460253
-Email: isabel mueller@example com
+Beta
+Consulting AG
+Hauptstraße 18 =
+Tel:_
+221 460253
+Email: isabel muellergexample com
+7
 1
-L
+Menge
++49 -

@@ -1,14 +1,14 @@
-Pahr:
-1.2328
+Psht:
+19.2328
 Next Tech GmbH
 Vanessa Richter
 Platz 33
 Richter AG
 80335 München
-vanessa.richter@example. com
-Umsatzsteuer-IdNr.
+vanessa richter@example. com
+Umsatzsteuer-IdNr :
 DE575226256
-Zeichen Nr_
+Zeichen Nr. :
 ZN-348
 Bearbeiter:
 Frau Schmidt
@@ -16,7 +16,7 @@ Telefon:
 +49 221 385935
 Telefax:
 +49 221 269900
-Lieferantennr.-
+Lieferantennr :
 L-98017
 Anlieferadresse:
 82 Lieferstraße, 70583 Stadt

@@ -9,45 +9,44 @@ Jonas Becker
 Bahnhofstraße 33
 Becker GmbH
 40210 Düsseldorf
-jonas.becker@example.com
+jonas becker@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzstcucr-IdNr :
 DE815108755
-Zcichen Nr::
+Zeichen Nr::
 ZN-790
-Bcarbeiter:
+Bearbeiter;
 Frau Schmidt
-Telefon:
-+49 221 972849
-Teletax:
-+49 221 686233
+Tclefon:
+449 221 972849
+Telefax:
+449 221 686233
 Lieferantennr:
 L-31674
-Anlicferadresse:
-75 Lieferstraße, 23851 Stadt
-Rechnungsanschrift:
-Rechnungsstraße; 55972 Stadt
+Anlieferadresse:
+75 Lieferstraße. 23851 Stadt
+Rechnungsanschrift;
+81 Rechnungsstraße, 55972 Stadt
 Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
-Liefertermin
+Lielertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
 App Entwicklung
-19.09.2025
+19,09,2025
 Projekt
 1555.53
-3111.06
+3111,06
 Logo Erstellung
 15.09.2025
 Stk
-680,44
+680.44
 1360.89
 Gesamtnettowert ohne MwSt.
 4471.95 €
-Vielen Dank für Ihre Bestellung
-Bitte bewahren Sic dicsc
-Rechnung sorgfältig auf.
+Viclen Dank fur Ihre Bestellung.
+Bitte bewahren Sie diese Rechnung sorgfhtig auf

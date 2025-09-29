@@ -1,16 +1,17 @@
 Deutsche
-P
+F
 Telekom
 Rechnung
 Bestellnummer: INV-1469
-Datum: 19.08.2025
+Datum: 19,08.2025
 Firma: Vision Solutions AG
 Adresse: Weg 24
-PLZ / Stadt: 53115 Bonn
+PLZ
+Stadt: 53115 Bonn
 Kunde: Johanna Koch
 Kontakt: Koch AG
-Email: johanna. koch@example.com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE753528697
+Email: johanna koch@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE753528697
 Zeichen Nr : ZN-696
 Bearbeiter: Herr Müller
 Telefon: +49 221 708274
@@ -21,7 +22,6 @@ Rechnungsanschrift: 66 Rechnungsstraße; 48882 Stadt
 Lieferbedingung: Frei Haus
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -38,5 +38,6 @@ Marketing Strategy
 Projekt
 831.40
 831.40
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 5212.31 €
+Pos

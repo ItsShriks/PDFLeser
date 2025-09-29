@@ -1,6 +1,6 @@
 Deutsche
 Rechnung
-2 "
+1"
 Bestellnummer: INV-1421
 Telekom
 Datum: 28.08.2025
@@ -14,7 +14,7 @@ anna@beispiel .de
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE723856975
-Zeichen Nr.=
+Zeichen Nr::
 ZN-530
 Bearbeiter:
 Herr Meier
@@ -22,14 +22,13 @@ Telefon:
 +49 221 963874
 Telefax:
 +49 221 858967
-Lieferantennr
+Lieferantennr: :
 L-16015
 Anlieferadresse:
 55 Lieferstraße, 84727 Stadt
 Rechnungsanschrift:
-29 Rechnungsstra
-44776 Stadt
-Lieferbedingung
+29 Rechnungsstraße, 44776 Stadt
+Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
@@ -49,10 +48,8 @@ Fotografie
 Stk
 426.91
 2134.55
-Gesamtnettowert ohne
-MwSt.: 4420.77 €
+Gesamtnettowert ohne MwSt.: 4420.77 €
 Prime Media GmbH
 Allee 21
 Tel: +49 221 963874
 Email: anna@beispiel.de
-Be,

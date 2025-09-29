@@ -1,4 +1,4 @@
-UNIVERSITÄT BONN
+UNIVERSITÄTBONN
 Rechnung
 Bestellnummer: INV-1275
 Datum: 31.08.2025
@@ -7,11 +7,11 @@ Lea Koch
 Hauptstraße 90
 Koch AG
 10115 Berlin
-lea.koch@example. com
+lea.koch@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE795983210
-Zeichen Nr:
+Zeichen Nr.-
 ZN-425
 Bearbeiter:
 Herr Meier
@@ -25,17 +25,17 @@ Anlieferadresse:
 11 Lieferstraße, 37650 Stadt
 Rechnungsanschrift:
 76 Rechnungsstraße, 57509 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Drone Inspection
 15.09.2025
-Projekt 693.05
+Projekt
+693.05
 2772.20
 Prototype Design
 23.09.2025
@@ -43,5 +43,5 @@ Projekt 647.83
 3239.14
 Gesamtnettowert ohne MwSt.
 6011.34 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

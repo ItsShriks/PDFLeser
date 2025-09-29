@@ -1,17 +1,15 @@
 Kunde:
-Falecöder;
-Koara Koch
-clara.koch@example com
+fallzcödee;
+'Koana Koch
+clara. koch@example com
 Prime Vision GmbH
 Allee 90
 60313 Frankfurt
 Bestellnummer:
-INBefhgu %atum:
-17.08.2025
+InBefhgu batum: 17.08.2025
 Umsatzsteuer-IdNr.
 DE749147450
-Zeichen
-Nr.
+Zeichen Nr
 ZN-111
 Bearbeiter
 Herr Müller
@@ -22,7 +20,8 @@ Telefax
 Lieferantennr.
 L-47566
 Anlieferadresse
-50 Lieferstraße, 60765 Stadt
+50 Lieferstraße
+60765 Stadt
 Rechnungsanschrift
 55 Rechnungsstraße, 28352 Stadt
 Lieferbedingung
@@ -45,7 +44,7 @@ Newsletter Setup
 Projekt
 279.08
 1116.31
-IT Support
+Support
 02.10.2025
 Monat
 107.42
@@ -57,7 +56,8 @@ Jahr
 51.63
 Gesamtnettowert ohne MwSt
 2533.07 €
-Prime Vision GmbH
+Prime Vision Gmbh
 Allee 90
-Tel: +49 221 742310
-Email: clara.koch@example. com
+Tel:
+449 221 742310
+Email: clara.koch@example com

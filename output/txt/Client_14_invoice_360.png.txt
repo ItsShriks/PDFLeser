@@ -3,14 +3,15 @@ Bestellnummer: INV-1360
 Datum: 25.08.2025
 Prime Solutions GmbH
 Laura Müller
-Allee 99
+Allee
+99
 Müller AG
 10178 Berlin
 laura.mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE186587946
-Zeichen Nr:
+Zeichen Nr::
 ZN-516
 Bearbeiter:
 Frau Schmidt
@@ -24,7 +25,7 @@ Anlieferadresse:
 46 Lieferstraße, 67162 Stadt
 Rechnungsanschrift:
 21 Rechnungsstraße, 42722 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Material
 Preis in
@@ -40,7 +41,7 @@ Drone Inspection
 Projekt
 1311.92
 2623.84
-Hosting (3
+Hosting
 23.09.2025
 Pauschal
 57.51
@@ -59,5 +60,6 @@ Projekt
 Gesamtnettowert ohne MwSt.
 7855.82 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
-Ase
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+BURGER
+KNG

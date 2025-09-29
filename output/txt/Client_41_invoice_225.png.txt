@@ -1,18 +1,16 @@
 Rechnung
 un
-ner:tv-Iz2ssche universität
-Dati
-m: 15.08
-4508 2025and
+ner;itäy-Iz25sche universität
+Dati m: 15.08 2025
+dortmzund
 Beta Tech Solutions AG
 Katharina Koch
 Hauptstraße 90
 Koch AG
 10115 Berlin
-katharina.koch@example.com
-Umsatzsteuer-IdNr.
-DE164575764
-Zeichen Nr : ZN-515
+katharina koch@example.com
+Umsatzsteuer-IdNr:: DE164575764
+Zeichen Nr.: ZN-515
 Bearbeiter: Herr Meier
 Telefon: +49 221 907581
 Telefax: +49 221 558369
@@ -21,13 +19,13 @@ Anlieferadresse: 58 Lieferstraße; 14698 Stadt
 Rechnungsanschrift: 86 Rechnungsstraße; 46624
 Stadt
 Lieferbedingung: Frei Haus
-Domain
-Jahr) 20.09.2025 1 Jahr 13.26 13.26
+Domain (1 Jahr) 20.09.2025
+Jahr 13.26 13.26
 2 Video Production 24.09.2025
-Projekt 502.11 502.11 - 3
+Projekt 502.11 502.11
 Content Management 28.09.2025
 Monat 563.48 563.48
 Gesamtnettowert ohne MwSt.: 1078.85 €
 Beta Tech Solutions AG
-Hauptstraße 90 _ Tel: +49 221 907581
-Email: katharina koch@example. com
+Hauptstraße 90 = Tel: +49 221 907581
+Email: katharina koch@example com

@@ -1,14 +1,16 @@
 Rechnung
 Bestellnummer: INV-1055
-Datum: 24.08.2025
+Datum: 24,08.2025
 Firma: Delta Media UG
-Adresse: Ring 45
+Adresse:
+45
 PLZ / Stadt: 80331 München
-Kunde: Isabel Müller
+Kunde: Isabel
+Müller
 Kontakt: Müller AG
 Email: isabel mueller@example com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE521559142
-Zeichen Nr: ZN-525
+Zeichen Nr:: ZN-525
 Bearbeiter: Herr Müller
 Telefon: +49 221 485848
 Telefax: +49 221 407240
@@ -42,5 +44,6 @@ Monat
 536.96
 Gesamtnettowert ohne MwSt.
 6037.54 €
-GreR)
-<ais
+Gaer)
+0a)
+Ring

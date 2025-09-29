@@ -1,16 +1,16 @@
-R
-Ounueg _
-nmer: INV-1393
-sJtum: 21.08.2025
+(9
+{nung
+Inmer: INV-1393
+tum: 21.08.2025
 Tech Solutions AG
 Tobias Schmidt
 Technikweg
 Schmidt GmbH
 54321 Berlin
-tobias.schmidt@example. com
-Umsatzsteuer-IdNr .
+tobias schmidt@example. com
+Umsatzsteuer-IdNr :
 DE810913873
-Zeichen Nr_
+Zeichen Nr. :
 ZN-548
 Bearbeiter:
 Herr Müller
@@ -18,10 +18,10 @@ Telefon:
 +49 221 800688
 Telefax:
 +49 221 232141
-Lieferantennr.-
+Lieferantennr :
 L-25970
 Anlieferadresse:
-99 Lieferstraße, 39682 Stadt
+99 Lieferstraße; 39682 Stadt
 Rechnungsanschrift:
 51 Rechnungsstraße, 94559 Stadt
 Lieferbedingung:
@@ -52,5 +52,6 @@ Gesamtnettowert ohne MwSt.: 2541.96 €
 Tech Solutions AG
 Technikweg
 Tel: +49 221 800688
-Email: tobias schmidt@example.com
-<un8y)
+Email: tobias schmidt@example com
+(YER
+4a

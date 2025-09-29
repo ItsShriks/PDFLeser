@@ -6,7 +6,7 @@ Future Solutions AG
 Ring 50
 44143 Dortmund
 Bestellnummer:
-IRegBy Batum:
+IRvqhBynBatum:
 19.08.2025
 Umsatzsteuer-IdNr.
 DE316683576
@@ -23,13 +23,13 @@ L-20680
 Anlieferadresse
 97 Lieferstraße; 93515 Stadt
 Rechnungsanschrift
-91 Rechnungsstraße, 52187 Stadt
+91 Rechnungsstraße
+52187 Stadt
 Lieferbedingung
 DDP
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -47,9 +47,9 @@ Projekt
 Gesamtnettowert ohne MwSt.
 1482.67 €
 Future Solutions AG
-50
 Tel: +49 221 557288
-Email: fabian bauer@example com
+Email; fabian bauer@example com
 Grer)
-@4
+0a
+Menge
 Ring

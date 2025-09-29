@@ -3,25 +3,26 @@ INV-1227
 atum: 19.08.2025
 Tech Media UG
 Jonas Becker
-Weg 3
+Weg
 Becker GmbH
 50678 Köln
-jonas becker2@example.com
-Umsatzsteuer-IdNr.
-DE368579518
-Zeichen Nr : ZN-279
+jonas.becker2@example.com
+Umsatzsteuer-IdNr:: DE368579518
+Zeichen Nr.: ZN-279
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 181762
 Telefax: +49 221 839706
-Lieferantennr : L-64989
+Lieferantennr.
+L-64989
 Anlieferadresse: 11 Lieferstraße; 24457 Stadt
-Rechnungsanschrift: 73 Rechnungsstraße, 38857
+Rechnungsanschrift: 73 Rechnungsstraße; 38857
 Stadt
 Lieferbedingung: EXW
 Content Erstellung 26.09.2025 3 Stk 158.66 475.97
 2 App Entwicklung 21.09.2025 5 Projekt 715.55 3577.73
 Gesamtnettowert ohne MwSt.: 4053.70 €
 Tech Media UG
-Weg 3 _ Tel: +49 221 181762 _
-Email: jonas.becker2@example.com
-'~~Tommerf
+Weg
+Tel: +49 221 181762
+Email: jonas becker2@example com
+'"tammer;

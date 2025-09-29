@@ -1,12 +1,12 @@
 Kunde:
 Sophie Schneider
 Schneider AG
-sophie schneider@example com
+sophie schneider@example.com
 Future Vision AG
 Ring 22
 44135 Dortmund
 Bestellnummer:
-INBefbgun%atum: 12.09.2025
+INBefbgyn%atum: 12.09.2025
 Umsatzsteuer-IdNr.
 DE170703044
 Zeichen Nr.
@@ -17,10 +17,11 @@ Telefon
 +49 221 461242
 Telefax
 +49 221 926579
-Lieferantennr
+Lieferantennr.
 L-16941
 Anlieferadresse
-85 Lieferstraße; 56767 Stadt
+85 Lieferstraße
+56767 Stadt
 Rechnungsanschrift
 Rechnungsstraße; 25037 Stadt
 Lieferbedingung
@@ -48,9 +49,10 @@ Domain (1 Jahr)
 Jahr
 10.34
 31.02
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 1572.51 €
 Future Vision AG
-Ring 22 = Tel: +49 221 461242
-Email: sophie.schneider@example.com
-(GuRs 
+Ring 22
+Tel; +49 221 461242
+Email: sophie schneider@example com
+(uRSe

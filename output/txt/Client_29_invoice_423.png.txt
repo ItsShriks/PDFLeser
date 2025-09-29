@@ -1,20 +1,20 @@
 Deutsche
 Rechnung
-2 "
+1"
 Bestellnummer: INV-1423
 Telekom
 Datum: 24.08.2025
 Rechnung
 Tech Media UG
 Paul Wagner
-Weg
+Weg 3
 Wagner GmbH
 50678 Köln
-paul.wagner@example.com
+paul.wagner@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE733217825
-Zeichen Nr.=
+Zeichen Nr::
 ZN-390
 Bearbeiter:
 Herr Müller
@@ -22,14 +22,14 @@ Telefon:
 +49 221 299084
 Telefax:
 +49 221 609646
-Lieferantennr
+Lieferantennr: :
 L-27015
 Anlieferadresse:
-84 Lieferstraße, 78860 Stadt
+84
+Lieferstraße, 78860 Stadt
 Rechnungsanschrift:
-96 Rechnungsstra
-35535 Stadt
-Lieferbedingung
+96 Rechnungsstraße, 35535 Stadt
+Lieferbedingung:
 Frei Haus
 Pos
 Material Bezeichnung
@@ -61,7 +61,6 @@ Monat
 2698.60
 Gesamtnettowert ohne MwSt.: 5171.44 €
 Tech Media UG
+Weg 3
 Tel: +49 221 299084
 Email: paul.wagner@example com
-Be,
-Weg

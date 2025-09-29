@@ -5,25 +5,27 @@ Rechnung
 Bestellnummer: INV-1210
 Datum: 22.08.2025
 Firma: Smart Solutions GmbH
-Adresse: Allce 15
+Adresse: Allee 15
 PLZ
 Stadt: 50670 Köln
 Kunde: Anna Beispiel
 Kontakt: Beispiel GmbH
 Email: anna@beispiel.de
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr: ): DE400327862
-Zeichen Nr:: ZN-993
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE400327862
+Zeichen Nr:: 7N-993
 Bearbeiter: Herr Müller
-Telefon: +49 221 724735
+Telefon: +49 221
+724735
 Telefax: +49 221 761544
-Lieferantennr: L-22047
-Anlieferadresse: 23 Lieferstraße; 32821 Stadt
+Lieferantennr: [-22047
+Anlieferadresse: 23 Lieferstraße. 32821 Stadt
 Rechnungsanschrift:
 Rechnungsstraße, 47705 Stadt
 Lieferbedingung: EXW
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
@@ -31,15 +33,14 @@ PE
 Photography Session
 17.09.2025
 Stk
-455.13
+455,13
 1365.39
 UX Design
 03.10.2025
 Projekt
 730.26
 1460.52
-Brand
-Design
+Brand Design
 26.09.2025
 Projekt
 921.73
@@ -47,8 +48,7 @@ Projekt
 Email Campaign
 26.09.2025
 Projekt
-226.07
+226,07
 452.14
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt .
 6043.23 €
-Menge

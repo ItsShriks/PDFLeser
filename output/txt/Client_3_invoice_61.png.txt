@@ -10,19 +10,19 @@ PLZ
 Stadt: 44141 Dortmund
 Kunde: Simon Schmidt
 Kontakt: Schmidt GmbH
-Email: simon.schmidt@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE556691336
+Email: simon schmidt@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE556691336
 Zeichen Nr : ZN-979
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 287318
 Telefax: +49 221 980239
 Lieferantennr: L-17609
-Anlieferadresse: 49 Lieferstraße, 89608 Stadt
-Rechnungsanschrift: 64 Rechnungsstraße, 32617 Stadt
+Anlieferadresse: 49 Lieferstraße
+89608 Stadt
+Rechnungsanschrift: 64 Rechnungsstraße; 32617 Stadt
 Lieferbedingung: DDP
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -49,5 +49,6 @@ Drone Inspection
 Projekt
 844.11
 2532.34
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 7167.33 €
+Pos

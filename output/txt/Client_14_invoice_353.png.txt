@@ -6,11 +6,11 @@ Vanessa Richter
 Allee 8
 Richter AG
 60318 Frankfurt
-vanessa .richter@example com
+vanessa.richter@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE364694162
-Zeichen Nr:
+Zeichen Nr::
 ZN-189
 Bearbeiter:
 Herr Müller
@@ -24,7 +24,7 @@ Anlieferadresse:
 91 Lieferstraße, 54361 Stadt
 Rechnungsanschrift:
 21 Rechnungsstraße, 17969 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Material
 Preis
@@ -54,5 +54,6 @@ Projekt
 Gesamtnettowert ohne MwSt.
 8188.64 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
-Ase
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+BURGER
+KNG

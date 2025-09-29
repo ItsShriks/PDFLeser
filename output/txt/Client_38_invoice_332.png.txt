@@ -1,14 +1,14 @@
-P~hon9
-19.2023
+P~hn9
+1-.2322
 Beta Solutions AG
 Lena Schneider
 Bahnhofstraße 23
 Schneider AG
 20095 Hamburg
-lena.schneider@example com
+lena.schneider@example.com
 Umsatzsteuer-IdNr :
 DE651428215
-Zeichen Nr.:
+Zeichen Nr :
 ZN-270
 Bearbeiter:
 Herr Meier
@@ -16,16 +16,17 @@ Telefon:
 +49 221 401725
 Telefax:
 +49 221 594084
-Lieferantennr.:
+Lieferantennr :
 L-75146
 Anlieferadresse:
 23 Lieferstraße, 14701 Stadt
 Rechnungsanschrift:
 76 Rechnungsstraße, 82064 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -36,7 +37,8 @@ Drone Mapping
 Projekt
 1163.67
 5818.37
-Hosting (3 Monate)
+Hosting
+Monate)
 01.10.2025
 Pauschal
 57.40
@@ -45,5 +47,5 @@ Gesamtnettowert ohne MwSt.: 6105.37 €
 Beta Solutions AG
 Bahnhofstraße 23
 Tel: +49 221 401725
-Email
-lena schneider@example. com
+Email: lena.schneider@example. com
+Frei

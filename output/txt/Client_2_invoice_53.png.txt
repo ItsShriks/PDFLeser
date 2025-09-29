@@ -3,17 +3,19 @@ Rechnung
 Bestellnummer: INV-1053
 Datum: 03.09.2025
 Firma: Future Solutions AG
-Adresse: Ring 50
+Adresse:
+50
 PLZ / Stadt: 44143 Dortmund
 Kunde: Oliver Bauer
 Kontakt: Bauer GmbH
-Email: oliver bauer@example. com
+Email: oliver bauer@example com
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:): DE260972337
-Zeichen Nr: ZN-487
+Zeichen Nr:: ZN-487
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 290457
 Telefax: +49 221 955474
-Lieferantennr: L-85890
+Lieferantennr:
+85890
 Anlieferadresse: 39 Lieferstraße; 71629 Stadt
 Rechnungsanschrift: 85 Rechnungsstraße; 65249 Stadt
 Lieferbedingung: DDP
@@ -38,3 +40,4 @@ Stunde
 125.01
 Gesamtnettowert ohne MwSt.
 592.28 €
+Ring

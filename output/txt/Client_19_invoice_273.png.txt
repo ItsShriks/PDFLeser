@@ -1,4 +1,4 @@
-KOLN
+{
 Rechnung
 Bestellnummer: INV-1273
 Datum: 12.09.2025
@@ -7,11 +7,11 @@ Leonie Müller
 Ring 22
 Müller AG
 44135 Dortmund
-leonie.mueller@example. com
+leonie.mueller@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE937266984
-Zeichen Nr:
+Zeichen Nr.:
 ZN-753
 Bearbeiter:
 Herr Müller
@@ -25,12 +25,11 @@ Anlieferadresse:
 35 Lieferstraße, 17389 Stadt
 Rechnungsanschrift:
 11 Rechnungsstraße, 86826 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Hosting (3 Monate)
@@ -45,5 +44,6 @@ Projekt
 1024.44
 Gesamtnettowert ohne MwSt.
 1190.36 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
+KKÖLN

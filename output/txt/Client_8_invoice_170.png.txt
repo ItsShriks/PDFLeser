@@ -10,7 +10,7 @@ clara koch@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE662426589
-Zeichen Nr:
+Zeichen Nr::
 ZN-539
 Bearbeiter:
 Herr Meier
@@ -21,11 +21,11 @@ Telefax:
 Lieferantennr:
 L-68528
 Anlieferadresse:
-31 Lieferstraße, 31368 Stadt
+31 Lieferstraße; 31368 Stadt
 Rechnungsanschrift:
 70 Rechnungsstraße, 60399 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Material
 Preis in
 Pos
@@ -57,4 +57,5 @@ Projekt
 2130.81
 Gesamtnettowert ohne MwSt.
 9836.89 €
-(uRs8
+(ufs 
+Frei

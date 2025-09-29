@@ -9,9 +9,9 @@ Richter AG
 60311 Frankfurt
 franziska richter@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE638431321
-Zeichen Nr.
+Zeichen Nr::
 ZN-793
 Bearbeiter:
 Herr Müller
@@ -58,4 +58,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 16697.67 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

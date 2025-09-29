@@ -9,11 +9,11 @@ Carina Weber
 Platz 27
 Weber AG
 70176 Stuttgart
-carina.weber@example com
+carina.weber@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE458282034
-Zeichen Nr:
+Zeichen Nr.:
 ZN-948
 Bearbeiter:
 Herr Müller
@@ -24,15 +24,15 @@ Telefax:
 Lieferantennr:
 L-40739
 Anlieferadresse:
-94 Lieferstraße, 74162 Stadt
+94
+Lieferstraße, 74162 Stadt
 Rechnungsanschrift:
-60 Rechnungsstraße, 92735 Stadt
-Lieferbedingung
+0 Rechnungsstraße, 92735 Stadt
+Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 AI Integration
@@ -46,5 +46,5 @@ Stk
 745.51
 Gesamtnettowert ohne MwSt.
 1309.07 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

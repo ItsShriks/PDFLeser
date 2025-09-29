@@ -1,18 +1,18 @@
 Rech
-u
+un
 Besti
-ner
+nen
 tum:
-'jjufxptec
+"jaffezodez
 Tech Nova UG
 Oliver Bauer
 Weg 8
 Bauer GmbH
 20099 Hamburg
-oliver bauer@example.com
-Umsatzsteuer-IdNr .:
+oliver.bauer@example. com
+Umsatzsteuer-IdNr.:
 DE120470112
-Zeichen Nr
+Zeichen Nr.:
 ZN-871
 Bearbeiter:
 Herr Müller
@@ -20,7 +20,7 @@ Telefon:
 +49 221 269759
 Telefax:
 +49 221 113816
-Lieferantennr.
+Lieferantennr :
 L-39223
 Anlieferadresse:
 35 Lieferstraße, 70778 Stadt
@@ -35,7 +35,7 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-AI Integration
+Integration
 04.10.2025
 Projekt
 1673.66
@@ -43,7 +43,7 @@ Projekt
 Newsletter Setup
 15.09.2025
 Projekt
-111.01
+1l1.01
 555.06
 Server Einrichtung
 04.10.2025
@@ -52,7 +52,6 @@ Projekt
 2526.89
 Gesamtnettowert ohne MwSt.: 9776.60 €
 Tech Nova UG
-Weg 8
+Weg
 Tel: +49 221 269759
-Email: oliver.bauer@example
-com
+Email: oliver bauer@example com

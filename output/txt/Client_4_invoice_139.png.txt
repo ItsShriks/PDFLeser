@@ -5,20 +5,22 @@ Rechnung
 Bestellnummer: INV-1139
 Datum: 09.09.2025
 Firma: Vision Solutions AG
-Adresse: Weg 24
+Adresse:
+24
 PLZ
 Stadt: 53115 Bonn
 Kunde: Sina Müller
 Kontakt: Müller AG
-Email: sina.mueller@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE710213686
-Zeichen Nr .: ZN-258
+Email: sina.mueller@example. com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE710213686
+Zeichen Nr : ZN-258
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 344730
 Telefax: +49 221 750765
 Lieferantennr: L-68074
 Anlieferadresse: 50 Lieferstraße, 81528 Stadt
-Rechnungsanschrift: 15 Rechnungsstraße, 74502 Stadt
+Rechnungsanschrift: 15 Rechnungsstra
+74502 Stadt
 Lieferbedingung: DDP
 Material
 Preis
@@ -52,5 +54,7 @@ Server Setup
 Projekt
 1126.79
 5633.93
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 9861.31 €
+Weg
+Be,

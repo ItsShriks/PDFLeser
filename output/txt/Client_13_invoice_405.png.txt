@@ -9,11 +9,11 @@ Eva Müller
 Allee 8
 Müller AG
 60318 Frankfurt
-eva.mueller@example com
+eva.mueller@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE531813266
-Zeichen Nr.
+Zeichen Nr::
 ZN-318
 Bearbeiter:
 Herr Müller
@@ -50,4 +50,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 3321.41 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

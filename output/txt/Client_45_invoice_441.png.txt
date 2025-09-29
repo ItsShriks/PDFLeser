@@ -1,9 +1,9 @@
 Rechnung
-mr
-er: Iev-h4hi ische universität
+mn
+er:Ie1ani ische universität
 atu
-n:
 07092o25und
+109
 Tech Media UG
 Paul Wagner
 Weg
@@ -12,20 +12,22 @@ Wagner GmbH
 paul.wagner@example.com
 Umsatzsteuer-IdNr:: DE783654371
 Zeichen Nr:: ZN-756
-Bearbeiter: Herr Müller
+Bcarbeiter: Herr Müller
 Telefon: +49 221 734893
 Telefax: +49 221 517056
-Lieferantennr: : L-53370
+Lieferantennr:: L-53370
 Anlieferadresse: 91 Lieferstraße, 50400 Stadt
 Rechnungsanschrift: 99 Rechnungsstraße; 31643 Stadt
 Lieferbedingung: Frei Haus
-IT
-Wartung 23.09.2025 3 Monat 321.44 964.33 - 2 Drohnenaufnahmen 30.09.2025 3 Stunde 394.59 1183.76 -
-3 Drone
+IT Wartung 23.09.2025
+Monat 321.44 964.33
+2 Drohnenaufnahmen 30.09.2025
+Stunde 394.59 1183.76 -
+Drone
 Inspection 26.09.2025 2 Projekt 1816.83 3633.65
 Webseitengestaltung 21.09.2025 2 Stk 300.68 601.36
 Gesamtnettowert ohne MwSt.: 6383.10 €
 Tech Media UG
-Tel: +49 221 734893
-Email: paul,wagner@example.com
+Tel; +49 221 734893
+Email: paulwagner@example com
 Weg

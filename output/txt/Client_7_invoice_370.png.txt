@@ -1,13 +1,14 @@
 Rechnung
-Falcöder
+falecöder
 Bestellnummer: INV-1370
 Datum: 13.09.2025
-Beta Consulting AG
+Beta
+Consulting AG
 Julia Schneider
 Hauptstraße 18
 Schneider AG
 10178 Berlin
-julia.schneider@example com
+julia schneider@example. com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE619780267
@@ -22,7 +23,7 @@ Telefax:
 Lieferantennr:
 L-79532
 Anlieferadresse:
-20 Lieferstraße, 87897 Stadt
+20 Lieferstraße; 87897 Stadt
 Rechnungsanschrift:
 59 Rechnungsstraße; 36861 Stadt
 Lieferbedingung:
@@ -36,12 +37,11 @@ ME
 Gesamtpreis
 PE
 Bezeichnung
-Hosting
-3 Monate)
+Hosting (3 Monate)
 22.09.2025
 Pauschal
 62.86
-251.44
+251,44
 IT Support
 24.09.2025
 Monat

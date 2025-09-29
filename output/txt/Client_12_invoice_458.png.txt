@@ -10,10 +10,10 @@ benjamin bauer@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE896879366
-Zeichen Nr:
+Zeichen Nr::
 ZN-232
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 589053
 Telefax:
@@ -21,7 +21,8 @@ Telefax:
 Lieferantennr:
 L-92780
 Anlieferadresse:
-5 Lieferstraße; 18333 Stadt
+5 Lieferstraße
+8333 Stadt
 Rechnungsanschrift:
 50 Rechnungsstraße; 54033 Stadt
 Lieferbedingung:
@@ -44,7 +45,7 @@ Print Design
 Stk
 300.85
 902.56
-IT Wartung
+Wartung
 25.09.2025
 Monat
 280.88
@@ -54,11 +55,9 @@ Social Ads Management
 Monat
 330.39
 330.39
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 7110.19 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-GAER) 
-@as
-Frau
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;
+(rer)
+@a

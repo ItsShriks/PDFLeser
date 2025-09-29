@@ -1,16 +1,17 @@
 Rechnung
 Bestellnummer: INV-1167
-Datum: 29.08.2025
+Datum:
+29.08.2025
 Next Solutions OHG
 Jonas Becker
 Gasse 11
 Becker GmbH
 60311 Frankfurt
-jonas becker@example.com
+jonas becker@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
-DE807179626
-Zeichen Nr:
+DE8O7179626
+Zeichen Nr::
 ZN-876
 Bearbeiter:
 Herr Meier
@@ -25,7 +26,7 @@ Anlieferadresse:
 Rechnungsanschrift:
 40 Rechnungsstraße, 18604 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Material
 Preis in
 Pos
@@ -45,7 +46,8 @@ UX Design
 Projekt
 341.84
 1025.51
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 2543.83 €
-GEr)
-<gis
+65er)
+4a
+Frei

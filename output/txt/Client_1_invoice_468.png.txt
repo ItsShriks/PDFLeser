@@ -3,25 +3,26 @@ technische universität
 dortmund
 Rechnung
 Bestellnummer: INV-1468
-Datum: 04.09.2025
+Datum: 04,09.2025
 Firma: Creative Tech GmbH
 Adresse: Bahnhofstraße 12
-PLZ / Stadt: 53120 Bonn
+PLZ
+Stadt: 53120 Bonn
 Kunde: Laura Müller
 Kontakt: Müller AG
-Email: laura.mueller@example.com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE539938465
-Zeichen Nr : ZN-877
+Email: laura muellerc
+example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr .): DE539938465
+Zeichen Nr.: ZN-877
 Bearbeiter: Herr Meier
 Telefon: +49 221 919668
 Telefax: +49 221 924494
 Lieferantennr: L-17004
-Anlieferadresse: 92 Lieferstraße, 88371 Stadt
+Anlieferadresse: 92 Lieferstraße; 88371 Stadt
 Rechnungsanschrift: 28 Rechnungsstraße; 62242 Stadt
 Lieferbedingung: DDP
 Material
 Preis in
-Pos
 Liefertermin
 Menge
 ME
@@ -38,5 +39,6 @@ Prototype Design
 Projekt
 840.53
 840.53
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 1624.77 €
+Pos

@@ -1,17 +1,18 @@
 Rechnung
 Bestellnummer: INV-1358
-Datum: 01.09.2025
 UNIVERSITÄT BONN
+Datum: 01.09.2025
 Prime Solutions GmbH
 Miriam Richter
-Allee 99
+Allee
+99
 Richter AG
 10178 Berlin
-miriam richter@example. com
+miriam .richter@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE281368174
-Zeichen Nr:
+Zeichen Nr::
 ZN-924
 Bearbeiter:
 Herr Müller
@@ -25,7 +26,7 @@ Anlieferadresse:
 84 Lieferstraße, 85712 Stadt
 Rechnungsanschrift:
 5 Rechnungsstraße, 44139 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Material
 Preis in
@@ -54,4 +55,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 6843.93 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

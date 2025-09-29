@@ -6,10 +6,10 @@ Bestellnummer: INV-1128
 Datum: 05.09.2025
 Creative Tech GmbH
 Philipp Fischer
-Bahnhofstraße 9
+Bahnhofstraße
 Fischer GmbH
 04109 Leipzig
-philipp.fischer@example. com
+philipp fischer@example. com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE138029251
@@ -24,7 +24,8 @@ Telefax:
 Lieferantennr:
 L-27495
 Anlieferadresse:
-91 Lieferstraße; 48440 Stadt
+91 Lieferstraße_
+48440 Stadt
 Rechnungsanschrift:
 75 Rechnungsstraße; 21982 Stadt
 Lieferbedingung:
@@ -54,5 +55,4 @@ Monat
 Gesamtnettowert ohne MwSt.
 4839.95 €
 Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese
-Rechnung sorgfältig auf.
+Bitte bewahren Sie diese Rechnung sorgfaltig auf:

@@ -2,22 +2,23 @@ tu
 technische universität
 dortmund
 Rechnung
-Bestellnummer: INV-1327 | Datum: 01.09.2025
+Bestellnummer: INV-1327
+Datum: 01.09.2025
 Prime Vision GmbH
 Claudia Schneider
 Allee 90
 Schneider AG
 60313 Frankfurt
-claudia schneider@example.com
+claudia schneider@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE458801497
-Zeichen Nr.
+Zeichen Nr::
 ZN-757
 Bearbeiter:
 Frau Schmidt
 Telefon:
-449 221 388430
++49 221 388430
 Telefax:
 +49 221 485530
 Lieferantennr:
@@ -25,7 +26,7 @@ L-17222
 Anlieferadresse:
 14 Lieferstraße, 98057 Stadt
 Rechnungsanschrift:
-28 Rechnungsstraße, 35701 Stadt
+28 Rechnungsstraße; 35701 Stadt
 Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
@@ -56,5 +57,5 @@ Jahr
 76.53
 Gesamtnettowert ohne MwSt.
 4336.99 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese Rechnung sorgfältig auf
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfaltig auf

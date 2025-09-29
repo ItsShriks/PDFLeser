@@ -1,9 +1,9 @@
 Rechnung
-technische universität
 Bestellnummer:
-tu
+tU tchmisnae universität
+INV-1174
 dortmund
-Dvum74
+Datum:
 29.08.2025
 Prime Vision GmbH
 Tim Fischer
@@ -12,9 +12,10 @@ Fischer GmbH
 60313 Frankfurt
 tim fischer@example com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE251837547
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-397
 Bearbeiter:
 Herr Müller
@@ -25,11 +26,10 @@ Telefax:
 Lieferantennr:
 L-28431
 Anlieferadresse:
-66 Lieferstra
-55124 Stadt
+66 Lieferstraße, 55124 Stadt
 Rechnungsanschrift:
 86 Rechnungsstraße, 33182 Stadt
-Lieferbedingung
+Lieferbedingung:
 EXW
 Material
 Preis
@@ -52,6 +52,5 @@ UX Research
 Projekt
 804.94
 804.94
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 2629.47 €
-Be,

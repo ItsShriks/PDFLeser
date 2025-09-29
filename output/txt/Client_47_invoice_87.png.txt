@@ -1,12 +1,13 @@
 Bestellnummer: INV-1087
-Rechnung
+RechnungF
 Datum: 23.08.2025
 Tech Media UG
 Vanessa Richter
 Weg 3
 Richter AG
 50678 Köln
-vanessa.richter@example com
+vanessa !
+richter@example.com
 Umsatzsteuer-IdNr::
 DE231778671
 Zeichen Nr::
@@ -14,7 +15,8 @@ ZN-922
 Bearbeiter:
 Herr Müller
 Telefon:
-+49 221 363245
++49
+221 363245
 Telefax:
 +49 221 253023
 Lieferantennr::
@@ -25,7 +27,6 @@ Rechnungsanschrift:
 65 Rechnungsstraße; 85822 Stadt
 Lieferbedingung:
 EXW
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -38,7 +39,8 @@ Projekt
 483.42
 1933.68
 Print Design
-01.10.2025
+01 .
+10.2025
 Stk
 269.28
 1077.12
@@ -48,7 +50,8 @@ Projekt
 576.04
 2304.17
 Gesamtnettowert ohne MwSt.: 5314.97 €
-Tech Media UG - Weg 3 _ Tel: +49 221 363245
+Tech Media UG
+Weg 3 = Tel: +49 221 363245
 Email: vanessa richter@example com
-"
-AIG
+Ie
+Pos

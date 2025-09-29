@@ -22,18 +22,20 @@ Telefax:
 Lieferantennr:
 L-29769
 Anlieferadresse:
-41 Lieferstraße; 42707 Stadt
+41 Lieferstraße_
+42707 Stadt
 Rechnungsanschrift:
 75 Rechnungsstraße; 36752 Stadt
 Lieferbedingung:
 EXW
-Pos   Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME
 Preis in €
 GesamtpreisPE
-Wartung
+11 Wartung
 26.09.2025
 Monat
 165.75
@@ -51,5 +53,4 @@ Stk
 Gesamtnettowert ohne MwSt.
 3320.68 €
 Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese
-Rechnung sorgfältig auf.
+Bitte bewahren Sie diese Rechnung sorgfaltig auf:

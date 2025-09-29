@@ -1,4 +1,4 @@
-Falzpdec
+falecöder
 Rechnung
 Bestellnummer: INV-1063
 Datum: 18.08.2025
@@ -9,14 +9,15 @@ Stadt: 50676 Köln
 Kunde: Sebastian Wagner
 Kontakt: Wagner GmbH
 Email: sebastian.wagner@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE461809457
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE461809457
 Zeichen Nr : ZN-757
 Bearbeiter: Herr Meier
 Telefon: +49 221 251289
 Telefax: +49 221 904415
 Lieferantennr: L-66553
-Anlieferadresse: 91 Lieferstraße, 52794 Stadt
-Rechnungsanschrift: 40 Rechnungsstraße, 72082 Stadt
+Anlieferadresse: 91 Lieferstraße
+52794 Stadt
+Rechnungsanschrift: 40 Rechnungsstraße; 72082 Stadt
 Lieferbedingung: DDP
 Material
 Preis in

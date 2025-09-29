@@ -1,32 +1,33 @@
 Rechnung
 Bestellnummer: INV-1102
+KOLN
 Datum: 21.08.2025
 Rechnung
 Future Vision AG
 Katharina Koch
-22
 Koch AG
 44135 Dortmund
-katharina.koch@example.com
+katharina koch@example com
 Rechnungsdetails
-Umsatzstcuer-IdNr :
+Umsatzsteuer-IdNr :
 DE970966946
-Zeichen
+Zeichen Nr::
 ZN-415
 Bearbeiter:
 Frau Schmidt
-Tclefon:
-449 221 436079
+Telefon:
+449 22/ 436079
 Telefax:
 +49 221 954799
-Lieferantennr.
+Lieferantennr :
 L-39374
-Anlicferadresse:
+Anlieferadresse:
 39 Lieferstraße, 58044 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 83020 Stadt
+Rcchnungsstraße.
+83020 Stadt
 Lieferbedingung:
-Frei Haus
+Frci Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -40,18 +41,15 @@ Print Design
 Stk
 122.74
 613.70
-Domain
-Jahr)
+Domain (1 Jahr)
 04.10.2025
 Jahr
 7.27
-21.80
-Gesamtnettowert ohne MwSt.: 635.50 €
-Future Vision AG
-Ring 22
-Tel: +49 221 436079
+21,80
+esamtnettowert ohne MwSt.: 635.50 €
+Fulure Vision AG
+Tel; +49 221 436079
 Email: katharina koch@example com
-Ic
-KÖLN
-Ring 3
-Nr:
+LRO
+Ring
+Ring

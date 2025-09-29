@@ -1,5 +1,6 @@
 Bestellnummer: INV-1496
-Rechnung
+<6
+Rechnung"
 Datum: 23.08.2025
 Next Media GmbH
 Daniel Wagner
@@ -7,9 +8,9 @@ Platz 12
 Wagner GmbH
 44137 Dortmund
 daniel.wagner@example.com
-Umsatzsteuer-IdNr.:
+Umsatzsteuer-IdNr.=
 DE741300571
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-456
 Bearbeiter:
 Herr Meier
@@ -17,7 +18,7 @@ Telefon:
 +49 221 440028
 Telefax:
 +49 221 780580
-Lieferantennr.=
+Lieferantennr.:
 L-38956
 Anlieferadresse:
 51 Lieferstraße, 80249 Stadt
@@ -28,11 +29,11 @@ EXW
 Material
 Preis in
 Pos
+Bezeichnung
 Liefertermin
 Menge
 ME
 Gesamtpreis
-Bezeichnung
 Print Design
 29.09.2025
 Stk
@@ -43,7 +44,8 @@ Prototype Testing
 Projekt
 753.13
 3765.66
-Product Photography
+Product
+Photography
 24.09.2025
 Stk
 430.23
@@ -53,10 +55,11 @@ Fotografie
 Stk
 558.62
 1675.87
-Gesamtnettowert ohne MwSt. : 7093.61 €
-Next Media GmbH
+Gesamtnettowert ohne MwSt.: 7093.61 €
+Next Media
+GmbH
 Platz 12
 Tel: +49 221 440028
-Email: daniel.wagner@example.com
-GYER) 
-<cu 
+Email: daniel.wagner@example. com
+(rer)
+wcugs

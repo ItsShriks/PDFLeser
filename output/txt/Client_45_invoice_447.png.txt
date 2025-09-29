@@ -1,4 +1,4 @@
-Rooknung
+Bavknung
 mer: INV-1447
 m: 20.08.2025
 Smart Vision GmbH
@@ -7,21 +7,26 @@ Allce 44
 Wagner GmbH
 10119 Berlin
 maximilian wagner@example.com
-Umsatzsteuer-IdNr:.: DE759824679
+Umsatzsteuer-IdNr:: DE759824679
 Zeichen Nr:: ZN-376
-Bearbeiter: Herr Meicr
+Bcarbeiter: Herr Meier
 Telefon: +49 221 667460
 Telefax: +49 221 768657
-Lieferantennr: : L-54378
+Lieferantennr:: L-54378
 Anlieferadresse: 68 Lieferstraße, 59990 Stadt
-Rechnungsanschrift: 57 Rechnungsstraße, 63593 Stadt
+Rechnungsanschrift: 57 Rechnungsstraße; 63593 Stadt
 Lieferbedingung: Frei Haus
-App UI Design 27.09.2025 2 Projekt 493.18 986.36 - 2 Server Setup 18.09.2025
-Projekt 574.96 574.96 - 3 SEO Audit
+App UI Design 27.09.2025
+Projekt 493.18 986.36
+2 Server Setup 18.09.2025
+Projekt 574.96 574.96
+3 SEO Audit
 22.09.2025 2 Stk 303.38 606.77
 Gesamtnettowert ohne MwSt.: 2168.09 €
 Smart Vision GmbH
-Allcc 44
-Tel: +49 221 667460
-Email: maximilian.wagner@example.com
+Allce 44
+Tel; +49 221 667460
+Email
+maximilian wagner@examplecom
+{er 
 @a

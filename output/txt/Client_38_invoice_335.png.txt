@@ -1,17 +1,18 @@
 Rech
+un
 Beste
 er:
-Jm: 2
-'Faffpcpdez
+Im:
+'Ffpcoder
 Beta Tech Solutions AG
 Mia Weber
 Hauptstraße 90
 Weber AG
 10115 Berlin
-mia.weber@example com
-Umsatzsteuer-IdNr.=
+mia .weber@example.com
+Umsatzsteuer-IdNr :
 DE830468456
-Zeichen Nr.:
+Zeichen Nr :
 ZN-404
 Bearbeiter:
 Herr Müller
@@ -19,16 +20,17 @@ Telefon:
 +49 221 933954
 Telefax:
 +49 221 755899
-Lieferantennr.:
+Lieferantennr :
 L-67120
 Anlieferadresse:
 67 Lieferstraße, 79316 Stadt
 Rechnungsanschrift:
-94 Rechnungsstraße, 12744 Stadt
+Rechnungsstraße, 12744 Stadt
 Lieferbedingung:
 DDP
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
 Menge
 ME
@@ -56,6 +58,6 @@ Projekt
 631.11
 Gesamtnettowert ohne MwSt.: 4765.63 €
 Beta Tech Solutions AG
-Hauptstraße 90 = Tel: +49 221 933954
-Email
-mia.weber@example.com
+Hauptstraße 90
+Tel: +49 221 933954
+Email: mia.weber@example. com

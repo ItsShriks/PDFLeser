@@ -8,15 +8,15 @@ PLZ
 Stadt: 60318 Frankfurt
 Kunde: David Becker
 Kontakt: Becker GmbH
-Email: david becker@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE561448596
+Email: david.becker@example com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE561448596
 Zeichen Nr : ZN-740
 Bearbeiter: Herr Müller
 Telefon: +49 221 457014
 Telefax: +49 221 994199
 Lieferantennr: L-36329
-Anlieferadresse: 38 Lieferstraße, 64285 Stadt
-Rechnungsanschrift: 47 Rechnungsstraße, 13755 Stadt
+Anlieferadresse: 38 Lieferstraße; 64285 Stadt
+Rechnungsanschrift: 47 Rechnungsstraße; 13755 Stadt
 Lieferbedingung: DDP
 Material
 Preis in

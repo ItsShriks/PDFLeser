@@ -1,14 +1,14 @@
 Reshnung
 Immer: INV-1343
-~tum: 05.09.2025
+atum: 05.09.2025
 Vision Media AG
 Sophie Schneider
 Weg 44
 Schneider AG
 40216 Düsseldorf
-sophie schneider@example com
+sophie schneider@example. com
 Umsatzsteuer-IdNr : DE359243104
-Zeichen Nr.: ZN-530
+Zeichen Nr .: ZN-530
 Bearbeiter: Herr Meier
 Telefon: +49 221 967462
 Telefax: +49 221 853273
@@ -18,10 +18,12 @@ Rechnungsanschrift: 52 Rechnungsstraße, 37879
 Stadt
 Lieferbedingung: DDP
 Webseitengestaltung 26.09.2025 4 Stk 466.99 1867.97
-2 Newsletter Setup 30.09.2025 4 Projekt 239.99 959.95
+2 Newsletter Setup 30.09.2025
+Projekt 239.99 959.95
 3 Video Production 27.09.2025 2 Projekt 355.01 710.02
-Gesamtnettowert ohne MwSt. : 3537.94 €
-Vision Media AG
+Gesamtnettowert ohne MwSt.: 3537.94 €
+Vision Media AG _
 Weg 44
 Tel: +49 221 967462
-Email: sophie schneider@example.com
+Email: sophie.schneider@example com
+4

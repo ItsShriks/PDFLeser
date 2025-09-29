@@ -6,11 +6,11 @@ Katharina Koch
 Hauptstraße 60
 Koch AG
 60316 Frankfurt
-katharina .koch@example. com
+katharina koch@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE789814129
-Zeichen Nr:
+Zeichen Nr::
 ZN-680
 Bearbeiter:
 Herr Meier
@@ -24,7 +24,7 @@ Anlieferadresse:
 62 Lieferstraße, 55251 Stadt
 Rechnungsanschrift:
 12 Rechnungsstraße, 65069 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Material
 Preis in
@@ -59,6 +59,6 @@ Stk
 Gesamtnettowert ohne MwSt.
 7305.86 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
 BURGER
 KNG

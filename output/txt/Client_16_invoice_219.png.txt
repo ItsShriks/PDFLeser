@@ -1,4 +1,4 @@
-Falwcöder
+fallzcöder
 Rechnung
 Bestellnummer: INV-1219
 Datum: 11.09.2025
@@ -9,11 +9,11 @@ Koch AG
 10117 Berlin
 lea.koch@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE855285169
-Zeichen Nr.
+Zeichen Nr:
 ZN-576
-Bearbeiter:
+Bearbeiter;
 Herr Müller
 Telefon:
 +49 221 122573
@@ -46,5 +46,6 @@ Projekt
 510.70
 Gesamtnettowert ohne MwSt.
 3549.91 €
-Vielen Dank für Ihre Bestellung.
+Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Vielen

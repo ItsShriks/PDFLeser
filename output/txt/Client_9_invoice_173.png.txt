@@ -6,11 +6,12 @@ Leonie Müller
 Weg 24
 Müller AG
 53115 Bonn
-leonie.mueller@example com
+leonie.mueller@example. com
 Rechnungsdetails
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr;):
 DE728541321
-Zeichen Nr:
+Zeichen
+Nr:
 ZN-667
 Bearbeiter:
 Frau Schmidt
@@ -21,15 +22,13 @@ Telefax:
 Lieferantennr:
 L-28145
 Anlieferadresse:
-79 Lieferstra
-77888 Stadt
+79 Lieferstraße, 77888 Stadt
 Rechnungsanschrift:
-98 Rechnungsstraße  72924 Stadt
+98 Rechnungsstraße, 72924 Stadt
 Lieferbedingung:
 Frei Haus
 Material
 Preis
-Pos
 Liefertermin
 Menge
 ME
@@ -60,5 +59,5 @@ Projekt
 387.04
 1548.15
 Setup
-(us 
-Be,
+(ufs 
+Pos

@@ -1,12 +1,12 @@
 Kunde:
-Falecöder;
-Aiscanderbscher
-alexander fischer@example.com
+fallzcöder
+Alschaderbscher
+alexander fischer@example com
 Delta Solutions GmbH
 Bahnhofstraße 81
 53117 Bonn
 Bestellnummer:
-IReghBY Batum: 
+IRvqhBYnPBatum:
 21.08.2025
 Umsatzsteuer-IdNr.
 DE359767527
@@ -23,7 +23,8 @@ L-38920
 Anlieferadresse
 12 Lieferstraße; 23318 Stadt
 Rechnungsanschrift
-80 Rechnungsstraße, 62829 Stadt
+80 Rechnungsstraße
+62829 Stadt
 Lieferbedingung
 DDP
 Pos
@@ -34,7 +35,7 @@ ME
 Preis in €
 Gesamtpreis
 PE
-Al Modell Training
+Modell Training
 03.10.2025
 Projekt
 835.22
@@ -45,9 +46,9 @@ Stk
 241.00
 241.00
 UI Prototyping
-27.09.2025
+27,.09.2025
 Projekt
-549.83
+549,83
 549.83
 Drohnenaufnahmen
 17.09.2025

@@ -1,7 +1,7 @@
 Rechnung
-K
 Bestellnummer: INV-1165
-Datum: 26.08.2025
+Datum:
+26.08.2025
 Beta Solutions AG
 Marc Schmidt
 Bahnhofstraße 23
@@ -11,7 +11,7 @@ marc schmidt@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE811684510
-Zeichen Nr:
+Zeichen Nr::
 ZN-961
 Bearbeiter:
 Herr Meier
@@ -36,8 +36,7 @@ ME
 Gesamtpreis
 PE
 Bezeichnung
-IT
-Wartung
+IT Wartung
 18.09.2025
 Monat
 591.30
@@ -54,4 +53,5 @@ Stk
 230.30
 Gesamtnettowert ohne MwSt.
 2818.32 €
-KÖLN
+UQ
+KKÖLn

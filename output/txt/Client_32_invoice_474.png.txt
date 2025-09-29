@@ -1,7 +1,7 @@
 Rechnunc
 Bestellnummer:
 Datum: 19
-UNIVERSITÄT BONN
+UNIVERSITÄTBONN
 Alpha Solutions GmbH
 Peter Kunde
 Platz 5
@@ -10,23 +10,22 @@ Kunde AG
 peter@kunde de
 Umsatzsteuer-IdNr::
 DE437736778
-Zeichen Nr::
+Zeichen Nr:
 ZN-215
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 187045
 Telefax:
-+49 221 797591
+449 221 797591
 Lieferantennr:
 L-29492
 Anlieferadresse:
-68 Lieferstraße, 11383 Stadt
+68 Lieferstraße; 11383 Stadt
 Rechnungsanschrift:
-86 Rechnungsstraße; 38920 Stadt
+86 Rechnungsstraße, 38920 Stadt
 Lieferbedingung:
 Frei Haus
-Pos
 Material Bezeichnung
 Liefertermin
 Menge
@@ -43,8 +42,9 @@ System Support
 Monat
 198.54
 595.63
-Gesamtnettowert ohne MwSt.:: 7827.09 €
+Gesamtnettowert ohne MwSt.: 7827.09 €
 Alpha Solutions GmbH
-Platz 5 - Tel: +49 221 187045
-Email: peter@kunde de
-Frau
+Platz 5
+Tel: +49 221 187045
+Email; peter@kunde de
+Pos

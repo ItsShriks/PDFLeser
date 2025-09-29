@@ -7,11 +7,11 @@ Mia Weber
 Weg 44
 Weber AG
 40216 Düsseldorf
-mia.weber@example com
+mia.weber@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE462779748
-Zeichen Nr.
+Zeichen Nr::
 ZN-563
 Bearbeiter:
 Frau Schmidt
@@ -53,4 +53,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 5351.42 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

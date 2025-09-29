@@ -1,15 +1,17 @@
+F
 Bestellnummer: INV-1499
-Rechnung
+KÖLN
+Rechnung'
 Datum: 03.09.2025
 Next Tech GmbH
 Sophia Schneider
 Platz 33
 Schneider AG
 80335 München
-sophia.schneiderZ@example.com
-Umsatzsteuer-IdNr.:
+sophia. schneiderz@example com
+Umsatzsteuer-IdNr.=
 DE793464098
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-111
 Bearbeiter:
 Frau Schmidt
@@ -17,7 +19,7 @@ Telefon:
 +49 221 865829
 Telefax:
 +49 221 880780
-Lieferantennr.=
+Lieferantennr.:
 L-31161
 Anlieferadresse:
 35 Lieferstraße, 63870 Stadt
@@ -43,7 +45,8 @@ Marketing Setup
 Projekt
 366.82
 1100.45
-UX Design
+UX
+Design
 27.09.2025
 Projekt
 308.59
@@ -52,6 +55,5 @@ Gesamtnettowert ohne MwSt.: 3648.12 €
 Next Tech GmbH
 Platz 33
 Tel: +49 221 865829
-Email: sophia.schneider2@example. com
-TG
-KKÖLN
+Email
+sophia schneider2@example. com

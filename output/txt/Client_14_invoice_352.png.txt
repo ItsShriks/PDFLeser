@@ -1,6 +1,6 @@
 Deutsche
 Rechnung
-'
+1
 Bestellnummer: INV-1352
 Telekom
 Datum: 17.08.2025
@@ -9,11 +9,11 @@ Leon Bauer
 Weg 91
 Bauer GmbH
 40212 Düsseldorf
-leon. bauer@example. com
+leon.bauer@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE209542369
-Zeichen Nr:
+Zeichen Nr::
 ZN-728
 Bearbeiter:
 Herr Meier
@@ -27,7 +27,7 @@ Anlieferadresse:
 26 Lieferstraße, 23057 Stadt
 Rechnungsanschrift:
 31 Rechnungsstraße, 66355 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Material
 Preis in
@@ -58,7 +58,7 @@ Grafikdesign
 Stk
 226.12
 226.12
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 2323.30 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

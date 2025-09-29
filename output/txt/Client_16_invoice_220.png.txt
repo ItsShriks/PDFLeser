@@ -11,11 +11,11 @@ Wagner GmbH
 53119 Bonn
 sebastian.wagner@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE803614045
-Zeichen Nr.
+Zeichen Nr:
 ZN-202
-Bearbeiter:
+Bearbeiter;
 Herr Meier
 Telefon:
 +49 221 685122
@@ -24,12 +24,14 @@ Telefax:
 Lieferantennr:
 L-10258
 Anlieferadresse:
-66 Lieferstraße; 86597 Stadt
+66 Lieferstraße
+86597 Stadt
 Rechnungsanschrift:
 81 Rechnungsstraße; 92503 Stadt
 Lieferbedingung:
 Frei Haus
-Pos   Material Bezeichnung
+Pos
+Material Bezeichnung
 Liefertermin
 Menge
 ME
@@ -47,5 +49,6 @@ Projekt
 2644.70
 Gesamtnettowert ohne MwSt.
 8470.29 €
-Vielen Dank für Ihre Bestellung.
+Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
+Vielen

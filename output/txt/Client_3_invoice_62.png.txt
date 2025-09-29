@@ -10,14 +10,15 @@ PLZ
 Stadt: 10119 Berlin
 Kunde: Sophia Schneider
 Kontakt: Schneider AG
-Email: sophia. schneider2@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE597426311
+Email: sophia schneider2@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE597426311
 Zeichen Nr : ZN-253
 Bearbeiter: Herr Müller
 Telefon: +49 221 628262
 Telefax: +49 221 345913
 Lieferantennr: L-79673
-Anlieferadresse: 93 Lieferstraße, 61960 Stadt
+Anlieferadresse: 93 Lieferstraße
+61960 Stadt
 Rechnungsanschrift: 95 Rechnungsstraße, 46972 Stadt
 Lieferbedingung: Frei Haus
 Material
@@ -49,5 +50,5 @@ Online Marketing
 Stk
 181.46
 907.28
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 8558.88 €

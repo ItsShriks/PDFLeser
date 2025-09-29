@@ -1,15 +1,14 @@
 Racknuna
-23
-nmer
-um:
-BOScH
+pmer
+N'
+;SCH
 Future Media AG
 Marc Schmidt
-Ring 6
+Ring
 Schmidt GmbH
 80332 München
-marc schmidt@example.com
-Umsatzsteuer-IdNr.
+marc schmidt@example com
+Umsatzsteuer-IdNr::
 DE464772918
 Zeichen Nr::
 ZN-435
@@ -24,9 +23,9 @@ L-26116
 Anlieferadresse:
 45 Lieferstraße; 27003 Stadt
 Rechnungsanschrift:
-82 Rechnungsstraße; 92772 Stadt
+Rechnungsstraße; 92772 Stadt
 Lieferbedingung:
-Haus
+Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -56,7 +55,6 @@ Stk
 1327.76
 Gesamtnettowert ohne MwSt.: 12406.32 €
 Future Media AG
-Ring 6
+Ring
 Tel: +49 221 930047
-Email: marc.schmidt@example.com
-Frei
+Email: marc schmidt@example com

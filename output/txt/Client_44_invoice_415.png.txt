@@ -1,31 +1,35 @@
-P
+R
 @hnung
-Immer: INV-1415
-sJatum: 30.08.2025
+INV-1415
+Immer:
+latum: 30.08.2025
+88)
 Nova Tech UG
 Maximilian Wagner
 Ring 28
 Wagner GmbH
 80336 München
-maximilian.wagner@example com
-Umsatzsteuer-IdNr.: DE798481704
+maximilian.wagner@example.com
+Umsatzsteuer-IdNr.
+DE798481704
 Zeichen Nr.: ZN-308
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 610285
 Telefax: +49 221 777360
-Lieferantennr.=
-L-30400
-Anlieferadresse: 4 Lieferstraße, 79348
-Rechnungsanschrift: 39 Rechnungsstraße,
+Lieferantennr : L-30400
+Anlieferadresse:
+Lieferstraße, 79348
+Rechnungsanschrift: 39 Rechnungsstraße-
 Stadt
 15679 Stadt
 Lieferbedingung: Frei Haus
-1 Email Campaign 16.09.2025 1 Projekt 626.89 626.89
-2 Online Marketing 19.09.2025 3 Stk
+Email Campaign 16.09.2025
+Projekt 626.89 626.89
+Online Marketing 19.09.2025 3 Stk
 212.94 638.81
 Gesamtnettowert ohne MwSt.: 1265.70 €
 Nova Tech UG
 Ring 28
-Tel: +49 221 610285
-Email: maximilian.wagner@example. com
-WCHs
+Tel:
+449 221 610285
+Email: maximilian.wagner@example.com

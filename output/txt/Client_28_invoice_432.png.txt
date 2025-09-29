@@ -7,25 +7,26 @@ Jonas Becker
 Platz 27
 Becker GmbH
 70176 Stuttgart
-jonas. becker@example com
+jonas becker@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr: =
+Umsatzsteuer-IdNr: :
 DE195472397
-Zeichen Nr: 
+Zeichen
 ZN-429
 Bearbeiter:
 Herr Meier
 Telefon:
 +49 221 629377
 Telefax:
-+49 221 543914
-Lieferantennr::
++49
+221 543914
+Lieferantennr :
 L-75817
 Anlieferadresse:
-32 Lieferstraße, 17902 Stadt
+32 Lieferstraße; 17902 Stadt
 Rechnungsanschrift:
 87 Rechnungsstraße, 23852 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Pos
 Material Bezeichnung
@@ -36,7 +37,7 @@ Preis in €
 Gesamtpreis
 PE
 Hosting
-3 Monate)
+Monate)
 19.09.2025
 Pauschal
 94.62
@@ -51,10 +52,11 @@ Explainer Video
 Projekt
 1182.47
 3547.41
-Gesamtnettowert ohne MwSt : 6926.12 €
+Gesamtnettowert ohne MwSt.: 6926.12 €
 Alpha Consulting GmbH
 Platz 27
 Tel: +49 221 629377
-Email: jonas.becker@example com
+Email: jonas becker@example com
+7
 1
-L
+Nr :

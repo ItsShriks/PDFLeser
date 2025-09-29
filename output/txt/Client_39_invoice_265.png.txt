@@ -1,7 +1,6 @@
-P
 hnung
-FG
-mmer: INV-1265
+F
+Immer: INV-1265
 atum: 15.08.2025
 Next Solutions OHG
 Eva Müller
@@ -9,9 +8,9 @@ Gasse 11
 Müller AG
 60311 Frankfurt
 eva.mueller@example com
-Umsatzsteuer-IdNr.:
+Umsatzsteuer-IdNr.=
 DE357193858
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-224
 Bearbeiter:
 Frau Schmidt
@@ -19,7 +18,7 @@ Telefon:
 +49 221 783442
 Telefax:
 +49 221 519530
-Lieferantennr.=
+Lieferantennr.:
 L-64502
 Anlieferadresse:
 89 Lieferstraße, 57303 Stadt
@@ -59,6 +58,5 @@ Gesamtnettowert ohne MwSt.: 11960.37 €
 Next Solutions OHG
 Gasse 11
 Tel: +49 221 783442
-Email:
-eva.mueller@example. com
-KKÖLN
+Email: eva.mueller@example. com
+KKOLN

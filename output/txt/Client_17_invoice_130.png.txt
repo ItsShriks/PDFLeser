@@ -6,7 +6,7 @@ Philipp Fischer
 Weg 91
 Fischer GmbH
 40212 Düsseldorf
-philipp.fischer@example. com
+philipp fischer@example. com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE615051816
@@ -21,7 +21,8 @@ Telefax:
 Lieferantennr:
 L-72774
 Anlieferadresse:
-86 Lieferstraße; 60550 Stadt
+86 Lieferstraße_
+60550 Stadt
 Rechnungsanschrift:
 42 Rechnungsstraße; 49097 Stadt
 Lieferbedingung:
@@ -41,10 +42,11 @@ Stk
 Video Editing
 24.09.2025
 Projekt
-722.85
+85
 2891.41
 Gesamtnettowert ohne MwSt.
 4091.97 €
 Vielen Dank für Ihre Bestellung.
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
-(uRs8
+(uis 
+722.

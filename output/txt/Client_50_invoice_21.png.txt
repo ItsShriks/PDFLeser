@@ -1,54 +1,57 @@
 Bestellnummer: INV-1021
-Rechnungl
+Rechnung
 Datum: 21.08.2025
+<6
 Prime Media GmbH
 Florian Schmidt
-Allce 21
+Allee 21
 Schmidt GmbH
-04111 Leipzig
-florian schmidt@example.com
+0411
+Leipzig
+florian schmidt@example com
 Umsatzsteuer-IdNr::
-DEI14659326
+DE114659326
 Zeichen Nr::
 ZN-634
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
 +49 221 965265
 Telefax:
 449 221 309105
-Lieferantennr: =
+Licfcrantennr::
 L-98793
 Anlieferadresse:
-33 Licferstraße, 64790 Stadt
+33 Lieferstraße. 64790 Stadt
 Rechnungsanschrift:
-88 Rechnungsstraße, 88004 Stadt
+88 Rechnungsstrale_
+88004 Stadt
 Lieferbedingung:
-Frei Haus
+Haus
 Pos
 Material Bezeichnung
 Liefertermin
 Menge
 ME
-Preis in €
+in €
 Gesamtpreis
-PE
-Server Setup
+Server
 15.09.2025
 Projekt
 719.01
 719.01
-IT
-Support
+IT Support
 24.09.2025
 Monat
 134.18
 134.18
 Gesamtnettowert ohne MwSt.: 853.19 €
 Prime Media GmbH
-Allcc 21
-Tel: +49 221 965265
-Email: florian schmidt@example.com
-GYER) 
-vgus
-Frau
+Allce 21
+Tel: 449 221 965265
+Email: tlorian schmidta cxample com
+(rer)
+wcugs
+Frei
+Prcis
+Sctup

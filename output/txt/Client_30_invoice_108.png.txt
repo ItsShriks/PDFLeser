@@ -1,32 +1,32 @@
 Rechnung
-früh
-Bestellnummer 0909.2028
+fruh
+Bestellnummer 09 9.2028
 Rechnung
 Meine Firma GmbH
 Philipp Fischer
 Musterstraße
 Fischer GmbH
 12345 Musterstadt
-philipp fischer@example.com
+philipp fischer@example com
 Rechnungsdetails
-Umsatzstcuer-IdNr :
+Umsatzsteuer-IdNr :
 DE389959790
-Zeichen
+Zeichen Nr::
 ZN-469
 Bearbeiter:
 Frau Schmidt
-Tclefon:
+Telefon:
 449 221 977457
 Telefax:
 +49 221 524022
-Lieferantennr.
+Lieferantennr :
 L-57891
-Anlicferadresse:
+Anlieferadresse:
 23 Lieferstraße, 28045 Stadt
 Rechnungsanschrift:
-20 Rechnungsstraße; 74284 Stadt
+20 Rechnungsstraße, 74284 Stadt
 Lieferbedingung:
-Frei Haus
+Frci Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -46,8 +46,7 @@ Projekt
 306.55
 919.64
 Gesamtnettowert ohne MwSt.: 1286.76 €
-Meine Firma GmbH
+Meine Finna GmbH
 Musterstraße
-Tel: +49 221 977457
-Email: philipp fischer@example .com
-Nr:
+Tel: 449 221 977457
+Email; philipp fischer@example com

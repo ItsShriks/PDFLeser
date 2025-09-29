@@ -1,18 +1,18 @@
-Recchr; n9peutsche
+Rechr::?
 Bestellnumn
-er"
+er
+'Ipeutsche
 Datur
-23 .
-oeazskom
+23.0ei?kom
 Alpha Vision GmbH
 Sebastian Wagner
 Platz 18
 Wagner GmbH
 80337 München
 sebastian.wagner@example. com
-Umsatzsteuer-IdNr.:
+Umsatzsteuer-IdNr.=
 DE806865907
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-893
 Bearbeiter:
 Herr Müller
@@ -20,7 +20,7 @@ Telefon:
 +49 221 678680
 Telefax:
 +49 221 691856
-Lieferantennr.=
+Lieferantennr.:
 L-14156
 Anlieferadresse:
 14 Lieferstraße, 11307 Stadt
@@ -56,7 +56,7 @@ System Support
 Monat
 471.36
 1414.09
-Gesamtnettowert ohne MwSt. : 7815.17 €
+Gesamtnettowert ohne MwSt.: 7815.17 €
 Alpha Vision GmbH
 Platz 18
 Tel: +49 221 678680

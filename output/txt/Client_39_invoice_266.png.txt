@@ -1,15 +1,15 @@
-Roshnung
-INV-1266
-vatum: 24.08.2025
+Peshnung
+ummer: INV-1266
+"atum: 24.08.2025
 Beta Tech Solutions AG
 Jonas Becker
 Hauptstraße 90
 Becker GmbH
 10115 Berlin
-jonas.becker@example com
-Umsatzsteuer-IdNr.:
+jonas .becker@example. com
+Umsatzsteuer-IdNr.=
 DE650669930
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-935
 Bearbeiter:
 Herr Meier
@@ -17,10 +17,10 @@ Telefon:
 +49 221 585424
 Telefax:
 +49 221 613908
-Lieferantennr.=
+Lieferantennr.:
 L-84065
 Anlieferadresse:
-Lieferstraße, 88632 Stadt
+4 Lieferstraße, 88632 Stadt
 Rechnungsanschrift:
 50 Rechnungsstraße, 38785 Stadt
 Lieferbedingung:
@@ -57,5 +57,6 @@ Gesamtnettowert ohne MwSt.: 10725.57 €
 Beta Tech Solutions AG
 Hauptstraße 90
 Tel: +49 221 585424
-Email: jonas.becker@example com
-'?mesummen
+Email=
+jonas.becker@example. com
+85

@@ -1,5 +1,5 @@
 Rechnung
-[jajjpeod2z
+[jajpcpder
 Bestellnummer: INV-1047
 Datum: 12.09.2025
 Prime Vision GmbH
@@ -7,11 +7,11 @@ Mia Weber
 Allee 90
 Weber AG
 60313 Frankfurt
-mia.weber@example.com
+mia.weber@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE638614721
-Zeichen Nr.
+Zeichen Nr::
 ZN-179
 Bearbeiter:
 Herr Meier
@@ -22,8 +22,7 @@ Telefax:
 Lieferantennr:
 L-86574
 Anlieferadresse:
-66
-Lieferstraße; 65434 Stadt
+66 Lieferstraße, 65434 Stadt
 Rechnungsanschrift:
 73 Rechnungsstraße; 71806 Stadt
 Lieferbedingung:
@@ -48,7 +47,5 @@ Projekt
 5482.32
 Gesamtnettowert ohne MwSt.
 7237.03 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

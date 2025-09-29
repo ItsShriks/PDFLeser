@@ -1,22 +1,23 @@
-KOLN
+{
 Rechnung
 Bestellnummer: INV-1214
 Datum: 12.09.2025
 Nova Vision UG
 Kevin Becker
-39
+Ring 39
 Becker GmbH
 44139 Dortmund
-kevin becker@example.com
+kevin becker@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE971890740
-Zeichen Nr.
+Zeichen Nr:
 ZN-774
-Bearbeiter:
+Bearbeiter;
 Herr Meier
 Telefon:
-+49 221 699451
++49
+221 699451
 Telefax:
 +49 221 852390
 Lieferantennr:
@@ -56,6 +57,6 @@ Projekt
 385.34
 Gesamtnettowert ohne MwSt.
 12545.55 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank fur Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.
-Ring
+KKÖLN

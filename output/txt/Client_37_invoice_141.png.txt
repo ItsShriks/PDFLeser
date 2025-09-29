@@ -1,24 +1,25 @@
-Rechn:: 
-Qeutsche
+Rechn::
 Bestellnumme
-INV-1=
-Datun:
-2.38
-2elekom
+INV-1
+Deutsche
+Jatun:
+208.
+zoftelekom
 Alpha Vision GmbH
 Benjamin Bauer
 Platz 18
 Bauer GmbH
 80337 München
 benjamin bauer@example.com
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE636573027
 Zeichen Nr::
 ZN-287
 Bearbeiter:
-Schmidt
+Frau Schmidt
 Telefon:
-+49 221 602877
++49
+221 602877
 Telefax:
 +49 221 709866
 Lieferantennr::
@@ -26,13 +27,12 @@ L-70405
 Anlieferadresse:
 60 Lieferstraße; 34960 Stadt
 Rechnungsanschrift:
-Rechnungsstraße, 85389 Stadt
+4 Rechnungsstraße
+85389 Stadt
 Lieferbedingung:
 EXW
-Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -46,8 +46,7 @@ Social Ads Management
 Monat
 748.69
 1497.39
-Hosting
-3 Monate)
+Hosting (3 Monate)
 24.09.2025
 Pauschal
 67.98
@@ -57,8 +56,10 @@ Logo Erstellung
 Stk
 615.51
 1231.02
-Gesamtnettowert ohne MwSt : 4428.40 €
+Gesamtnettowert ohne MwSt.: 4428.40 €
 Alpha Vision GmbH
-Platz 18 - Tel: +49 221 602877
+Platz 18
+Tel: +49 221 602877
 Email: benjamin bauer@example com
-Frau
+Pos
+Menge

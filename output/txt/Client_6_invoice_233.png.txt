@@ -1,15 +1,15 @@
 Deutsche
 Rechnung
-1
+F
 Bestellnummer: INV-1233
 Telekom
 Datum: 09.09.2025
 Future Solutions AG
 Isabel Müller
-50
+Ring 50
 Müller AG
 44143 Dortmund
-isabel mueller@example.com
+isabel mueller@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr.):
 DE869537495
@@ -17,7 +17,7 @@ Zeichen Nr:
 ZN-389
 Bearbeiter:
 Herr Müller
-Telefon:
+Telefon;
 +49 221 187280
 Telefax:
 +49 221 728542
@@ -45,15 +45,14 @@ Projekt
 5238.04
 Kampagne
 Server Setup
-19.09.2025
+19,09.2025
 Projekt
 779.31
 3117.23
 Logo Erstellung
-03.10.2025
+03,10.2025
 Stk
-357.85
+357,85
 1789.26
 Gesamtnettowert ohne MwSt.
 10144.53 €
-Ring

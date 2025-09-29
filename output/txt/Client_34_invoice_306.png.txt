@@ -1,18 +1,18 @@
 Rech
-u
+un
 Besti
-ner
+nen
 tum:
-'Jaffzcoder
+"gaffezodez
 Delta Tech GmbH
 Florian Schmidt
 Bahnhofstraße 33
 Schmidt GmbH
 40210 Düsseldorf
-florian schmidt@example. com
-Umsatzsteuer-IdNr .:
+florian.schmidt@example.com
+Umsatzsteuer-IdNr.:
 DE532584174
-Zeichen Nr
+Zeichen Nr.:
 ZN-639
 Bearbeiter:
 Herr Müller
@@ -20,7 +20,7 @@ Telefon:
 +49 221 421569
 Telefax:
 +49 221 251645
-Lieferantennr.
+Lieferantennr :
 L-26182
 Anlieferadresse:
 55 Lieferstraße, 93800 Stadt

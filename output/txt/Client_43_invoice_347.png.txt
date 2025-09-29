@@ -1,6 +1,5 @@
-P
 hnung
-FG
+G
 nmer: INV-1347
 tum: 17.08.2025
 Next Media GmbH
@@ -8,24 +7,26 @@ Simon Schmidt
 Platz 12
 Schmidt GmbH
 44137 Dortmund
-simon.schmidt@example.com
+simon schmidt@example.com
 Umsatzsteuer-IdNr : DE432138749
-Zeichen Nr.: ZN-876
+Zeichen Nr .: ZN-876
 Bearbeiter: Herr Müller
 Telefon: +49 221 486831
 Telefax: +49 221 508468
 Lieferantennr : L-41297
-Anlieferadresse: 35 Lieferstraße, 72407 Stadt
+Anlieferadresse: 35 Lieferstraße; 72407 Stadt
 Rechnungsanschrift: 35 Rechnungsstraße, 54010
 Stadt
 Lieferbedingung: DDP
-1 Logo Erstellung 03.10.2025 1 Stk 727.03 727.03
-2 Webseitengestaltung 30.09.2025 3 Stk 277.25 831.74 - 3 E-
+Logo Erstellung 03.10.2025
+Stk 727.03 727.03
+2 Webseitengestaltung 30.09.2025
+Stk 277.25 831.74 - 3 E-
 Mail Marketing 18.09.2025 3 Projekt 164.06 492.19
 Prototype Testing 19.09.2025 3 Projekt 937.15 2811.45
-Gesamtnettowert ohne MwSt. : 4862.41 €
+Gesamtnettowert ohne MwSt.: 4862.41 €
 Next Media GmbH
 Platz 12
 Tel: +49 221 486831
-Email: simon schmidt@example com
-KKÖLN
+Email: simon.schmidt@example com
+KKOLN

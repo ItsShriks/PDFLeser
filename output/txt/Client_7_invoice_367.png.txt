@@ -6,7 +6,7 @@ Lukas Schmidt
 Allee 44
 Schmidt GmbH
 10119 Berlin
-lukas.schmidt@example.com
+lukas schmidt@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE337982028
@@ -21,7 +21,7 @@ Telefax:
 Lieferantennr:
 L-16341
 Anlieferadresse:
-Lieferstraße, 85401 Stadt
+Lieferstraße; 85401 Stadt
 Rechnungsanschrift:
 84 Rechnungsstraße; 66812 Stadt
 Lieferbedingung:
@@ -50,13 +50,12 @@ Server Einrichtung
 Projekt
 1153.04
 3459.11
-Al Modell
-Training
+Al Modell Training
 04.10.2025
 Projekt
 515.53
 1031.06
 Gesamtnettowert ohne MwSt.
 8025.54 €
-GEr)
-<gis
+65er)
+4a

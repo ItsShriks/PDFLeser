@@ -1,13 +1,12 @@
 Kunde:
 David Becker
 Becker GmbH
-8)
-david .becker@example com
+david_becker@example.com
 Vision Media AG
 Weg 44
 40216 Düsseldorf
 Bestellnummer:
-IRegBu Batum: 
+IRveqhBunBatum:
 26.08.2025
 Umsatzsteuer-IdNr.
 DE249361532
@@ -24,13 +23,13 @@ L-21233
 Anlieferadresse
 72 Lieferstraße; 14020 Stadt
 Rechnungsanschrift
-22 Rechnungsstraße; 36409 Stadt
+22 Rechnungsstraße
+36409 Stadt
 Lieferbedingung
 Frei Haus
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -41,7 +40,7 @@ Stunde
 236.34
 472.69
 Hosting
-Monate)
+3 Monate)
 27.09.2025
 Pauschal
 75.26
@@ -49,17 +48,21 @@ Pauschal
 UX Consultation
 22.09.2025
 Stunde
-106.44
+106,44
 212.88
-UX Design
+UX
+Design
 02.10.2025
 Projekt
-1089.75
+089.75
 5448.73
 Gesamtnettowert ohne MwSt.
 6510.61 €
-Vision Media AG
+Media AG
 Weg 44
 Tel: +49 221 466342
 Email: david becker@example com
 Grer)
+0a
+Menge
+Vision

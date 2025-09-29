@@ -1,4 +1,4 @@
-KOLN
+{
 Rechnung
 Bestellnummer: INV-1323
 Datum: 18.08.2025
@@ -7,16 +7,16 @@ Alexander Fischer
 Platz
 Fischer GmbH
 70179 Stuttgart
-alexander; fischer@example. com
+alexander fischer@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE749350934
-Zeichen Nr.
+Zeichen Nr::
 ZN-830
 Bearbeiter:
 Herr Müller
 Telefon:
-449 221 639967
++49 221 639967
 Telefax:
 +49 221 384479
 Lieferantennr:
@@ -24,7 +24,7 @@ L-16676
 Anlieferadresse:
 70 Lieferstraße, 84704 Stadt
 Rechnungsanschrift:
-75 Rechnungsstraße, 71478 Stadt
+75 Rechnungsstraße; 71478 Stadt
 Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
@@ -53,7 +53,8 @@ AI Integration
 Projekt
 1745.52
 3491.04
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 6060.63 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese Rechnung sorgfältig auf:
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfaltig auf
+KKÖLN

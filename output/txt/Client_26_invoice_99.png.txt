@@ -1,6 +1,6 @@
 Rechnung
-früh
-Bestellnammer; 7N8.2029
+fruh
+Bestellnammer;7N8.2025
 Rechnung
 Beta Tech Solutions AG
 Florian Schmidt
@@ -9,9 +9,9 @@ Schmidt GmbH
 10115 Berlin
 florian schmidt@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE504491891
-Zeichen Nr:
+Zeichen Nr::
 ZN-916
 Bearbeiter:
 Frau Schmidt
@@ -22,7 +22,7 @@ Telefax:
 Lieferantennr:
 L-88239
 Anlieferadresse:
-16 Lieferstraße, 92466 Stadt
+16 Lieferstraße; 92466 Stadt
 Rechnungsanschrift:
 51 Rechnungsstraße; 15621 Stadt
 Lieferbedingung:

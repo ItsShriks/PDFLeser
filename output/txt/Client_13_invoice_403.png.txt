@@ -6,11 +6,11 @@ Miriam Richter
 Platz 56
 Richter AG
 70173 Stuttgart
-miriam richter@example com
+miriam richter@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE908049619
-Zeichen Nr.
+Zeichen Nr::
 ZN-425
 Bearbeiter:
 Herr Müller
@@ -21,10 +21,10 @@ Telefax:
 Lieferantennr:
 L-92477
 Anlieferadresse:
-41
-Lieferstraße, 12768 Stadt
+41 Lieferstraße, 12768 Stadt
 Rechnungsanschrift:
-52 Rechnungsstraße, 55379 Stadt
+52 Rechnungsstraße
+55379 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -53,6 +53,6 @@ Projekt
 Gesamtnettowert ohne MwSt.
 6317.78 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
-GAER) 
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+(rer)
 @a

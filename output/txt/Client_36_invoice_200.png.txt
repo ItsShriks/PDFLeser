@@ -1,15 +1,14 @@
-Raohnng
+Rrhnung
 nmer: INV-1200
 um: 23.08.2025
 Nova Vision UG
 Katharina Koch
-39
 Koch AG
 44139 Dortmund
-katharina.koch@example.com
-Umsatzsteuer-IdNr.
+katharina koch@example com
+Umsatzsteuer-IdNr::
 DE113172949
-Zeichen Nr.
+Zeichen Nr.=
 ZN-559
 Bearbeiter:
 Herr Müller
@@ -17,12 +16,13 @@ Telefon:
 +49 221 313794
 Telefax:
 +49 221 275081
-Lieferantennr.
+Lieferantennr :
 L-51146
 Anlieferadresse:
 40 Lieferstraße; 99551 Stadt
 Rechnungsanschrift:
-32 Rechnungsstraße; 15420 Stadt
+32 Rechnungsstraße
+15420 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -44,8 +44,9 @@ Projekt
 4286.50
 Gesamtnettowert ohne MwSt.: 4493.82 €
 Nova Vision UG
-Ring 39
 Tel: +49 221 313794
-Email: katharina koch@example com
-wcis
+Email: katharina koch@example
+CuI
+4a
+Ring
 Ring

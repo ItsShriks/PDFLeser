@@ -7,7 +7,7 @@ Marvin Becker
 Technikweg
 Becker GmbH
 54321 Berlin
-marvin becker@example com
+marvin becker@example.com
 Umsatzsteuer-IdNr : DE209279536
 Zeichen Nr.: ZN-331
 Bearbeiter: Frau Schmidt
@@ -21,8 +21,8 @@ Lieferbedingung: Frei Haus
 Email Campaign 22.09.2025 4 Projekt 332.94 1331.75
 2 Server Setup 21.09.2025 3 Projekt 906.17 2718.51
 Machine Learning Modell 19.09.2025 2 Projekt 2371.68 4743.36
-Gesamtnettowert ohne MwSt. : 8793.62 €
+Gesamtnettowert ohne MwSt.: 8793.62 €
 Tech Solutions AG
-Technikweg 7
+Technikweg
 Tel: +49 221 689747
 Email: marvin becker@example com

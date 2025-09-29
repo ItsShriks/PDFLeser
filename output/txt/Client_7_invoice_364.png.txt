@@ -1,5 +1,4 @@
 Rechnung
-K
 Bestellnummer: INV-1364
 Datum: 04.09.2025
 Smart Tech GmbH
@@ -22,9 +21,10 @@ Telefax:
 Lieferantennr:
 L-58325
 Anlieferadresse:
-38 Lieferstraße, 28803 Stadt
+38 Lieferstraße; 28803 Stadt
 Rechnungsanschrift:
-19 Rechnungsstraße; 49084 Stadt
+19 Rechnungsstraße
+49084 Stadt
 Lieferbedingung:
 EXW
 Material
@@ -46,12 +46,12 @@ SEO Optimierung
 Stk
 279.30
 558.60
-Hosting
-3 Monate)
+Hosting (3 Monate)
 17.09.2025
 Pauschal
 65.21
 195.62
 Gesamtnettowert ohne MwSt.
 900.87 €
-KÖLN
+UQ
+KKÖLn

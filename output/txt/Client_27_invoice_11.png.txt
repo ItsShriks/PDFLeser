@@ -13,18 +13,20 @@ oliver bauer@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE313121988
-Zeichen Nr.
+Zeichen Nr::
 ZN-590
 Bearbeiter:
 Herr Meier
 Telefon:
-+49 221 676507
++49
+221 676507
 Telefax:
 +49 221 797797
-Lieferantennr:
+Lieferantennr::
 L-81931
 Anlieferadresse:
-15 Lieferstraße, 16251 Stadt
+15 Lieferstraße
+16251 Stadt
 Rechnungsanschrift:
 80 Rechnungsstraße; 44609 Stadt
 Lieferbedingung:
@@ -51,5 +53,4 @@ Gesamtnettowert ohne MwSt.: 1063.49 €
 Prime Vision GmbH
 Allee 90
 Tel: +49 221 676507
-Email: oliver bauer@exampl
-com
+Email: oliver bauer@example com

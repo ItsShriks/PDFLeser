@@ -7,11 +7,11 @@ Claudia Schneider
 Platz 33
 Schneider AG
 80335 München
-claudia.schneider@example.com
+claudia schneider@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr :
 DE340862138
-Zeichen Nr.
+Zeichen Nr::
 ZN-710
 Bearbeiter:
 Herr Müller
@@ -46,20 +46,16 @@ Stk
 439.85
 1759.38
 Al Integration
-23.09.2025
+23,09.2025
 Projekt
 968.44
 2905.33
 Marketing Setup
-17.09.2025
+17,09.2025
 Projekt
 632.24
-1264.49
+1264,49
 Gesamtnettowert ohne MwSt.
 6884.99 €
-Vielen Dank für Ihren
-Auftrag
-Bitte bewahren Sie
-Rechnung für Ihre Unterlagen
-diese
-auf
+Vielen Dank für Ihren Auftrag
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

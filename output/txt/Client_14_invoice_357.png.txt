@@ -7,11 +7,11 @@ Carina Weber
 Ring 45
 Weber AG
 80331 München
-carina.weber@example com
+carina .weber@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE765820247
-Zeichen Nr:
+Zeichen Nr::
 ZN-477
 Bearbeiter:
 Herr Müller
@@ -25,7 +25,7 @@ Anlieferadresse:
 51 Lieferstraße, 11711 Stadt
 Rechnungsanschrift:
 24 Rechnungsstraße, 95707 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Material
 Preis in
@@ -54,4 +54,4 @@ Projekt
 Gesamtnettowert ohne MwSt.
 8737.16 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

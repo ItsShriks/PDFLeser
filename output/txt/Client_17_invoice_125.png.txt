@@ -7,7 +7,7 @@ Marc Schmidt
 Bahnhofstraße 81
 Schmidt GmbH
 53117 Bonn
-marc schmidt@example com
+marc.schmidt@example com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE504407536
@@ -22,7 +22,8 @@ Telefax:
 Lieferantennr:
 L-66740
 Anlieferadresse:
-29 Lieferstraße; 46116 Stadt
+29 Lieferstraße_
+46116 Stadt
 Rechnungsanschrift:
 69 Rechnungsstraße; 65213 Stadt
 Lieferbedingung:
@@ -49,8 +50,7 @@ Webseitengestaltung
 Stk
 367.10
 367.10
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 4977.11 €
 Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese
-Rechnung sorgfältig auf.
+Bitte bewahren Sie diese Rechnung sorgfaltig auf:

@@ -1,15 +1,16 @@
 Reshnung
 Immer: INV-1337
-~tum: 20.08.2025
+atum: 20.08.2025
 Smart Solutions GmbH
 Eva Müller
 Allee 15
 Müller AG
 50670 Köln
-eva.mueller@example com
-Umsatzsteuer-IdNr.=
+eva
+mueller@example com
+Umsatzsteuer-IdNr :
 DE284609626
-Zeichen Nr.:
+Zeichen Nr :
 ZN-926
 Bearbeiter:
 Frau Schmidt
@@ -17,12 +18,12 @@ Telefon:
 +49 221 226203
 Telefax:
 +49 221 752078
-Lieferantennr.:
+Lieferantennr :
 L-20822
 Anlieferadresse:
 54 Lieferstraße, 95990 Stadt
 Rechnungsanschrift:
-78 Rechnungsstraße, 36981 Stadt
+78 Rechnungsstraße; 36981 Stadt
 Lieferbedingung:
 EXW
 Pos
@@ -42,8 +43,9 @@ Data Reporting
 Projekt
 819.67
 2459.02
-Gesamtnettowert ohne MwSt.: 3029.46 €
+Gesamtnettowert ohne MwSt. : 3029.46 €
 Smart Solutions GmbH
 Allee 15
 Tel: +49 221 226203
-Email: eva.mueller@example.com
+Email: eva.mueller@example com
+4

@@ -1,17 +1,17 @@
-R_
+R
 hnung
-3
+F
 nmer: INV-1197
 um: 26.08.2025
 Alpha Vision GmbH
 Julia Schneider
-Platz 18
+Platz
 Schneider AG
 80337 München
-julia. schneider@example.com
-Umsatzsteuer-IdNr.
+julia.schneider@example.com
+Umsatzsteuer-IdNr::
 DE888288840
-Zeichen Nr.
+Zeichen Nr.=
 ZN-777
 Bearbeiter:
 Herr Müller
@@ -19,12 +19,13 @@ Telefon:
 +49 221 680274
 Telefax:
 +49 221 911486
-Lieferantennr.
+Lieferantennr :
 L-78487
 Anlieferadresse:
 55 Lieferstraße; 86765 Stadt
 Rechnungsanschrift:
-92 Rechnungsstraße; 63906 Stadt
+92 Rechnungsstraße
+63906 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -34,7 +35,7 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-Ul Prototyping
+UI Prototyping
 16.09.2025
 Projekt
 784.38
@@ -46,7 +47,7 @@ Stk
 805.21
 Gesamtnettowert ohne MwSt.: 1589.59 €
 Alpha Vision GmbH
-Platz 18
 Tel: +49 221 680274
-Email: julia.schneider@example.com
+Email: julia schneider@example com
 KKÖLN
+Platz

@@ -1,35 +1,35 @@
-technische universität
-Rechnung
 tu
-Bestellnummer: INV-1109
+technische universität
+Bestellnummer: Rechnung
 dortmund
 Datum: 20.08.2025
 Rechnung
 Delta Vision GmbH
 Isabel Müller
-Bahnhofstraße 65
+Bahnhofstrale 65
 Müller AG
 50676 Köln
-isabel.mueller@example.com
+isabel mueller@example com
 Rechnungsdetails
-Umsatzstcuer-IdNr::
+Umsatzsteuer-IdNr :
 DE318835165
-Zeichen
+Zeichen Nr::
 ZN-938
 Bearbeiter:
 Frau Schmidt
-Tclefon:
+Telefon:
 449 221 522623
 Telefax:
 +49 221 504073
-Lieferantennr.
+Lieferantennr :
 L-98950
-Anlicferadresse:
-37 Lieferstraße, 80918 Stadt
+Anlieferadresse:
+37 Lieferstraße
+80918 Stadt
 Rechnungsanschrift:
-92 Rechnungsstraße; 98209 Stadt
+92 Rechnungsstraße, 98209 Stadt
 Lieferbedingung:
-Frei Haus
+Frci Haus
 Pos
 Material Bezeichnung
 Liefertermin
@@ -38,7 +38,8 @@ ME
 Preis in €
 Gesamtpreis
 PE
-Drone Mapping
+Drone
+Mapping
 20.09.2025
 Projekt
 1968.84
@@ -51,11 +52,10 @@ Stk
 Brand Design
 18.09.2025
 Projekt
-1983.82
-1983.82
+1983,82
+1983,82
 Gesamtnettowert ohne MwSt.: 10949.55 €
 Delta Vision GmbH
 Bahnhofstraße 65
-Tel: +49 221 522623
-Email: isabel mucller@example.com
-Nr:
+Tel; +49 221 522623
+Email; isabelmueller@example com

@@ -4,14 +4,14 @@ Bestellnummer: INV-1406
 Datum: 26.08.2025
 Tech Media UG
 Isabel Müller
-Weg 3
+Weg
 Müller AG
 50678 Köln
-isabel .mueller@example com
+isabel mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE684614192
-Zeichen Nr.
+Zeichen Nr::
 ZN-227
 Bearbeiter:
 Herr Meier
@@ -24,7 +24,7 @@ L-34695
 Anlieferadresse:
 24 Lieferstraße, 77085 Stadt
 Rechnungsanschrift:
-46 Rechnungsstraße, 86253 Stadt
+46 Rechnungsstraße; 86253 Stadt
 Lieferbedingung:
 Frei Haus
 Pos
@@ -46,7 +46,7 @@ Hosting
 Pauschal
 73.53
 367.64
-Gesamtnettowert ohne MwSt-
+Gesamtnettowert ohne MwSt.
 1788.43 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.

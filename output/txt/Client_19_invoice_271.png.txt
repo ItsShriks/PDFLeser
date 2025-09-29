@@ -1,4 +1,4 @@
-UNIVERSITÄT BONN
+UNIVERSITÄTBONN
 Rechnung
 Bestellnummer: INV-1271
 Datum: 13.09.2025
@@ -9,9 +9,9 @@ Wagner GmbH
 53120 Bonn
 daniel.wagner@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE523070159
-Zeichen Nr:
+Zeichen Nr.-
 ZN-785
 Bearbeiter:
 Frau Schmidt
@@ -22,15 +22,14 @@ Telefax:
 Lieferantennr:
 L-93187
 Anlieferadresse:
-23 Lieferstraße  66528 Stadt
+23 Lieferstraße, 66528 Stadt
 Rechnungsanschrift:
 43 Rechnungsstraße, 59991 Stadt
-Lieferbedingung
+Lieferbedingung:
 DDP
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 UX Design
@@ -43,5 +42,5 @@ Projekt 1068.27
 5341.37
 Gesamtnettowert ohne MwSt.
 6755.80 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

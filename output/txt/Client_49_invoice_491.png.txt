@@ -1,5 +1,6 @@
 Bestellnummer: INV-1491
-Rechnung
+<6
+Rechnung'
 Datum: 25.08.2025
 Beta Solutions AG
 Nina Richter
@@ -7,9 +8,9 @@ Bahnhofstraße 23
 Richter AG
 20095 Hamburg
 nina richter@example. com
-Umsatzsteuer-IdNr.:
+Umsatzsteuer-IdNr.=
 DE857431390
-Zeichen Nr.=
+Zeichen Nr.:
 ZN-141
 Bearbeiter:
 Frau Schmidt
@@ -17,7 +18,7 @@ Telefon:
 +49 221 993259
 Telefax:
 +49 221 517457
-Lieferantennr.=
+Lieferantennr.:
 L-30306
 Anlieferadresse:
 86 Lieferstraße, 68961 Stadt
@@ -52,6 +53,6 @@ Gesamtnettowert ohne MwSt.: 4011.05 €
 Beta Solutions AG
 Bahnhofstraße 23
 Tel: +49 221 993259
-Email: nina.richter@example.com
-GYER) 
-vcus
+Email: nina richter@example. com
+(rer)
+vaH

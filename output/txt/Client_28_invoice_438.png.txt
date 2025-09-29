@@ -1,5 +1,5 @@
 Rechnung
-früh
+fruh
 Bestellnummer: INV-1438
 Datum: 19.08.2025
 Rechnung
@@ -8,19 +8,20 @@ Sina Müller
 Bahnhofstraße 23
 Müller AG
 20095 Hamburg
-sina. mueller@example.com
+sina mueller@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr: =
+Umsatzsteuer-IdNr: :
 DE526951304
-Zeichen Nr: 
+Zeichen
 ZN-674
 Bearbeiter:
 Frau Schmidt
 Telefon:
 +49 221 575603
 Telefax:
-+49 221 750024
-Lieferantennr::
++49
+221 750024
+Lieferantennr :
 L-71187
 Anlieferadresse:
 3 Lieferstraße; 18720 Stadt
@@ -48,5 +49,7 @@ Projekt
 6819.38
 Gesamtnettowert ohne MwSt.: 7023.10 €
 Beta Solutions AG
-Bahnhofstraße 23 = Tel: +49 221 575603
-Email: sina.mueller@example.com
+Bahnhofstraße 23
+Tel: +49 221 575603
+Email: sina mueller@example com
+Nr :

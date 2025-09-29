@@ -1,5 +1,5 @@
 Rechnung
-Falcöder
+falecöder
 Bestellnummer: INV-1163
 Datum: 08.09.2025
 Prime Solutions GmbH
@@ -11,7 +11,7 @@ franziska richter@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE461684630
-Zeichen Nr:
+Zeichen Nr::
 ZN-458
 Bearbeiter:
 Herr Meier
@@ -24,7 +24,8 @@ L-94142
 Anlieferadresse:
 46 Lieferstraße; 60578 Stadt
 Rechnungsanschrift:
-75 Rechnungsstraße, 18279 Stadt
+75 Rechnungsstraße
+18279 Stadt
 Lieferbedingung:
 EXW
 Material

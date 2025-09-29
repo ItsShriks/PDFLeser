@@ -1,5 +1,5 @@
 Rechnung
-[jajjpeod2z
+[jajpcpder
 Bestellnummer: INV-1354
 Datum: 26.08.2025
 Future Tech AG
@@ -7,11 +7,12 @@ Marc Schmidt
 Ring 14
 Schmidt GmbH
 70178 Stuttgart
-marc.schmidt@example. com
+marc
+schmidt@example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr: :
 DE400956975
-Zeichen Nr:
+Zeichen Nr::
 ZN-147
 Bearbeiter:
 Herr Meier
@@ -25,7 +26,7 @@ Anlieferadresse:
 89 Lieferstraße, 41682 Stadt
 Rechnungsanschrift:
 18 Rechnungsstraße, 47238 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Material
 Preis in
@@ -54,4 +55,4 @@ Stunde
 Gesamtnettowert ohne MwSt.
 1917.25 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf:

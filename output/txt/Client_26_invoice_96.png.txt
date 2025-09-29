@@ -1,19 +1,20 @@
 Deutsche
 Rechnung
-2 "
-Bestellnammer; 7N8.2026
+1"
+Bestellnummer: INV-1096
 Telekom
+Datum: 17.08.2025
 Rechnung
 Nova Vision UG
 Sebastian Wagner
 Ring 39
 Wagner GmbH
 44139 Dortmund
-sebastian wagner@example.com
+sebastian.wagner@example. com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE317593683
-Zeichen Nr:
+Zeichen Nr::
 ZN-604
 Bearbeiter:
 Herr Müller
@@ -24,7 +25,7 @@ Telefax:
 Lieferantennr:
 L-80999
 Anlieferadresse:
-23 Lieferstraße, 66230 Stadt
+23 Lieferstraße; 66230 Stadt
 Rechnungsanschrift:
 76 Rechnungsstraße; 37155 Stadt
 Lieferbedingung:
@@ -47,18 +48,19 @@ Photography Session
 Stk
 425.02
 1700.10
-Ul Prototyping
+UI Prototyping
 22.09.2025
 Projekt
 365.05
 1460.20
-Data Reporting
+Data
+Reporting
 30.09.2025
 Projekt
 907.47
 907.47
 Gesamtnettowert ohne MwSt.: 4436.12 €
 Nova Vision UG
-Ring 39
 Tel: +49 221 763364
-Email: sebastian.wagner@example com
+Email: sebastian wagner@example com
+Ring

@@ -1,5 +1,6 @@
 Rechnung
-Bestellnummer: INV-1279 | Datum: 07.09.2025
+Bestellnummer: INV-1279
+Datum: 07.09.2025
 Design & Co
 Sebastian Wagner
 Kreativstraße 9
@@ -9,7 +10,7 @@ sebastian.wagner@example.com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE148760986
-Zeichen Nr:
+Zeichen Nr.:
 ZN-132
 Bearbeiter:
 Frau Schmidt
@@ -20,20 +21,20 @@ Telefax:
 Lieferantennr:
 L-71973
 Anlieferadresse:
-67 Lieferstraße, 82983 Stadt
+Lieferstraße, 82983 Stadt
 Rechnungsanschrift:
 15 Rechnungsstraße, 19713 Stadt
-Lieferbedingung
+Lieferbedingung:
 Frei Haus
 Pos Material Bezeichnung
 Liefertermin
-Menge
-ME
+Menge ME
 Preis in €
 GesamtpreisPE
 Email Campaign
 23.09.2025
-Projekt 165.78
+Projekt
+165.78
 331.56
 Social Media Kampagne
 27.09.2025
@@ -51,6 +52,5 @@ Stk
 Gesamtnettowert ohne MwSt.
 6881.19 €
 Vielen Dank für Ihre Bestellung
-Bitte bewahren Sie diese Rechnung sorgfältig
-(uRs8
-auf.
+Bitte bewahren Sie diese Rechnung sorgfältig auf,
+(Fuis 

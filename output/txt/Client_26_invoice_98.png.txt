@@ -8,11 +8,11 @@ Franziska Richter
 Gasse 11
 Richter AG
 60311 Frankfurt
-franziska richter@example. com
+franziska richter@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr.
+Umsatzsteuer-IdNr::
 DE153880534
-Zeichen Nr:
+Zeichen Nr::
 ZN-767
 Bearbeiter:
 Frau Schmidt
@@ -25,7 +25,8 @@ L-79928
 Anlieferadresse:
 92 Lieferstraße; 60393 Stadt
 Rechnungsanschrift:
-27 Rechnungsstraße, 11377 Stadt
+27 Rechnungsstraße
+11377 Stadt
 Lieferbedingung:
 DDP
 Pos
@@ -41,13 +42,13 @@ Product Photography
 Stk
 540.28
 1620.84
-Domain
-Jahr)
+Domain (1 Jahr)
 25.09.2025
 Jahr
 11.52
 23.05
 Gesamtnettowert ohne MwSt.: 1643.89 €
 Next Solutions OHG
-Gasse 11 _ Tel: +49 221 358759
+Gasse 11
+Tel: +49 221 358759
 Email: franziska richter@example com

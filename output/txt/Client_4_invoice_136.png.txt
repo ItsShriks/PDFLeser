@@ -8,9 +8,9 @@ PLZ
 Stadt: 50668 Köln
 Kunde: Benjamin Bauer
 Kontakt: Bauer GmbH
-Email: benjamin. bauer@example. com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE818201376
-Zeichen Nr .: ZN-384
+Email: benjamin .bauer@example. com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DE818201376
+Zeichen Nr : ZN-384
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 627679
 Telefax: +49 221 189753
@@ -39,5 +39,5 @@ Projekt
 571.96
 2287.83
 Setup
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 3755.91 €

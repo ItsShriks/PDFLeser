@@ -1,32 +1,33 @@
 Deutsche
 Kunde:
-P
-Kevin Becker
-Becker GmbH
+F
+KexieBGchor
 Telekom
-kevin becker@example.com
+kevin becker@example com
 Design & Co
 Kreativstraße 9
 10115 Hamburg
 Bestellnummer:
-1Mesh39g Batum:
+1Meg9g Batum:
 19.08.2025
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr.
 DE658751237
 Zeichen Nr.
 ZN-462
 Bearbeiter
 Herr Müller
 Telefon
-+49 221 257417
++49 221
+257417
 Telefax
 +49 221 551795
 Lieferantennr:
 L-53962
 Anlieferadresse
-18 Lieferstraße; 12611 Stadt
+18 Lieferstraße
+12611 Stadt
 Rechnungsanschrift
-21 Rechnungsstraße, 99415 Stadt
+21 Rechnungsstraße; 99415 Stadt
 Lieferbedingung
 Frei Haus
 Pos
@@ -41,7 +42,7 @@ Beratung
 25.09.2025
 Stunde
 75.77
-227.30
+227,30
 Webseitengestaltung
 03.10.2025
 Stk
@@ -49,7 +50,7 @@ Stk
 1384.38
 Gesamtnettowert ohne MwSt.
 1611.68 €
-Design & Co
-Kreativstraße 9
+Design
+Kreativstraße
 Tel: +49 221 257417
-Email: kevin becker@example com
+Email: kevin beckeroexample com

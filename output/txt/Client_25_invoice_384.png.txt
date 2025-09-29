@@ -1,15 +1,15 @@
 Kunde:
-Falecöder:
-'FescherischoH
-felix fischer@example.com
+falecöder
+FischerischbH
+felix .fischer@example.com
 Beta Tech Solutions AG
 Hauptstraße 90
 10115 Berlin
 Bestellnummer: INV-1384
 20.08.2025
-Umsatzsteucr-IdNr:
+Umsatzsteuer-IdNr.
 DE844961355
-Zeichen Nr.
+Zeichen Nr:
 ZN-439
 Bearbeiter
 Frau Schmidt
@@ -17,47 +17,50 @@ Telefon
 +49 221 451910
 Telefax
 +49 221 425033
-Lieferantennr:
+Lieferantennr.
 L-49603
 Anlieferadresse
-47 Lieferstraße; 69468 Stadt
+47 Licferstraße, 69468
 Rechnungsanschrift
-44 Rechnungsstraße, 22506 Stadt
+44 Rechnungsstraße. 22506 Stadt
 Lieferbedingung
-Frei Haus
+Frci Haus
 Pos
-Material Bezeichnung
+Material
+Bezeichnung
 Liefertermin
-ME
+Menge
+MF
 Preis in €
 Gesamtpreis
-PE
-IT Wartung
+PF
 02.10.2025
 Monat
 309.34
 309.34
-Explaincr Vidco
+Explainer Video
 04.10.2025
-Projekt
+Projckl
 756.91
 3784.54
-UX Rescarch
-25.09.2025
-Projckt
+UX Research
+25,.09,2025
+Projekt
 1061.54
-3184.62
-Online
-Marketing
+3184,62
+Online Marketing
 23.09.2025
 Stk
 277.57
 1387.83
 Gesamtnettowert ohne MwSt.
 8666.33 €
-Beta Tech Solutions AG
+Bela Tech Solutions AG
 Hauptstraße 90
 Tel: +49 221 451910
-Email: felix_fischer@example .com
-Rechgnngatum:
-Menge
+Fuaile Iclix
+fischer@example
+CLl
+Rechnun Datum:
+Stadt
+Wartung

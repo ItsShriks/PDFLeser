@@ -1,14 +1,14 @@
-P~chnurg
+Prshnirg ,
 '2026
 Beta Tech AG
 Sophia Schneider
 Hauptstraße 60
 Schneider AG
 60316 Frankfurt
-sophia .schneider2 @example com
-Umsatzsteuer-IdNr.
+sophia.schneider2@example.com
+Umsatzsteuer-IdNr::
 DE283575628
-Zeichen Nr.
+Zeichen Nr.=
 ZN-408
 Bearbeiter:
 Herr Müller
@@ -16,10 +16,10 @@ Telefon:
 +49 221 976065
 Telefax:
 +49 221 996651
-Lieferantennr.
+Lieferantennr :
 L-14241
 Anlieferadresse:
-94 Lieferstraße; 25350 Stadt
+94 Lieferstraße, 25350 Stadt
 Rechnungsanschrift:
 56 Rechnungsstraße; 55064 Stadt
 Lieferbedingung:
@@ -31,7 +31,7 @@ Menge
 ME
 Preis in €
 Gesamtpreis
-App UI Design
+App Ul Design
 02.10.2025
 Projekt
 1263.16
@@ -46,7 +46,11 @@ Content Management
 Monat
 768.44
 3842.18
-Gesamtnettowert ohne MwSt.: 10892.66 €
+Gesamtnettowert ohne MwSt.
+10892.66 €
 Beta Tech AG
-Hauptstraße 60 _ Tel: +49 221 976065
-Email: sophia.schneider2@example.com
+Hauptstraße 60
+Tel: +49 221 976065
+Email:
+schneider2@example com
+sophia,

@@ -1,17 +1,18 @@
 früh
 Rechnung
-Bestellnummer: INV-1328
+Bestellnummer:
+INV-1328
 Datum: 12.09.2025
 Meine Firma GmbH
 Oliver Bauer
-Musterstraße 1
+Musterstraße
 Bauer GmbH
 12345 Musterstadt
-oliver bauer@example.com
+oliver bauer@example com
 Rechnungsdetails
-Umsatzsteuer-IdNr::
+Umsatzsteuer-IdNr :
 DE503727276
-Zeichen Nr.
+Zeichen Nr::
 ZN-322
 Bearbeiter:
 Frau Schmidt
@@ -53,7 +54,7 @@ Webseitengestaltung
 Stk
 244.06
 976.24
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 9549.44 €
-Vielen Dank für Ihre Bestellung.
-Bitte bewahren Sie diese Rechnung sorgfältig auf:
+Vielen Dank für Ihre Bestellung
+Bitte bewahren Sie diese Rechnung sorgfaltig auf

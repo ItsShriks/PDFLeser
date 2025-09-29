@@ -6,14 +6,14 @@ dortmund
 Datum: 27.08.2025
 Tech Solutions AG
 Lena Schneider
-Technikweg 7
+Technikweg
 Schneider AG
 54321 Berlin
-lena.schneider@example.com
+lena.schneider@example. com
 Rechnungsdetails
 Umsatzsteuer-IdNr:
 DE463242447
-Zeichen Nr:
+Zeichen Nr::
 ZN-338
 Bearbeiter:
 Herr Müller
@@ -52,8 +52,7 @@ Cloud Hosting
 Monat
 75.36
 226.09
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt:.
 820.96 €
 Vielen Dank für Ihren Auftrag
-Bitte bewahren Sie diese Rechnung für Ihre Unterlagen
-auf.
+Bitte bewahren Sie diese Rechnung für Ihre Unterlagen auf;

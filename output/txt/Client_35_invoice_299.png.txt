@@ -1,59 +1,57 @@
-n
 ung
-FG
+H
 mer: INV-1299
-Jm: 17.08.2025
+m: 17.08.2025
 Innovate Media KG
 Isabel Müller
-Hauptstraße 5
+Hauptstraße
 Müller AG
 53113 Bonn
-isabel.mueller@example.com
+isabel mueller@example com
 Umsatzsteuer-IdNr::
 DE637103492
 Zeichen Nr::
 ZN-944
 Bearbeiter:
-Herr Mcicr
+Herr Meier
 Telefon:
 +49 221 937371
 Telefax:
 +49 221 803615
-Lieferantennr:
+Lieferantennr::
 L-92599
 Anlieferadresse:
-65 Lieferstraße; 88234 Stadt
+65 Lieferstraße. 88234 Stadt
 Rechnungsanschrift:
-78 Rechnungsstraße; 92102 Stadt
+78 Rechnungsstraße, 92102 Stadt
 Lieferbedingung:
 EXW
 Pos
 Material Bezeichnung
 Liefertermin
+Menge
 ME
 Preis in €
 Gesamtpreis
-PB
 Webseitengestaltung
-26.09.2025
+26,09.2025
 Stk
 460.62
 921.24
-Server
-22.09.2025
-Projekt
+Server Setup
+22.09,2025
+Projckt
 500.78
-2503.89
+2503,89
 Video Production
 17.09.2025
 Projekt
 468.10
 936.20
 Gesamtnettowert ohne MwSt.: 4361.33 €
-Innovate Media KG
+Innovate
+Media KG
 Hauptstraße
 Tel: +49 221 937371
-Email: isabel.mueller@example.com
-ÖLN
-Menge
-Setup
+Email: isabelmuclleraexample com
+KKÖLN

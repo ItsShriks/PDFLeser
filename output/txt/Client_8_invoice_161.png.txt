@@ -1,19 +1,19 @@
 Deutsche
 Rechnung
-1
+F
 Bestellnummer: INV-1161
 Telekom
 Datum: 29.08.2025
 Next Consulting GmbH
 Alexander Fischer
-Platz 7
+Platz
 Fischer GmbH
 70179 Stuttgart
-alexander: fischer@example com
+alexander fischer@example com
 Rechnungsdetails
 Umsatzsteuer-Identifikationsnummer (Ust-IdNr:):
 DE331663889
-Zeichen Nr:
+Zeichen Nr::
 ZN-162
 Bearbeiter:
 Herr Müller
@@ -48,5 +48,5 @@ Fotografie
 Stk
 458.80
 2293.98
-Gesamtnettowert ohne MwSt
+Gesamtnettowert ohne MwSt.
 4011.77 €

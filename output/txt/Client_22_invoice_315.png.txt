@@ -1,19 +1,19 @@
 Kunde:
 Simon Schmidt
 Schmidt GmbH
-simon.schmidt@example.com
+simon schmidt@example com
 Innovate Solutions UG
 Hauptstraße 89
 10179 Berlin
 Bestellnummer:
-1Me9h9u Batum:-
+1e99yn$
 09.09.2025
-Umsatzsteuer-IdNr:
+Umsatzsteuer-IdNr.
 DE488655764
 Zeichen Nr.
 ZN-333
 Bearbeiter
-Frau Schmidt
+Schmidt
 Telefon
 +49 221 190487
 Telefax
@@ -21,7 +21,8 @@ Telefax
 Lieferantennr:
 L-74440
 Anlieferadresse
-82 Lieferstraße; 30436 Stadt
+82 Lieferstraße
+30436 Stadt
 Rechnungsanschrift
 89 Rechnungsstraße; 56517 Stadt
 Lieferbedingung
@@ -48,10 +49,13 @@ Machine Learning Modell
 03.10.2025
 Projekt
 2098.55
-8394.18
+8394,18
 Gesamtnettowert ohne MwSt.
 9766.38 €
-Innovate Solutions UG -= Hauptstraße 89
+Innovate Solutions UG 
+Hauptstraße 89
 Tel: +49 221 190487
-Email: simon. schmidt@example. com
-(GuRs 
+Email: simon schmidt@example com
+(uRSe
+Batum:
+Frau

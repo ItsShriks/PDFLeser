@@ -1,13 +1,13 @@
 unde:
 BOSCH
-m Fischer
-ischer GmbH
-tim fischer@example.com
+Fischer
+scher GmbH
+tim.fischer@example. com
 Prime Media GmbH
 Allee 21
 04111 Leipzig
 Bestellnummer:
-IReqBu Batum: 
+IRveqhggnBatum:
 31.08.2025
 Umsatzsteuer-IdNr.
 DE988752968
@@ -24,13 +24,13 @@ L-68044
 Anlieferadresse
 68 Lieferstraße; 55083 Stadt
 Rechnungsanschrift
-Rechnungsstraße, 54473 Stadt
+Rechnungsstraße
+54473 Stadt
 Lieferbedingung
 DDP
 Pos
 Material Bezeichnung
 Liefertermin
-Menge
 ME
 Preis in €
 Gesamtpreis
@@ -46,10 +46,10 @@ Stk
 121.99
 365.97
 Print Design
-04.10.2025
+04,10.2025
 Stk
 267.98
-1071.92
+1071,92
 Datenanalyse
 27.09.2025
 Projekt
@@ -61,3 +61,4 @@ Prime Media GmbH
 Allee 21
 Tel: +49 221 550581
 Email: tim fischer@example com
+Menge

@@ -1,4 +1,4 @@
-UNIVERSITÄT BONN
+UNIVERSITÄTBONN
 Rechnung
 Bestellnummer: INV-1213
 Datum: 20.08.2025
@@ -7,13 +7,14 @@ Leon Bauer
 Platz 27
 Bauer GmbH
 70176 Stuttgart
-leon.bauer@example.com
+leon bauerc
+example.com
 Rechnungsdetails
-Umsatzsteuer-IdNr :
+Umsatzsteuer-IdNr::
 DE465679748
-Zeichen Nr.
+Zeichen Nr:
 ZN-919
-Bearbeiter:
+Bearbeiter;
 Herr Meier
 Telefon:
 +49 221 594930
@@ -51,5 +52,5 @@ Stk
 687.07
 Gesamtnettowert ohne MwSt.
 2998.10 €
-Vielen Dank für Ihre Bestellung.
+Vielen Dank für Ihre Bestellung_
 Bitte bewahren Sie diese Rechnung sorgfältig auf.

@@ -1,12 +1,12 @@
 Kunde:
-Falecöder
-Rrantas Ka Richter
+fallzcöder
+Rranzes Kac Richter
 franziska richter@example com
 Delta Media GmbH
 Bahnhofstraße 28
 40217 Düsseldorf
 Bestellnummer:
-IReghBy Batum:~
+IRveqhgunPBatum:
 03.09.2025
 Umsatzsteuer-IdNr.
 DE116353325
@@ -23,7 +23,7 @@ L-21037
 Anlieferadresse
 90 Lieferstraße; 33853 Stadt
 Rechnungsanschrift
-59 Rechnungsstraße, 22843 Stadt
+59 Rechnungsstraße; 22843 Stadt
 Lieferbedingung
 DDP
 Pos

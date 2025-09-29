@@ -2,7 +2,7 @@ Rechnung
 BOSCH
 Bestellnummer: INV-1240
 Datum: 01.09.2025
-Next Consulting GmbH
+Consulting GmbH
 Philipp Fischer
 Platz
 Fischer GmbH
@@ -15,16 +15,17 @@ Zeichen Nr:
 ZN-783
 Bearbeiter:
 Frau Schmidt
-Telefon:
+Telefon;
 +49 221 889927
 Telefax:
 +49 221 809180
 Lieferantennr:
 L-60130
 Anlieferadresse:
-55 Lieferstraße; 51864 Stadt
+55 Lieferstraße
+51864 Stadt
 Rechnungsanschrift:
-45 Rechnungsstraße; 12736 Stadt
+45 Rechnungsstraße, 12736 Stadt
 Lieferbedingung:
 EXW
 Material
@@ -41,7 +42,8 @@ Webseitengestaltung
 Stk
 323.98
 647.96
-Video Editing
+Video
+Editing
 16.09.2025
 Projekt
 806.28
@@ -51,10 +53,12 @@ Email Campaign
 Projekt
 564.20
 2256.78
-App Entwicklung
+App
+Entwicklung
 27.09.2025
 Projekt
 1136.35
 2272.69
 Gesamtnettowert ohne MwSt.
 7596.27 €
+Next

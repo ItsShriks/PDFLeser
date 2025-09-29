@@ -1,5 +1,5 @@
 Deutsche
-P
+1
 Telekom
 Rechnung
 Bestellnummer: INV-1137
@@ -10,9 +10,9 @@ PLZ
 Stadt: 70179 Stuttgart
 Kunde: Claudia Schneider
 Kontakt: Schneider AG
-Email: claudia .schneider@example com
-Umsatzsteuer-Identifikationsnummer (Ust-IdNr.): DE195908344
-Zeichen Nr .: ZN-186
+Email: claudia. schneider@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr. ): DEl95908344
+Zeichen Nr : ZN-186
 Bearbeiter: Frau Schmidt
 Telefon: +49 221 859210
 Telefax: +49 221 585945
@@ -42,5 +42,5 @@ Projekt
 1921.12
 5763.37
 Entwicklung
-Gesamtnettowert ohne MwSt.
+Gesamtnettowert ohne MwSt
 8921.17 €
