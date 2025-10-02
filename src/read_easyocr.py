@@ -27,7 +27,7 @@ def setup_logger(output_dir):
     logging.getLogger("").addHandler(console)
 
 
-def compress_image(input_path, compressed_path, max_dpi=10, scale_factor=0.4):
+def compress_image(input_path, compressed_path, max_dpi=72, scale_factor=0.6):
     image = Image.open(input_path)
     new_size = (int(image.width * scale_factor), int(image.height * scale_factor))
     resized_image = image.resize(new_size, Image.Resampling.LANCZOS)
@@ -61,9 +61,24 @@ def draw_bboxes(image_path, result, output_path):
     logging.info(f"Saved bbox image with text to {output_path}")
 
 
-def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
+def apply_otsu_threshold(image_path, otsu_path):
+    image = cv2.imread(image_path, cv2.IMREAD_GRAYSCALE)
+    if image is None:
+        logging.error(f"Failed to load image {image_path} for OTSU thresholding")
+        return None
+    _, thresh = cv2.threshold(image, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+    cv2.imwrite(otsu_path, thresh)
+    logging.info(f"Saved OTSU thresholded image to {otsu_path}")
+    return otsu_path
+
+
+def process_file(
+    reader, input_path, output_path, bbox_dir=None, compress=True, otsu=False
+):
     logging.info(f"Started processing {input_path}")
     start_time = time.time()
+
+    image_for_ocr = input_path
 
     if compress:
         base_name = os.path.basename(input_path)
@@ -72,8 +87,17 @@ def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
         )
         compress_image(input_path, temp_compressed_path)
         image_for_ocr = temp_compressed_path
-    else:
-        image_for_ocr = input_path
+
+    if otsu:
+        base_name = os.path.basename(image_for_ocr)
+        temp_otsu_path = os.path.join(os.path.dirname(output_path), "otsu_" + base_name)
+        otsu_path = apply_otsu_threshold(image_for_ocr, temp_otsu_path)
+        if otsu_path:
+            if compress and os.path.exists(temp_compressed_path):
+                os.remove(
+                    temp_compressed_path
+                )  # remove compressed if otsu overrides it
+            image_for_ocr = otsu_path
 
     result = reader.readtext(image_for_ocr, detail=1)
     with open(output_path, "w", encoding="utf-8") as f:
@@ -89,8 +113,11 @@ def process_file(reader, input_path, output_path, bbox_dir=None, compress=True):
     elapsed = time.time() - start_time
     logging.info(f"Finished processing {input_path} in {elapsed:.2f} seconds")
 
+    # Clean up temporary files
     if compress and os.path.exists(temp_compressed_path):
         os.remove(temp_compressed_path)
+    if otsu and os.path.exists(temp_otsu_path):
+        os.remove(temp_otsu_path)
 
     return elapsed
 
@@ -147,6 +174,19 @@ def main():
         "--index",
         action="store_true",
         help="Create index.csv with summary of OCR results",
+    )
+
+    # Add new optional argument --verbose to enable verbose logging
+    parser.add_argument(
+        "--verbose",
+        action="store_true",
+        help="Enable verbose logging",
+    )
+
+    parser.add_argument(
+        "--otsu",
+        action="store_true",
+        help="Apply OTSU thresholding preprocessing to images before OCR",
     )
 
     args = parser.parse_args()
