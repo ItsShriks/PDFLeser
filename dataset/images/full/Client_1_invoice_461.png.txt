@@ -1,0 +1,51 @@
+früh
+Rechnung
+Bestellnummer: INV-1461
+Datum: 17.08.2025
+Firma: Future Media AG
+Adresse: Ring 6
+PLZ / Stadt: 80332 München
+Kunde: David Becker
+Kontakt: Becker GmbH
+Email: david.becker@example.com
+Umsatzsteuer-Identifikationsnummer (Ust-IdNr ): DE188644060
+Zeichen Nr:.: ZN-378
+Bearbeiter: Herr Meier
+Telefon: +49 221 105409
+Telefax: +49 221 492215
+Lieferantennr: L-29098
+Anlieferadresse: 91 Lieferstraße; 98510 Stadt
+Rechnungsanschrift: 14 Rechnungsstraße; 38196 Stadt
+Lieferbedingung: DDP
+Material
+Preis in
+Pos
+Liefertermin
+Menge
+ME
+Gesamtpreis
+PE
+Bezeichnung
+Drohnenaufnahmen
+16.09.2025
+Stunde
+469.32
+938.64
+2
+Explainer Video
+28.09.2025
+Projekt
+587.32
+2349.30
+Server Einrichtung
+23.09.2025
+Projekt
+1047.52
+4190.09
+Brand Design
+30.09.2025
+Projekt
+673.72
+3368.62
+Gesamtnettowert ohne MwSt
+10846.65 €
