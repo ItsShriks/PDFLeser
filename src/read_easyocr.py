@@ -35,7 +35,7 @@ def setup_logger(output_dir, verbose=False):
 # ===============================
 # Network Monitoring
 # ===============================
-def monitor_network_activity(interval=0.01, stop_event=None):
+def monitor_network_activity(interval=0.001, stop_event=None):
     """Continuously monitor active network connections for this process."""
     while not stop_event.is_set():
         conns = psutil.net_connections(kind="inet")
