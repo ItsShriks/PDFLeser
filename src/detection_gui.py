@@ -4,8 +4,8 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from PySide6.QtCore import QSize, Qt
-from PySide6.QtGui import QImage, QPixmap
+from PySide6.QtCore import QPointF, QSize, Qt
+from PySide6.QtGui import QImage, QPixmap, QTransform
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
@@ -38,6 +38,115 @@ except ImportError as e:
 SUPPORTED_IMAGE_EXTENSIONS = [".png", ".jpeg", ".jpg"]
 
 
+class ZoomPanViewer(QLabel):
+    """A QLabel subclass to display a QPixmap with zoom and pan capabilities."""
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setMouseTracking(True)
+        self.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Ignored)
+        self.original_pixmap = QPixmap()
+        self.scale_factor = 1.0
+        self.pan_start_point = QPointF()
+        self.is_panning = False
+        self.offset = QPointF(0, 0)
+        self.setText("Image Placeholder")
+
+    def setPixmap(self, pixmap):
+        self.original_pixmap = pixmap
+        # Reset transforms on new image load
+        self.scale_factor = 1.0
+        self.offset = QPointF(0, 0)
+        self.update_transform()
+
+    def update_transform(self):
+        if self.original_pixmap.isNull():
+            self.clear()
+            self.setFixedSize(QSize(0, 0))
+            return
+
+        # 1. Scaling
+        scaled_width = int(self.original_pixmap.width() * self.scale_factor)
+        scaled_height = int(self.original_pixmap.height() * self.scale_factor)
+
+        scaled_pixmap = self.original_pixmap.scaled(
+            scaled_width,
+            scaled_height,
+            Qt.AspectRatioMode.KeepAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        )
+
+        # 2. Translation (Pan)
+        transform = QTransform()
+        transform.translate(self.offset.x(), self.offset.y())
+        transformed_pixmap = scaled_pixmap.transformed(
+            transform, Qt.TransformationMode.SmoothTransformation
+        )
+
+        # Update the QLabel
+        super().setPixmap(transformed_pixmap)
+
+        # Set the label size to the transformed pixmap size directly (Fixes TypeError)
+        self.setFixedSize(transformed_pixmap.size())
+
+    def wheelEvent(self, event):
+        # Zoom functionality
+        zoom_in_factor = 1.25
+        zoom_out_factor = 1 / zoom_in_factor
+
+        if event.angleDelta().y() > 0:
+            self.scale_factor *= zoom_in_factor
+        else:
+            self.scale_factor *= zoom_out_factor
+
+        # Clamp scale between 0.1 and 10.0
+        self.scale_factor = max(0.1, min(10.0, self.scale_factor))
+
+        self.update_transform()
+
+        # Call adjustSize() on the label itself
+        self.adjustSize()
+        event.accept()
+
+    def mousePressEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton:
+            self.is_panning = True
+            self.pan_start_point = event.position()
+            self.setCursor(Qt.CursorShape.ClosedHandCursor)
+            event.accept()
+
+    def mouseReleaseEvent(self, event):
+        if event.button() == Qt.MouseButton.LeftButton:
+            self.is_panning = False
+            self.setCursor(Qt.CursorShape.ArrowCursor)
+            event.accept()
+
+    def mouseMoveEvent(self, event):
+        if self.is_panning:
+            delta = event.position() - self.pan_start_point
+
+            # Update the offset based on the mouse movement
+            self.offset += delta
+            self.pan_start_point = event.position()
+            self.update_transform()
+
+            # Manually adjust scrollbar positions for panning effect
+            if (
+                self.parent()
+                and self.parent().parent()
+                and isinstance(self.parent().parent(), QScrollArea)
+            ):
+                scroll_area = self.parent().parent()
+                h_bar = scroll_area.horizontalScrollBar()
+                v_bar = scroll_area.verticalScrollBar()
+
+                # Move scrollbars opposite to mouse movement (panning effect)
+                h_bar.setValue(h_bar.value() - int(delta.x()))
+                v_bar.setValue(v_bar.value() - int(delta.y()))
+            event.accept()
+
+
 class LayoutDetectionApp(QMainWindow):
     def __init__(self):
         super().__init__()
@@ -49,6 +158,9 @@ class LayoutDetectionApp(QMainWindow):
         self.current_image_index = -1
         self.current_directory = None
         self.current_model_type = None
+        self.last_detected_pil_image = (
+            None  # Store the last successful detection result
+        )
 
         self._create_widgets()
         self._create_layouts()
@@ -79,37 +191,28 @@ class LayoutDetectionApp(QMainWindow):
         self.next_button = QPushButton("Next >>")
         self.prev_button.setEnabled(False)
         self.next_button.setEnabled(False)
+
         self.save_checkbox = QCheckBox("Save Output Image")
         self.save_checkbox.setChecked(False)
-
-        # --- Image Displays (Labels inside Scroll Areas) ---
-        self.original_pixmap_label = QLabel("Original Image Placeholder")
-        self.original_pixmap_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-
-        # --- FIX 1: Change QSizePolicy to Preferred/Expanding instead of Ignored
-        # Ignored can interfere with QScrollArea's size negotiation.
-        self.original_pixmap_label.setSizePolicy(
-            QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Preferred
+        self.save_checkbox.setToolTip(
+            "If checked, the detected image will be saved to a new 'output' subfolder inside the selected Image Directory."
         )
 
-        self.detected_pixmap_label = QLabel("Detected Layout Placeholder")
-        self.detected_pixmap_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        # --- Image Displays (Using the new ZoomPanViewer) ---
+        self.original_pixmap_label = ZoomPanViewer()
+        self.original_pixmap_label.setText("Original Image Placeholder")
 
-        # --- FIX 1: Change QSizePolicy to Preferred/Expanding instead of Ignored
-        self.detected_pixmap_label.setSizePolicy(
-            QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Preferred
-        )
+        self.detected_pixmap_label = ZoomPanViewer()
+        self.detected_pixmap_label.setText("Detected Layout Placeholder")
 
-        # Scroll Areas
+        # Scroll Areas (Fixed alignment)
         self.original_scroll_area = QScrollArea()
         self.original_scroll_area.setWidgetResizable(True)
-        # --- FIX 2 (Alignment): Center the contents of the scroll area ---
         self.original_scroll_area.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.original_scroll_area.setWidget(self.original_pixmap_label)
 
         self.detected_scroll_area = QScrollArea()
         self.detected_scroll_area.setWidgetResizable(True)
-        # --- FIX 2 (Alignment): Center the contents of the scroll area ---
         self.detected_scroll_area.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.detected_scroll_area.setWidget(self.detected_pixmap_label)
 
@@ -161,6 +264,16 @@ class LayoutDetectionApp(QMainWindow):
         self.run_detection_button.clicked.connect(self.run_detection)
         self.prev_button.clicked.connect(lambda: self.navigate_image(-1))
         self.next_button.clicked.connect(lambda: self.navigate_image(1))
+        self.resizeEvent = self.on_resize
+
+    def on_resize(self, event):
+        # When the window resizes, manually trigger transform updates
+        if not self.original_pixmap_label.original_pixmap.isNull():
+            self.original_pixmap_label.update_transform()
+        if not self.detected_pixmap_label.original_pixmap.isNull():
+            self.detected_pixmap_label.update_transform()
+
+        super().resizeEvent(event)
 
     def select_directory(self):
         dir_path = QFileDialog.getExistingDirectory(self, "Select Image Directory")
@@ -203,10 +316,7 @@ class LayoutDetectionApp(QMainWindow):
             self.original_pixmap_label.clear()
             self.detected_pixmap_label.clear()
             self.detected_pixmap_label.setText("Detected Layout Placeholder")
-
-            # Reset the detected image size placeholder label
-            self.detected_pixmap_label.setFixedSize(QSize(0, 0))
-            self.detected_pixmap_label.setMinimumSize(QSize(0, 0))
+            self.last_detected_pil_image = None  # Reset detected image
 
             if self.image_files:
                 self.load_current_image()
@@ -245,38 +355,28 @@ class LayoutDetectionApp(QMainWindow):
         self.run_detection_button.setEnabled(is_ready)
 
     def load_current_image(self):
-        """Loads and displays the current image file, scaled to fit the view."""
-        if self.image_files and 0 <= self.current_image_index < len(self.image_files):
-            img_path = self.image_files[self.current_image_index]
-            pixmap = QPixmap(str(img_path))
-
-            # --- Fix for Distortion: Scale Pixmap to fit ScrollArea viewport and set QLabel size ---
-            viewport_size = self.original_scroll_area.viewport().size()
-            scaled_pixmap = pixmap.scaled(
-                viewport_size,
-                Qt.AspectRatioMode.KeepAspectRatio,
-                Qt.TransformationMode.SmoothTransformation,
-            )
-
-            self.original_pixmap_label.setPixmap(scaled_pixmap)
-            # Set the label size to the scaled pixmap size (CRUCIAL for QScrollArea behavior)
-            self.original_pixmap_label.setFixedSize(scaled_pixmap.size())
-            # -----------------------------------------------------------------------------
-
-            self.detected_pixmap_label.clear()
-            self.detected_pixmap_label.setText("Detected Layout\n(Run detection first)")
-
-            # Reset detected image size to placeholder size
-            self.detected_pixmap_label.setFixedSize(QSize(0, 0))
-
-            self._update_navigation_buttons()
-            self.status_label.setText(
-                f"Status: Loaded {img_path.name} ({self.current_image_index + 1}/{len(self.image_files)})"
-            )
-        else:
+        """Loads and displays the current image file."""
+        if not self.image_files or not (
+            0 <= self.current_image_index < len(self.image_files)
+        ):
             self.original_pixmap_label.setText("No Image Loaded")
             self.detected_pixmap_label.setText("No Image Loaded")
             self._update_navigation_buttons()
+            return
+
+        img_path = self.image_files[self.current_image_index]
+        pixmap = QPixmap(str(img_path))
+
+        self.original_pixmap_label.setPixmap(pixmap)
+
+        self.detected_pixmap_label.clear()
+        self.detected_pixmap_label.setText("Detected Layout\n(Run detection first)")
+        self.last_detected_pil_image = None  # Reset detected image
+
+        self._update_navigation_buttons()
+        self.status_label.setText(
+            f"Status: Loaded {img_path.name} ({self.current_image_index + 1}/{len(self.image_files)})"
+        )
 
     def _update_navigation_buttons(self):
         if not self.image_files:
@@ -309,6 +409,7 @@ class LayoutDetectionApp(QMainWindow):
             )
             QApplication.processEvents()
 
+            # --- Perform Detection ---
             if self.current_model_type == "Custom_YOLO":
                 model = YOLO(model_input)
                 results = model.predict(
@@ -317,6 +418,7 @@ class LayoutDetectionApp(QMainWindow):
 
                 if results and hasattr(results[0], "plot"):
                     img_np_bgr = results[0].plot()
+                    # YOLO's plot output is BGR numpy array; convert to PIL RGB
                     result_pil_img = Image.fromarray(img_np_bgr[..., ::-1])
                     model_name_for_save = Path(model_input).name
                 else:
@@ -324,10 +426,14 @@ class LayoutDetectionApp(QMainWindow):
                         "Custom YOLO model did not return plottable results."
                     )
             else:
+                # This calls your layout_detector.py function
                 result_pil_img: Image.Image = self.detector.detect_layout(
                     self.current_model_type, img_path
                 )
+            # --- End Detection ---
 
+            # --- Store the correct PIL image result and display it immediately ---
+            self.last_detected_pil_image = result_pil_img
             self.display_detected_image(result_pil_img)
 
             if self.save_checkbox.isChecked():
@@ -344,27 +450,34 @@ class LayoutDetectionApp(QMainWindow):
             print(f"ERROR: {e}")
 
     def display_detected_image(self, pil_image: Image.Image):
-        """Converts a PIL Image to QPixmap and displays it, scaled to fit the view."""
-        data = pil_image.convert("RGB").tobytes("raw", "RGB")
+        """Converts a PIL Image to QPixmap and displays it in the detected viewer."""
+        # Ensure image is in RGB format for consistent QImage conversion
+        rgb_image = pil_image.convert("RGB")
+        data = rgb_image.tobytes("raw", "RGB")
+
+        # Create QImage directly from the raw data buffer, explicitly setting bytesPerLine (stride)
         qimage = QImage(
-            data, pil_image.size[0], pil_image.size[1], QImage.Format.Format_RGB888
+            data,
+            rgb_image.size[0],
+            rgb_image.size[1],
+            rgb_image.size[0] * 3,  # Stride: width * 3 bytes (RGB)
+            QImage.Format.Format_RGB888,
         )
+
         pixmap = QPixmap.fromImage(qimage)
 
-        # --- Fix for Distortion: Scale the Pixmap to fit the ScrollArea viewport and set QLabel size ---
-        viewport_size = self.detected_scroll_area.viewport().size()
-        scaled_pixmap = pixmap.scaled(
-            viewport_size,
-            Qt.AspectRatioMode.KeepAspectRatio,
-            Qt.TransformationMode.SmoothTransformation,
-        )
-
-        self.detected_pixmap_label.setPixmap(scaled_pixmap)
-        # Set the label size to the scaled pixmap size (CRUCIAL)
-        self.detected_pixmap_label.setFixedSize(scaled_pixmap.size())
-        # -------------------------------------------------------------------------------------
+        # Set new image in the ZoomPanViewer, which handles display and resets zoom/pan
+        self.detected_pixmap_label.setPixmap(pixmap)
 
     def save_detected_image(self, pil_image: Image.Image, model_name: str):
+        # We rely on pil_image being the correct, current result passed from run_detection
+        if not pil_image:
+            self.status_label.setText(
+                self.status_label.text()
+                + " ERROR: No detected image available to save."
+            )
+            return
+
         if not self.current_directory:
             return
 
@@ -388,6 +501,12 @@ class LayoutDetectionApp(QMainWindow):
 
 if __name__ == "__main__":
     Path("./models").mkdir(exist_ok=True)
+    # Environment variable setting is helpful for PySide/Qt on macOS
+    if sys.platform == "darwin":
+        base_path = os.path.dirname(os.path.abspath(sys.executable))
+        plugin_path = str(Path(base_path).parent / "lib/PySide6/plugins/platforms")
+        os.environ["QT_QPA_PLATFORM_PLUGIN_PATH"] = plugin_path
+
     app = QApplication(sys.argv)
     window = LayoutDetectionApp()
     window.show()
