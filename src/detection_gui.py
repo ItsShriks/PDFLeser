@@ -4,8 +4,8 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from PySide6.QtCore import QPointF, QSize, Qt
-from PySide6.QtGui import QImage, QPixmap, QTransform
+from PySide6.QtCore import QPointF, QSize, Qt, Signal
+from PySide6.QtGui import QImage, QKeySequence, QPixmap, QTransform
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (
     QLabel,
     QLineEdit,
     QMainWindow,
+    QMessageBox,
     QPushButton,
     QScrollArea,
     QSizePolicy,
@@ -28,7 +29,7 @@ sys.path.append(str(Path(__file__).resolve().parent))
 # -------------------------------------------
 
 try:
-    from layout_detector import LayoutDetector
+    from detector import LayoutDetector
 except ImportError as e:
     print(f"Error: Could not import 'LayoutDetector'. Details: {e}")
     sys.exit(1)
@@ -37,9 +38,20 @@ except ImportError as e:
 # --- Configuration ---
 SUPPORTED_IMAGE_EXTENSIONS = [".png", ".jpeg", ".jpg"]
 
+# Paths relative to the script's location (/Users/shrikar/Padh_Lo/src)
+# Project root is '..' from the 'src' directory
+MODEL_DIR_PATH = Path(__file__).resolve().parent.parent / "Models"
+OUTPUT_FOLDER_NAME = (
+    "output"  # This folder is created inside the selected Image Directory
+)
+# -------------------------
+
 
 class ZoomPanViewer(QLabel):
     """A QLabel subclass to display a QPixmap with zoom and pan capabilities."""
+
+    # Signal emitted when the scale factor changes
+    zoom_changed = Signal(float)
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -47,7 +59,7 @@ class ZoomPanViewer(QLabel):
         self.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Ignored)
         self.original_pixmap = QPixmap()
-        self.scale_factor = 1.0
+        self.scale_factor = 0.2
         self.pan_start_point = QPointF()
         self.is_panning = False
         self.offset = QPointF(0, 0)
@@ -56,7 +68,7 @@ class ZoomPanViewer(QLabel):
     def setPixmap(self, pixmap):
         self.original_pixmap = pixmap
         # Reset transforms on new image load
-        self.scale_factor = 1.0
+        self.scale_factor = 0.2
         self.offset = QPointF(0, 0)
         self.update_transform()
 
@@ -64,6 +76,7 @@ class ZoomPanViewer(QLabel):
         if self.original_pixmap.isNull():
             self.clear()
             self.setFixedSize(QSize(0, 0))
+            self.zoom_changed.emit(0.0)
             return
 
         # 1. Scaling
@@ -87,13 +100,18 @@ class ZoomPanViewer(QLabel):
         # Update the QLabel
         super().setPixmap(transformed_pixmap)
 
-        # Set the label size to the transformed pixmap size directly (Fixes TypeError)
+        # Set the label size to the transformed pixmap size directly
         self.setFixedSize(transformed_pixmap.size())
+
+        # Emit the current zoom factor
+        self.zoom_changed.emit(self.scale_factor)
 
     def wheelEvent(self, event):
         # Zoom functionality
         zoom_in_factor = 1.25
         zoom_out_factor = 1 / zoom_in_factor
+
+        old_scale = self.scale_factor
 
         if event.angleDelta().y() > 0:
             self.scale_factor *= zoom_in_factor
@@ -103,10 +121,10 @@ class ZoomPanViewer(QLabel):
         # Clamp scale between 0.1 and 10.0
         self.scale_factor = max(0.1, min(10.0, self.scale_factor))
 
-        self.update_transform()
+        if old_scale != self.scale_factor:
+            self.update_transform()
+            self.adjustSize()
 
-        # Call adjustSize() on the label itself
-        self.adjustSize()
         event.accept()
 
     def mousePressEvent(self, event):
@@ -153,14 +171,13 @@ class LayoutDetectionApp(QMainWindow):
         self.setWindowTitle("ML Document Layout Viewer")
         self.setGeometry(100, 100, 1600, 950)
 
-        self.detector = LayoutDetector()
+        # Pass the desired model directory path to the detector
+        self.detector = LayoutDetector(model_dir_path=MODEL_DIR_PATH)
         self.image_files = []
         self.current_image_index = -1
         self.current_directory = None
         self.current_model_type = None
-        self.last_detected_pil_image = (
-            None  # Store the last successful detection result
-        )
+        self.last_detected_pil_image = None
 
         self._create_widgets()
         self._create_layouts()
@@ -172,10 +189,11 @@ class LayoutDetectionApp(QMainWindow):
         """Initializes all necessary GUI components."""
 
         # --- Input Controls ---
-        self.model_path_label = QLabel("Model File (.pt or Name):")
+        self.model_path_label = QLabel("Model:")
         self.model_path_edit = QLineEdit("Yolo11")
         self.model_path_edit.setPlaceholderText("Enter path or DETR/Yolo11/Yolo8")
         self.model_button = QPushButton("Browse Model")
+        self.model_button.setShortcut(QKeySequence(Qt.Modifier.CTRL | Qt.Key.Key_M))
 
         self.directory_label = QLabel("Image Directory:")
         self.directory_edit = QLineEdit()
@@ -183,20 +201,43 @@ class LayoutDetectionApp(QMainWindow):
             "Enter path to directory containing images"
         )
         self.directory_button = QPushButton("Browse Directory")
+        self.directory_button.setShortcut(QKeySequence(Qt.Modifier.CTRL | Qt.Key.Key_D))
 
         # Run, Navigation, and Save
-        self.run_detection_button = QPushButton("Run Detection")
+        self.run_detection_button = QPushButton("▶ Run Detection")
+        self.run_detection_button.setShortcut(QKeySequence(Qt.Key.Key_Return))
         self.run_detection_button.setEnabled(False)
+
+        # Navigation buttons with shortcuts
         self.prev_button = QPushButton("<< Previous")
+        self.prev_button.setShortcut(QKeySequence(Qt.Key.Key_Less))
         self.next_button = QPushButton("Next >>")
+        self.next_button.setShortcut(QKeySequence(Qt.Key.Key_Greater))
         self.prev_button.setEnabled(False)
         self.next_button.setEnabled(False)
 
         self.save_checkbox = QCheckBox("Save Output Image")
         self.save_checkbox.setChecked(False)
         self.save_checkbox.setToolTip(
-            "If checked, the detected image will be saved to a new 'output' subfolder inside the selected Image Directory."
+            f"If checked, the detected image will be saved to a new '{OUTPUT_FOLDER_NAME}' subfolder inside the selected Image Directory."
         )
+
+        # --- Zoom Level Indicators ---
+        self.original_zoom_label = QLabel("Zoom: 100%")
+        self.original_zoom_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.detected_zoom_label = QLabel("Zoom: 100%")
+        self.detected_zoom_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        # -----------------------------
+
+        # --- Dedicated Zoom Controller Buttons for Original Image ---
+        self.original_zoom_in_btn = QPushButton("Zoom In (+)")
+        self.original_zoom_out_btn = QPushButton("Zoom Out (-)")
+        self.original_zoom_reset_btn = QPushButton("Reset")
+
+        # --- Dedicated Zoom Controller Buttons for Detected Image ---
+        self.detected_zoom_in_btn = QPushButton("Zoom In (+)")
+        self.detected_zoom_out_btn = QPushButton("Zoom Out (-)")
+        self.detected_zoom_reset_btn = QPushButton("Reset")
 
         # --- Image Displays (Using the new ZoomPanViewer) ---
         self.original_pixmap_label = ZoomPanViewer()
@@ -216,7 +257,9 @@ class LayoutDetectionApp(QMainWindow):
         self.detected_scroll_area.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.detected_scroll_area.setWidget(self.detected_pixmap_label)
 
-        self.status_label = QLabel("Status: Ready.")
+        # --- STATUS LABEL CHANGE: Added shortcut hint ---
+        self.status_label = QLabel("Status: 🟢 Ready (Press Alt/Option for Info)")
+        self.status_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
     def _create_layouts(self):
         """Sets up the layout of the widgets."""
@@ -231,18 +274,49 @@ class LayoutDetectionApp(QMainWindow):
         control_layout.addWidget(self.directory_label, 1, 0)
         control_layout.addWidget(self.directory_edit, 1, 1, 1, 2)
         control_layout.addWidget(self.directory_button, 1, 3)
-        control_layout.addWidget(self.run_detection_button, 0, 4, 2, 1)
+
+        # Run Detection button placement
+        control_layout.addWidget(self.run_detection_button, 1, 4)
+
+        control_layout.setColumnStretch(1, 4)
+        control_layout.setColumnStretch(2, 4)
+        control_layout.setColumnStretch(3, 1)
+        control_layout.setColumnStretch(4, 2)
+
         main_layout.addLayout(control_layout)
         main_layout.addSpacing(15)
 
         # 2. Image Display Area (Scroll Areas)
-        image_layout = QHBoxLayout()
-        image_layout.addWidget(self.original_scroll_area)
-        image_layout.addWidget(self.detected_scroll_area)
-        main_layout.addLayout(image_layout)
+        image_views_layout = QHBoxLayout()
+        image_views_layout.addWidget(self.original_scroll_area, 1)
+        image_views_layout.addWidget(self.detected_scroll_area, 1)
+        main_layout.addLayout(image_views_layout)
+
+        # 3. Dedicated Zoom Controllers and Labels at the bottom
+
+        # Left Panel (Original Image) Controls
+        original_controls_layout = QHBoxLayout()
+        original_controls_layout.addWidget(self.original_zoom_label)
+        original_controls_layout.addWidget(self.original_zoom_in_btn)
+        original_controls_layout.addWidget(self.original_zoom_out_btn)
+        original_controls_layout.addWidget(self.original_zoom_reset_btn)
+
+        # Right Panel (Detected Image) Controls
+        detected_controls_layout = QHBoxLayout()
+        detected_controls_layout.addWidget(self.detected_zoom_label)
+        detected_controls_layout.addWidget(self.detected_zoom_in_btn)
+        detected_controls_layout.addWidget(self.detected_zoom_out_btn)
+        detected_controls_layout.addWidget(self.detected_zoom_reset_btn)
+
+        # Combine the two control strips
+        bottom_controls_layout = QHBoxLayout()
+        bottom_controls_layout.addLayout(original_controls_layout, 1)
+        bottom_controls_layout.addLayout(detected_controls_layout, 1)
+
+        main_layout.addLayout(bottom_controls_layout)
         main_layout.addSpacing(15)
 
-        # 3. Navigation and Save Area
+        # 4. Navigation and Save Area
         nav_layout = QHBoxLayout()
         nav_layout.addWidget(self.prev_button)
         nav_layout.addStretch(1)
@@ -252,11 +326,12 @@ class LayoutDetectionApp(QMainWindow):
         main_layout.addLayout(nav_layout)
         main_layout.addSpacing(10)
 
-        # 4. Status Bar
+        # 5. Status Bar
         main_layout.addWidget(self.status_label)
         self.setCentralWidget(central_widget)
 
     def _connect_signals(self):
+        # ... (Input/Navigation connections remain the same) ...
         self.directory_button.clicked.connect(self.select_directory)
         self.model_button.clicked.connect(self.select_model_file)
         self.directory_edit.editingFinished.connect(self.load_directory_from_path)
@@ -264,7 +339,119 @@ class LayoutDetectionApp(QMainWindow):
         self.run_detection_button.clicked.connect(self.run_detection)
         self.prev_button.clicked.connect(lambda: self.navigate_image(-1))
         self.next_button.clicked.connect(lambda: self.navigate_image(1))
-        self.resizeEvent = self.on_resize
+
+        # Connect ZoomPanViewer signals to update the zoom labels
+        self.original_pixmap_label.zoom_changed.connect(
+            lambda factor: self._update_zoom_label(self.original_zoom_label, factor)
+        )
+        self.detected_pixmap_label.zoom_changed.connect(
+            lambda factor: self._update_zoom_label(self.detected_zoom_label, factor)
+        )
+
+        # Connect dedicated zoom controller buttons
+        self.original_zoom_in_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(self.original_pixmap_label, 1.25)
+        )
+        self.original_zoom_out_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(self.original_pixmap_label, 1 / 1.25)
+        )
+        self.original_zoom_reset_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(
+                self.original_pixmap_label, 1.0, reset=True
+            )
+        )
+
+        self.detected_zoom_in_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(self.detected_pixmap_label, 1.25)
+        )
+        self.detected_zoom_out_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(self.detected_pixmap_label, 1 / 1.25)
+        )
+        self.detected_zoom_reset_btn.clicked.connect(
+            lambda: self._adjust_single_zoom(
+                self.detected_pixmap_label, 1.0, reset=True
+            )
+        )
+
+        # Connect main window events
+        self.keyPressEvent = self._key_press_handler
+
+    def _adjust_single_zoom(self, viewer: ZoomPanViewer, factor: float, reset=False):
+        """Applies zoom to a single viewer panel."""
+        if not viewer.original_pixmap.isNull():
+            if reset:
+                viewer.scale_factor = 1.0
+                viewer.offset = QPointF(0, 0)  # Also reset pan offset
+            else:
+                viewer.scale_factor *= factor
+
+            # Clamp scale
+            viewer.scale_factor = max(0.1, min(10.0, viewer.scale_factor))
+            viewer.update_transform()
+            viewer.adjustSize()  # Force scroll area update
+
+    def _update_zoom_label(self, label: QLabel, factor: float):
+        if factor == 0.0:
+            label.setText("Zoom: N/A")
+        else:
+            label.setText(f"Zoom: {factor * 100:.0f}%")
+
+    def _show_shortcuts_dialog(self):
+        # NOTE: Using <b> tags instead of ** for HTML/Rich Text formatting.
+        shortcut_text = f"""
+        <html>
+        <head><style>
+            h3 {{ margin-top: 5px; margin-bottom: 5px; color: #333; }}
+            ul {{ margin-top: 5px; padding-left: 20px; }}
+            li {{ margin-bottom: 5px; }}
+            .shortcut {{ font-weight: bold; color: #1e88e5; }}
+            .desc {{ font-style: italic; color: #555; }}
+            .models {{ font-weight: bold; color: #d84315; }}
+        </style></head>
+        <body>
+        <h2>⌨️ <b>Keyboard Shortcuts & Usage Directions</b></h2>
+
+        <h3>General Actions</h3>
+        <ul>
+            <li><b>Run Detection:</b> <span class="shortcut">Enter</span></li>
+            <li><b>Next Image:</b> <span class="shortcut">&gt;</span> (<span class="desc">Shift + .</span>)</li>
+            <li><b>Previous Image:</b> <span class="shortcut">&lt;</span> (<span class="desc">Shift + ,</span>)</li>
+            <li><b>Browse Model:</b> <span class="shortcut">Cmd/Ctrl + M</span></li>
+            <li><b>Browse Directory:</b> <span class="shortcut">Cmd/Ctrl + D</span></li>
+            <li><b>Show This Dialog:</b> <span class="shortcut">Alt</span> (<span class="desc">Option </span>)</li>
+             <li><b>Zoom In/Out:</b> <span class="shortcut">Mouse Wheel</span> (<span class="desc">over image</span>)</li>
+            <li><b>Pan/Move Image:</b> <span class="shortcut">Click and Drag</span> (<span class="desc">Left Mouse Button</span>)</li>
+        </ul>
+
+        <h3>Model Configuration Directions</h3>
+        <p>In the "Model" input box, you can use:</p>
+        <ul>
+            <li>
+                <b>Predefined Models:</b> Enter one of the following names directly:
+                <span class="models">DETR</span>, <span class="models">Yolo11</span>, or <span class="models">Yolo8</span>.
+            </li>
+            <li>
+                <b>Custom Model:</b> Enter the <b>full path</b> to your custom YOLO weight file or use the "Browse Model" button.
+            </li>
+        </ul>
+        <p>Output images will be saved in the <code>{OUTPUT_FOLDER_NAME}</code> subfolder within your repo.</p>
+
+        </body>
+        </html>
+        """
+        msg = QMessageBox()
+        msg.setWindowTitle("Keyboard Shortcuts & Model Info")
+        msg.setTextFormat(Qt.TextFormat.RichText)
+        msg.setText(shortcut_text)
+        msg.exec()
+
+    def _key_press_handler(self, event):
+        # Detect Alt (Option) key press to show shortcuts
+        if event.key() == Qt.Key.Key_Alt or event.key() == Qt.Key.Key_AltGr:
+            self._show_shortcuts_dialog()
+            event.accept()
+        else:
+            super().keyPressEvent(event)
 
     def on_resize(self, event):
         # When the window resizes, manually trigger transform updates
@@ -297,7 +484,7 @@ class LayoutDetectionApp(QMainWindow):
         try:
             dir_path = Path(dir_path_str)
             if not dir_path.is_dir():
-                self.status_label.setText("Status: Invalid directory path.")
+                self.status_label.setText("Status: 🔴 Invalid directory path")
                 self.current_directory = None
                 self._check_run_prerequisites()
                 return
@@ -318,20 +505,24 @@ class LayoutDetectionApp(QMainWindow):
             self.detected_pixmap_label.setText("Detected Layout Placeholder")
             self.last_detected_pil_image = None  # Reset detected image
 
+            # Reset Zoom Label to 100% (initial state when loading a new directory)
+            self._update_zoom_label(self.original_zoom_label, 1.0)
+            self._update_zoom_label(self.detected_zoom_label, 1.0)
+
             if self.image_files:
                 self.load_current_image()
                 self.status_label.setText(
                     f"Status: Directory loaded with {len(self.image_files)} images."
                 )
             else:
-                self.status_label.setText("Status: No supported images found.")
+                self.status_label.setText("Status: 🟡 No supported images found.")
                 self.image_files = []
 
             self._update_navigation_buttons()
             self._check_run_prerequisites()
 
         except Exception as e:
-            self.status_label.setText(f"Status: Error loading directory: {e}")
+            self.status_label.setText(f"Status: 🔴 Error loading directory: {e}")
             self.current_directory = None
             self._check_run_prerequisites()
 
@@ -353,6 +544,9 @@ class LayoutDetectionApp(QMainWindow):
             and self.current_model_type is not None
         )
         self.run_detection_button.setEnabled(is_ready)
+        self.run_detection_button.setText(
+            "▶ Run Detection" if is_ready else "▶ Run Detection (Disabled)"
+        )
 
     def load_current_image(self):
         """Loads and displays the current image file."""
@@ -367,6 +561,7 @@ class LayoutDetectionApp(QMainWindow):
         img_path = self.image_files[self.current_image_index]
         pixmap = QPixmap(str(img_path))
 
+        # Reset   and set pixmap
         self.original_pixmap_label.setPixmap(pixmap)
 
         self.detected_pixmap_label.clear()
@@ -445,7 +640,7 @@ class LayoutDetectionApp(QMainWindow):
 
         except Exception as e:
             self.status_label.setText(
-                f"Status: ERROR during detection with {model_name_for_save}: {e}"
+                f"Status: 🔴 ERROR during detection with {model_name_for_save}: {e}"
             )
             print(f"ERROR: {e}")
 
@@ -474,14 +669,15 @@ class LayoutDetectionApp(QMainWindow):
         if not pil_image:
             self.status_label.setText(
                 self.status_label.text()
-                + " ERROR: No detected image available to save."
+                + " 🔴 ERROR: No detected image available to save."
             )
             return
 
         if not self.current_directory:
             return
 
-        save_dir = self.current_directory / "output"
+        # Use the configured output folder name
+        save_dir = self.current_directory / OUTPUT_FOLDER_NAME
         save_dir.mkdir(exist_ok=True)
         original_file = self.image_files[self.current_image_index]
         model_tag = model_name.replace(".pt", "").replace("Custom_YOLO", "custom")
@@ -495,15 +691,18 @@ class LayoutDetectionApp(QMainWindow):
             )
         except Exception as e:
             self.status_label.setText(
-                self.status_label.text() + f" ERROR saving output: {e}"
+                self.status_label.text() + f" 🔴 ERROR saving output: {e}"
             )
 
 
 if __name__ == "__main__":
-    Path("./models").mkdir(exist_ok=True)
+    # Create the custom models directory at the specified path
+    MODEL_DIR_PATH.mkdir(exist_ok=True)
+
     # Environment variable setting is helpful for PySide/Qt on macOS
     if sys.platform == "darwin":
         base_path = os.path.dirname(os.path.abspath(sys.executable))
+        # Adjust path dynamically to find plugins, which fixes the cocoa error
         plugin_path = str(Path(base_path).parent / "lib/PySide6/plugins/platforms")
         os.environ["QT_QPA_PLATFORM_PLUGIN_PATH"] = plugin_path
 

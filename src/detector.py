@@ -8,15 +8,15 @@ from PIL import Image, ImageDraw
 from transformers import AutoImageProcessor, DetrForSegmentation
 from ultralytics import YOLO
 
-# --- Configuration ---
-MODEL_DIR = Path("./models")
-MODEL_DIR.mkdir(exist_ok=True)
-
 
 class LayoutDetector:
     """Handles loading and running inference for different ML document layout models."""
 
-    def __init__(self):
+    def __init__(self, model_dir_path: Path):
+        # Accept the project-relative path passed from the GUI
+        self.MODEL_DIR = model_dir_path
+        self.MODEL_DIR.mkdir(exist_ok=True)
+
         self.models = {}
         self.detection_functions = {
             "DETR": self._run_detr_inference,
@@ -26,13 +26,43 @@ class LayoutDetector:
         self.detr_img_proc = None
 
     def _load_detr_model(self):
-        """Loads the DETR model and processor."""
+        """
+        Loads the DETR model and processor, caching weights locally in self.MODEL_DIR.
+        """
+        model_name = "cmarkea/detr-layout-detection"
+        local_detr_path = self.MODEL_DIR / "detr-layout-detection"
+        local_detr_path.mkdir(exist_ok=True)
+
         print("Loading DETR model...")
+
+        # 1. Download/cache all necessary files (config, preprocessor, model weights)
+        # We rely on hf_hub_download to handle downloading all files related to the model ID
+        # to the local directory (self.MODEL_DIR / model_name)
+
+        # Download config and processor files
+        AutoImageProcessor.from_pretrained(
+            model_name, cache_dir=str(self.MODEL_DIR), local_files_only=False
+        )
+
+        # Download model weights
+        DetrForSegmentation.from_pretrained(
+            model_name, cache_dir=str(self.MODEL_DIR), local_files_only=False
+        )
+
+        # 2. Load the model and processor using the cached local path
+        # Note: The 'from_pretrained' methods automatically find the cached files
+        # if the cache_dir is specified or by checking the standard Hugging Face cache.
+        # To be explicit and rely on local storage:
+
         self.detr_img_proc = AutoImageProcessor.from_pretrained(
-            "cmarkea/detr-layout-detection"
+            model_name,
+            cache_dir=str(self.MODEL_DIR),
+            local_files_only=True,  # Force loading from the local cache
         )
         self.models["DETR"] = DetrForSegmentation.from_pretrained(
-            "cmarkea/detr-layout-detection"
+            model_name,
+            cache_dir=str(self.MODEL_DIR),
+            local_files_only=True,  # Force loading from the local cache
         )
         print("DETR model loaded.")
 
@@ -44,7 +74,7 @@ class LayoutDetector:
             repo_id="Armaggheddon/yolo11-document-layout",
             filename=selected_model_file,
             repo_type="model",
-            local_dir=MODEL_DIR,
+            local_dir=self.MODEL_DIR,  # Uses self.MODEL_DIR correctly
         )
         self.models["Yolo11"] = YOLO(model_path)
         print("YOLOv11 model loaded.")
@@ -55,7 +85,7 @@ class LayoutDetector:
         yolo8_model_name = (
             "yolov8x-doclaynet-epoch64-imgsz640-initiallr1e-4-finallr1e-5.pt"
         )
-        yolo8_path = MODEL_DIR / yolo8_model_name
+        yolo8_path = self.MODEL_DIR / yolo8_model_name  # Uses self.MODEL_DIR correctly
 
         if not yolo8_path.exists():
             print(f"Error: YOLOv8 model not found at {yolo8_path}. Please download it.")
@@ -77,6 +107,7 @@ class LayoutDetector:
                 raise ValueError(f"Unknown model: {model_name}")
         return self.models.get(model_name)
 
+    # ... (rest of the inference methods remain the same) ...
     def _run_detr_inference(self, img_path: str) -> Image.Image:
         """Runs DETR inference and returns the annotated PIL Image."""
         img = Image.open(img_path).convert("RGB")
