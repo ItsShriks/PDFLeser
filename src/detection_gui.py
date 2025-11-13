@@ -184,19 +184,25 @@ class LayoutDetectionApp(QMainWindow):
         self._connect_signals()
 
         self._check_run_prerequisites()
+        self.load_directory_from_path()
 
     def _create_widgets(self):
         """Initializes all necessary GUI components."""
 
         # --- Input Controls ---
         self.model_path_label = QLabel("Model:")
-        self.model_path_edit = QLineEdit("Yolo11")
-        self.model_path_edit.setPlaceholderText("Enter path or DETR/Yolo11/Yolo8")
+        # UPDATED placeholder/initial text to include DocTR_DB
+        self.model_path_edit = QLineEdit("DocTR_DB")
+        self.model_path_edit.setPlaceholderText(
+            "Enter path or DETR/Yolo11/Yolo8/PaddleOCR/DocTR_DB"
+        )
         self.model_button = QPushButton("Browse Model")
         self.model_button.setShortcut(QKeySequence(Qt.Modifier.CTRL | Qt.Key.Key_M))
 
         self.directory_label = QLabel("Image Directory:")
-        self.directory_edit = QLineEdit()
+        self.directory_edit = QLineEdit(
+            "/Users/shrikar/layoutdetectiontest/dataset/images"
+        )
         self.directory_edit.setPlaceholderText(
             "Enter path to directory containing images"
         )
@@ -331,7 +337,6 @@ class LayoutDetectionApp(QMainWindow):
         self.setCentralWidget(central_widget)
 
     def _connect_signals(self):
-        # ... (Input/Navigation connections remain the same) ...
         self.directory_button.clicked.connect(self.select_directory)
         self.model_button.clicked.connect(self.select_model_file)
         self.directory_edit.editingFinished.connect(self.load_directory_from_path)
@@ -397,7 +402,7 @@ class LayoutDetectionApp(QMainWindow):
             label.setText(f"Zoom: {factor * 100:.0f}%")
 
     def _show_shortcuts_dialog(self):
-        # NOTE: Using <b> tags instead of ** for HTML/Rich Text formatting.
+        # UPDATED dialog text to include DocTR_DB
         shortcut_text = f"""
         <html>
         <head><style>
@@ -428,7 +433,7 @@ class LayoutDetectionApp(QMainWindow):
         <ul>
             <li>
                 <b>Predefined Models:</b> Enter one of the following names directly:
-                <span class="models">DETR</span>, <span class="models">Yolo11</span>, or <span class="models">Yolo8</span>.
+                <span class="models">DETR</span>, <span class="models">Yolo11</span>, <span class="models">Yolo8</span>, <span class="models">PaddleOCR</span>, or <span class="models">DocTR_DB</span>.
             </li>
             <li>
                 <b>Custom Model:</b> Enter the <b>full path</b> to your custom YOLO weight file or use the "Browse Model" button.
@@ -500,8 +505,12 @@ class LayoutDetectionApp(QMainWindow):
 
             self.current_image_index = 0 if self.image_files else -1
 
-            self.original_pixmap_label.clear()
-            self.detected_pixmap_label.clear()
+            self.original_pixmap_label.setPixmap(
+                QPixmap()
+            )  # Clears and resets transform
+            self.detected_pixmap_label.setPixmap(
+                QPixmap()
+            )  # Clears and resets transform
             self.detected_pixmap_label.setText("Detected Layout Placeholder")
             self.last_detected_pil_image = None  # Reset detected image
 
@@ -528,7 +537,14 @@ class LayoutDetectionApp(QMainWindow):
 
     def _check_run_prerequisites(self):
         model_input = self.model_path_edit.text().strip()
-        valid_predefined = model_input in ["DETR", "Yolo11", "Yolo8"]
+        # UPDATED valid_predefined models to include DocTR_DB
+        valid_predefined = model_input in [
+            "DETR",
+            "Yolo11",
+            "Yolo8",
+            "PaddleOCR",
+            "DocTR_DB",
+        ]
         valid_custom_path = Path(model_input).is_file() if model_input else False
 
         if valid_predefined:
@@ -561,10 +577,10 @@ class LayoutDetectionApp(QMainWindow):
         img_path = self.image_files[self.current_image_index]
         pixmap = QPixmap(str(img_path))
 
-        # Reset   and set pixmap
+        # Reset  and set pixmap
         self.original_pixmap_label.setPixmap(pixmap)
 
-        self.detected_pixmap_label.clear()
+        self.detected_pixmap_label.setPixmap(QPixmap())  # Clears and resets transform
         self.detected_pixmap_label.setText("Detected Layout\n(Run detection first)")
         self.last_detected_pil_image = None  # Reset detected image
 
@@ -622,6 +638,7 @@ class LayoutDetectionApp(QMainWindow):
                     )
             else:
                 # This calls your layout_detector.py function
+                # This handles DETR, Yolo11, Yolo8, PaddleOCR, and DocTR_DB
                 result_pil_img: Image.Image = self.detector.detect_layout(
                     self.current_model_type, img_path
                 )
