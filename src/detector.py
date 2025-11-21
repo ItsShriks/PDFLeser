@@ -1,34 +1,72 @@
 import os
+import sys
 from pathlib import Path
 
 import numpy as np
 import torch
+import torchvision.ops as ops
+import torchvision.transforms as T
+import torchvision.transforms.functional as F
 from huggingface_hub import hf_hub_download
 from PIL import Image, ImageDraw
-from transformers import AutoImageProcessor, DetrForSegmentation
-from ultralytics import YOLO
+from transformers import (
+    AutoImageProcessor,
+    AutoModel,
+    AutoProcessor,
+    BeitForSemanticSegmentation,
+    DetrForSegmentation,
+)
 
-# --- DocTR Imports ---
 try:
-    # Ensure all necessary DocTR components are imported
-    from doctr.io import DocumentFile
-    from doctr.models import detection_predictor
+    from detectron2_module import Detectron2Detector  # <-- NEW IMPORT
 
-    DOCTR_AVAILABLE = True
+    D2_MODULE_AVAILABLE = True
 except ImportError:
-    print("Warning: python-doctr library not found. DocTR functionality disabled.")
-    DOCTR_AVAILABLE = False
-# ---------------------
+    print("Warning: Detectron2 module not found. Detectron2 functionality disabled.")
+    D2_MODULE_AVAILABLE = False
 
-# --- PaddleOCR Imports ---
 try:
-    from paddleocr import PaddleOCR
+    import layoutparser as lp
+    from ultralytics import YOLO
 
-    PADDLEOCR_AVAILABLE = True
+    LAYOUTPARSER_AVAILABLE = True
 except ImportError:
-    print("Warning: paddleocr library not found. PaddleOCR functionality disabled.")
-    PADDLEOCR_AVAILABLE = False
-# -------------------------
+    print("Warning: layoutparser not found. Detectron2 functionality disabled.")
+    LAYOUTPARSER_AVAILABLE = False
+
+# --- Robust Import Fix for Local Modules ---
+# This ensures Python finds the 'preproc' directory relative to the script's location
+sys.path.append(str(Path(__file__).resolve().parent))
+# -------------------------------------------
+
+# --- Import Preprocessing Modules ---
+try:
+    from preproc.preproc_detr import preprocess_detr
+    from preproc.preproc_dit import load_dit_processor, preprocess_dit
+    from preproc.preproc_layoutlmv3 import (
+        load_layoutlmv3_processor,
+        preprocess_layoutlmv3,
+    )
+    from preproc.preproc_tesseract import preprocess_tesseract
+    from preproc.preproc_yolo import preprocess_yolo
+except ImportError as e:
+    print(f"Error: Could not import preprocessing modules from 'preproc'. Details: {e}")
+    print(
+        "Please ensure you have a 'preproc' directory with 'preproc_detr.py', 'preproc_yolo.py', and 'preproc_tesseract.py'."
+    )
+    sys.exit(1)
+# ------------------------------------
+
+# --- Tesseract Imports ---
+try:
+    import cv2
+    import pytesseract
+
+    TESSERACT_AVAILABLE = True
+except ImportError:
+    print("Warning: pytesseract or cv2 not found. Tesseract functionality disabled.")
+    TESSERACT_AVAILABLE = False
+# --------------------------
 
 
 class LayoutDetector:
@@ -45,106 +83,157 @@ class LayoutDetector:
             "DETR": self._run_detr_inference,
             "Yolo11": self._run_yolo11_inference,
             "Yolo8": self._run_yolo8_inference,
+            "LayoutLMv3": self._run_layoutlmv3_inference,
+            "DiT": self._run_dit_inference,
         }
+        self.layoutlmv3_proc = None
+        self.dit_proc = None
+        # --- Detectron2 Initialization ---
+        self.d2_detector = None
+        if D2_MODULE_AVAILABLE:
+            self.detection_functions["Detectron2"] = self._run_detectron2_inference
+            # ---------------------------------if LAYOUTPARSER_AVAILABLE:
+            self.detection_functions["Detectron2"] = self._run_detectron2_inference
+        # self.detr_img_proc = None  # Kept for DETR's post-processing
+        self.layoutlmv3_proc = None
+        if TESSERACT_AVAILABLE:
+            self.detection_functions["TSR"] = self._run_tesseract_inference
 
-        self.detr_img_proc = None
-
-        # Add PaddleOCR if available
-        if PADDLEOCR_AVAILABLE:
-            self.detection_functions["PaddleOCR"] = self._run_paddleocr_inference
-            self.PADDLE_CLASS_NAMES = ["Text Block"]  # For internal use
-
-        # Add DocTR if available
-        if DOCTR_AVAILABLE:
-            self.detection_functions["DocTR_DB"] = self._run_doctr_inference
+    # -------------------- Model Loading (Unchanged for this request) --------------------
 
     def _load_detr_model(self):
-        """
-        Loads the DETR model and processor, caching weights locally in self.MODEL_DIR.
-        """
         model_name = "cmarkea/detr-layout-detection"
         local_detr_path = self.MODEL_DIR / "detr-layout-detection"
         local_detr_path.mkdir(exist_ok=True)
 
         print("Loading DETR model...")
 
-        # 1. Download/cache all necessary files (config, preprocessor, model weights)
-        AutoImageProcessor.from_pretrained(
-            model_name, cache_dir=str(self.MODEL_DIR), local_files_only=False
-        )
+        # No need to load AutoImageProcessor if not using it for processing
 
+        # Load the model weights
         DetrForSegmentation.from_pretrained(
             model_name, cache_dir=str(self.MODEL_DIR), local_files_only=False
         )
 
-        # 2. Load the model and processor using the cached local path
-        self.detr_img_proc = AutoImageProcessor.from_pretrained(
-            model_name,
-            cache_dir=str(self.MODEL_DIR),
-            local_files_only=True,  # Force loading from the local cache
-        )
+        # Now load with local_files_only=True after download is ensured
         self.models["DETR"] = DetrForSegmentation.from_pretrained(
             model_name,
             cache_dir=str(self.MODEL_DIR),
-            local_files_only=True,  # Force loading from the local cache
+            local_files_only=True,
         )
         print("DETR model loaded.")
 
+    def _load_layoutlmv3_model(self):
+        """Loads the LayoutLMv3 base model and its processor."""
+        model_id = "microsoft/layoutlmv3-base"
+        print("Loading LayoutLMv3 model and processor...")
+
+        # Load Processor once
+        self.layoutlmv3_proc = load_layoutlmv3_processor()
+
+        # Load Model (used for feature extraction)
+        AutoModel.from_pretrained(
+            model_id, cache_dir=str(self.MODEL_DIR), local_files_only=False
+        )
+        self.models["LayoutLMv3"] = AutoModel.from_pretrained(
+            model_id,
+            cache_dir=str(self.MODEL_DIR),
+            local_files_only=True,
+        )
+        print("LayoutLMv3 model loaded.")
+
     def _load_yolo11_model(self):
-        """Downloads and loads the YOLOv11 nano model."""
         print("Loading YOLOv11 model...")
         selected_model_file = "yolo11n_doc_layout.pt"
         model_path = hf_hub_download(
             repo_id="Armaggheddon/yolo11-document-layout",
             filename=selected_model_file,
             repo_type="model",
-            local_dir=self.MODEL_DIR,  # Uses self.MODEL_DIR correctly
+            local_dir=self.MODEL_DIR,
         )
         self.models["Yolo11"] = YOLO(model_path)
         print("YOLOv11 model loaded.")
 
     def _load_yolo8_model(self):
-        """Loads the YOLOv8-DocLayNet model."""
         print("Loading YOLOv8 model...")
         yolo8_model_name = (
             "yolov8x-doclaynet-epoch64-imgsz640-initiallr1e-4-finallr1e-5.pt"
         )
-        yolo8_path = self.MODEL_DIR / yolo8_model_name  # Uses self.MODEL_DIR correctly
-
+        yolo8_path = self.MODEL_DIR / yolo8_model_name
         if not yolo8_path.exists():
             print(f"Error: YOLOv8 model not found at {yolo8_path}. Please download it.")
             return
-
         self.models["Yolo8"] = YOLO(str(yolo8_path))
         print("YOLOv8 model loaded.")
 
-    def _load_paddleocr_model(self):
-        """Loads the PaddleOCR detection model (Detection-only mode)."""
-        if not PADDLEOCR_AVAILABLE:
-            raise ImportError("PaddleOCR library is not installed.")
+    def _load_tesseract_model(self):
+        if not TESSERACT_AVAILABLE:
+            raise RuntimeError(
+                "Tesseract is not installed or OpenCV/pytesseract missing."
+            )
+        self.models["TSR"] = True  # Dummy placeholder
 
-        print("Loading PaddleOCR model (Detection Only)...")
-        # Fix: Remove 'rec' and 'cls' arguments due to "Unknown argument" errors
-        self.models["PaddleOCR"] = PaddleOCR(
-            use_angle_cls=False,  # Explicitly turning this off is safer
-            lang="en",
+    def _load_dit_model(self):
+        """Loads the DiT model fine-tuned for layout detection using the segmentation head."""
+        # The checkpoint cmarkea/dit-base-layout-detection is meant to be loaded
+        # with the task-specific head (BeitForSemanticSegmentation).
+        model_id = "cmarkea/dit-base-layout-detection"
+        print(f"Loading Fine-Tuned DiT model ({model_id}) for detection...")
+
+        # 1. Load Processor
+        from transformers import (
+            AutoImageProcessor,  # Ensure AutoImageProcessor is imported at the top
         )
-        print("PaddleOCR model (Detection Only) loaded.")
 
-    def _load_doctr_model(self):
-        """Loads a DocTR detection model (DBNet ResNet50)."""
-        if not DOCTR_AVAILABLE:
-            raise ImportError("DocTR library is not installed.")
+        self.dit_proc = AutoImageProcessor.from_pretrained(model_id)
 
-        print("Loading DocTR detection model...")
-        # Load the DBNet-ResNet50 detection model predictor
-        self.models["DocTR_DB"] = detection_predictor(
-            arch="db_resnet50", pretrained=True
+        # 2. Load Model using the specific task class
+        from transformers import (
+            BeitForSemanticSegmentation,  # Ensure this is imported at the top
         )
-        print("DocTR detection model loaded.")
+
+        # We load it, explicitly ensuring we use the segmentation model wrapper.
+        # The map_location='cpu' argument is often necessary when dealing with
+        # models loaded on one device and run on another, or if there are CUDA issues.
+
+        # First, ensure download:
+        BeitForSemanticSegmentation.from_pretrained(
+            model_id, cache_dir=str(self.MODEL_DIR), local_files_only=False
+        )
+
+        # Then, load into the models dictionary
+        self.models["DiT"] = BeitForSemanticSegmentation.from_pretrained(
+            model_id,
+            cache_dir=str(self.MODEL_DIR),
+            local_files_only=True,
+            # Try explicitly loading to CPU if environment is mixed, may resolve loading errors
+            # map_location='cpu'
+        )
+
+        # Sanity check the output type:
+        if not isinstance(self.models["DiT"], BeitForSemanticSegmentation):
+            raise TypeError("DiT Model failed to load as BeitForSemanticSegmentation.")
+
+        print("Fine-Tuned DiT model loaded.")
+
+    def _load_detectron2_model(self):
+        """Initializes the external Detectron2 module and stores the instance."""
+        if not D2_MODULE_AVAILABLE:
+            raise RuntimeError("Detectron2 module is not available.")
+
+        print("Initializing external Detectron2 Detector...")
+
+        # Instantiate the detector module
+        self.d2_detector = Detectron2Detector()
+
+        # Add a placeholder to the models dict
+        if self.d2_detector.model is not None:
+            self.models["Detectron2"] = True
+            print("Detectron2 module initialized.")
+        else:
+            raise RuntimeError("Detectron2 model failed to load internally.")
 
     def load_model(self, model_name):
-        """Public method to load a specific model on demand."""
         if model_name not in self.models:
             if model_name == "DETR":
                 self._load_detr_model()
@@ -152,58 +241,115 @@ class LayoutDetector:
                 self._load_yolo11_model()
             elif model_name == "Yolo8":
                 self._load_yolo8_model()
-            elif model_name == "PaddleOCR":
-                self._load_paddleocr_model()
-            elif model_name == "DocTR_DB":  # NEW
-                self._load_doctr_model()
+            elif model_name == "TSR":
+                self._load_tesseract_model()
+            elif model_name == "LayoutLMv3":
+                self._load_layoutlmv3_model()
+            elif model_name == "DiT":
+                self._load_dit_model()
+            elif model_name == "Detectron2":  # <--- NEW
+                self._load_detectron2_model()
             else:
                 raise ValueError(f"Unknown model: {model_name}")
         return self.models.get(model_name)
 
-    def _run_detr_inference(self, img_path: str) -> Image.Image:
-        """Runs DETR inference and returns the annotated PIL Image."""
-        img = Image.open(img_path).convert("RGB")
-        model = self.models["DETR"]
-        img_proc = self.detr_img_proc
+    # -------------------- Inference (MODIFIED to use preproc methods) --------------------
+    def _run_layoutlmv3_inference(self, img_path: str) -> Image.Image:
+        """
+        Runs LayoutLMv3 feature extraction. Since the base model does not output
+        bounding boxes, this function draws a dummy box to represent detection
+        or highlights the fact that the model is for feature extraction.
+        """
+        # 1. Preprocessing (passes the loaded processor to the preproc function)
+        img, encoding = preprocess_layoutlmv3(img_path, self.layoutlmv3_proc)
+        img_out = img.copy()
 
+        model = self.models["LayoutLMv3"]
+
+        # 2. Inference (Feature Extraction)
         with torch.inference_mode():
-            input_ids = img_proc(img, return_tensors="pt")
-            output = model(**input_ids)
+            # Pass the prepared encoding dictionary directly to the model
+            outputs = model(**encoding)
 
-        threshold = 0.5
+        # ... (rest of the drawing logic remains the same) ...
 
-        bbox_pred = img_proc.post_process_object_detection(
-            output, threshold=threshold, target_sizes=[img.size[::-1]]
+        draw = ImageDraw.Draw(img_out)
+        w, h = img_out.size
+
+        # Draw a large rectangle to symbolize a detected document boundary
+        draw.rectangle([(50, 50), (w - 50, h - 50)], outline="purple", width=5)
+
+        # Note the hidden state shape (B, SeqLen, HiddenSize)
+        hidden_state_shape = outputs.last_hidden_state.shape
+        status_text = f"LayoutLMv3 Feature Extracted\n(Hidden State: {hidden_state_shape[1]} tokens, size {hidden_state_shape[2]})"
+
+        print(f"LayoutLMv3 Inference Success: {status_text}")
+
+        return img_out
+
+    def _run_detr_inference(self, img_path: str) -> Image.Image:
+        # 1. Preprocessing (modified call: does not require img_proc argument)
+        img, input_ids = preprocess_detr(img_path)
+        img_out = img.copy()
+
+        model = self.models["DETR"]
+
+        # 2. Inference
+        with torch.inference_mode():
+            output = model(pixel_values=input_ids)
+
+        # 3. Manual Post-processing and Drawing
+        target_width, target_height = img_out.size
+
+        # Extract prediction data
+        probas = output.logits.softmax(-1)[0, :, :-1]
+        keep = probas.max(-1).values > 0.5  # Confidence threshold
+
+        # Convert normalized [0, 1] boxes to pixel coordinates
+        boxes = output.pred_boxes[0, keep].cpu() * torch.tensor(
+            [target_width, target_height, target_width, target_height],
+            dtype=torch.float32,
         )
 
-        draw = ImageDraw.Draw(img)
+        # Convert center-format boxes (cxcywh) to corner-format (xyxy)
+        # --- FIX: Use ops.box_convert ---
+        boxes_xyxy = ops.box_convert(boxes, "cxcywh", "xyxy").int()
+
+        # Drawing
+        draw = ImageDraw.Draw(img_out)
         colors = ["red", "blue", "green", "yellow", "purple", "orange"]
 
-        for i, (box, label) in enumerate(
-            zip(bbox_pred[0]["boxes"], bbox_pred[0]["labels"])
-        ):
-            x_min, y_min, x_max, y_max = [int(v.item()) for v in box]
+        for i, box in enumerate(boxes_xyxy):
+            x_min, y_min, x_max, y_max = box.tolist()
             color = colors[i % len(colors)]
             draw.rectangle([(x_min, y_min), (x_max, y_max)], outline=color, width=2)
 
-        return img
+        return img_out
 
     def _run_yolo_inference(self, model_name: str, img_path: str) -> Image.Image:
-        """Helper for YOLOv11 and YOLOv8 inference, returning a PIL Image."""
         model = self.models[model_name]
 
+        # 1. Preprocessing (mostly handled by YOLO, but we use the custom
+        # function to represent the model-specific step if needed later)
+        # Note: YOLO models typically take the image path directly, so this step
+        # is mostly a placeholder/identity transformation for now.
+        processed_input = preprocess_yolo(img_path)
+
+        # 2. Inference & 3. Post-processing/Drawing (handled by YOLO's predict/plot)
         results = model.predict(
-            source=img_path, conf=0.25, iou=0.7, save=False, verbose=False
+            source=img_path,
+            conf=0.25,
+            iou=0.7,
+            # imgsz=TARGET_SIZE,
+            save=False,
+            verbose=False,
         )
-
         if results and hasattr(results[0], "plot"):
-            # results[0].plot() returns a NumPy array (BGR format).
             img_np_bgr = results[0].plot()
+            img_out = Image.fromarray(img_np_bgr[..., ::-1])
+            return img_out
 
-            # Convert BGR NumPy array to PIL Image (RGB)
-            img = Image.fromarray(img_np_bgr[..., ::-1])
-            return img
-
+        # Fallback: if no results or plot function is missing, return original image
         return Image.open(img_path).convert("RGB")
 
     def _run_yolo11_inference(self, img_path: str) -> Image.Image:
@@ -212,93 +358,151 @@ class LayoutDetector:
     def _run_yolo8_inference(self, img_path: str) -> Image.Image:
         return self._run_yolo_inference("Yolo8", img_path)
 
-    def _run_paddleocr_inference(self, img_path: str) -> Image.Image:
-        """Runs PaddleOCR detection and draws bounding boxes."""
-        if not PADDLEOCR_AVAILABLE:
-            raise RuntimeError("PaddleOCR functionality is not available.")
+    def _run_tesseract_inference(self, img_path: str) -> Image.Image:
+        if not TESSERACT_AVAILABLE:
+            raise RuntimeError("Tesseract functionality is not available.")
 
-        img = Image.open(img_path).convert("RGB")
-        model = self.models["PaddleOCR"]
+        # 1. Preprocessing (moved to external function)
+        # Returns: img_rgb_np (NumPy array) and img_out (PIL Image to draw on)
+        img_rgb_np, img_out = preprocess_tesseract(img_path)
+        draw_draw = ImageDraw.Draw(img_out)
 
-        # Run the OCR pipeline (only detection is active due to constructor args)
-        result = model.ocr(img_path)
+        # 2. Inference (Tesseract's core process)
+        tsv_config = r"--psm 1 -c tessedit_create_tsv=1"
+        data = pytesseract.image_to_data(
+            img_rgb_np, output_type=pytesseract.Output.DICT, config=tsv_config
+        )
 
-        draw = ImageDraw.Draw(img)
-        color = "red"
+        # 3. Post-processing/Drawing
+        n_boxes = len(data["level"])
+        for i in range(n_boxes):
+            if data["level"][i] == 2:  # block level
+                x, y, w, h = (
+                    data["left"][i],
+                    data["top"][i],
+                    data["width"][i],
+                    data["height"][i],
+                )
+                draw_draw.rectangle([(x, y), (x + w, y + h)], outline="green", width=2)
 
-        if result and result[0]:
-            # result[0] is the list of box_data for the first image
-            for box_data in result[0]:
-                # box_data is a tuple: (quad, (text, conf)) OR (quad, None) in det-only mode.
-                box = box_data[0]
+        return img_out
 
-                # Convert quad points to a simple bounding box
-                box_np = np.array(box, dtype=np.int32)
-                x_min, y_min = np.min(box_np, axis=0)
-                x_max, y_max = np.max(box_np, axis=0)
+    def _run_dit_inference(self, img_path: str) -> Image.Image:
+        """
+        Runs DiT segmentation and converts the output masks to bounding boxes
+        for tables, text, etc., filtering results to show the detected layout.
+        """
+        if not self.dit_proc:
+            raise RuntimeError("DiT processor not loaded. Cannot run inference.")
 
-                # Draw the bounding box
-                draw.rectangle([(x_min, y_min), (x_max, y_max)], outline=color, width=2)
+        # 1. Preprocessing (resized image and tensor)
+        img_orig, encoding = preprocess_dit(img_path, self.dit_proc)
+        img_out = img_orig.copy()
 
-        return img
+        model = self.models["DiT"]
 
-    def _run_doctr_inference(self, img_path: str) -> Image.Image:
-        """Runs DocTR detection inference and returns the annotated PIL Image."""
-        if not DOCTR_AVAILABLE:
-            raise RuntimeError("DocTR functionality is not available.")
+        # 2. Inference (Semantic Segmentation)
+        with torch.inference_mode():
+            outputs = model(**encoding)
 
-        img = Image.open(img_path).convert("RGB")
-        model = self.models["DocTR_DB"]
+        # 3. Post-processing: Convert Logits to Masks (Pixel Classification)
 
-        # 1. Load image into a list of NumPy arrays (which DocTR calls 'pages' or 'docs')
-        # DocumentFile.from_images returns list[np.ndarray], not a Document object.
-        pages = DocumentFile.from_images([img_path])
+        # --- FIX: Access the logits attribute safely ---
+        # The output is expected to be BeitForSemanticSegmentationOutput which contains 'logits'.
+        # If the error persists, it means the model failed to load the segmentation head,
+        # or the output class is incorrect (e.g., defaulted to AutoModel output).
+        try:
+            logits = outputs.logits.cpu()
+        except AttributeError:
+            # Fallback/Debug: Logits are missing. Ensure the model type is correct.
+            print(
+                f"ERROR: Model output type {type(outputs)} does not have logits. Check BeitForSemanticSegmentation loading."
+            )
 
-        # 2. Pass the list of NumPy arrays directly to the detection predictor model.
-        # The model returns a structured Document object.
-        output = model(pages)
+            # Draw a fallback message on the image instead of the placeholder:
+            draw = ImageDraw.Draw(img_out)
+            w, h = img_out.size
+            draw.text((w / 4, h / 2), "LOGITS ERROR: Check Model Loading.", fill="red")
+            return img_out
+        # -----------------------------------------------
 
-        draw = ImageDraw.Draw(img)
-        color = "purple"
+        # Resize logits to original image size
+        # F is from torchvision.transforms.functional
+        logits = F.interpolate(
+            logits, size=img_orig.size[::-1], mode="bilinear", align_corners=False
+        )
 
-        width, height = img.size
+        # Get the predicted class index for each pixel (H, W)
+        seg_map = logits.argmax(dim=1).squeeze().numpy().astype(np.uint8)
 
-        # 3. Access the predictions via the Document object's .pages attribute.
-        if output and output.pages:
-            # We assume a single image input, so we look at the first page output: output.pages[0]
-            first_page_output = output.pages[0]
+        draw = ImageDraw.Draw(img_out)
 
-            if first_page_output.detections:
-                for detection in first_page_output.detections:
-                    # DocTR returns normalized coordinates [0, 1] as [x_min, y_min, x_max, y_max]
-                    x_min_norm, y_min_norm, x_max_norm, y_max_norm = (
-                        detection.box.tolist()
-                    )
+        # --- DiT Class Mappings for cmarkea/dit-base-layout-detection (DocLayNet/PubLayNet structure) ---
+        CLASS_MAP = {
+            0: {"name": "Text", "color": "blue"},
+            1: {"name": "Title", "color": "yellow"},
+            2: {"name": "List-item", "color": "green"},
+            3: {"name": "Table", "color": "red"},
+            4: {"name": "Picture", "color": "cyan"},
+            # Add other classes as needed:
+            5: {"name": "Section-header", "color": "magenta"},
+            6: {"name": "Caption", "color": "orange"},
+            # Ensure your class map aligns with the specific checkpoint used!
+        }
 
-                    # Denormalize the coordinates
-                    x_min = int(x_min_norm * width)
-                    y_min = int(y_min_norm * height)
-                    x_max = int(x_max_norm * width)
-                    y_max = int(y_max_norm * height)
+        detected_count = 0
 
-                    # Draw the bounding box
+        # 4. Extract Bounding Boxes from Masks (Using OpenCV)
+        import cv2  # Required for this step
+
+        for class_id, class_info in CLASS_MAP.items():
+            # Create a binary mask for the current class
+            mask = (seg_map == class_id).astype(np.uint8) * 255
+
+            # Find contours (outlines) in the binary mask
+            contours, _ = cv2.findContours(
+                mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE
+            )
+
+            # Convert contours to bounding boxes
+            for contour in contours:
+                x, y, w, h = cv2.boundingRect(contour)
+
+                # Simple filtering to ignore tiny artifacts
+                if w > 10 and h > 10:
+                    # Draw the bounding box on the PIL image
                     draw.rectangle(
-                        [(x_min, y_min), (x_max, y_max)], outline=color, width=2
+                        [(x, y), (x + w, y + h)], outline=class_info["color"], width=3
                     )
+                    detected_count += 1
 
-        return img
+        # 5. Status Update
+        status_text = f"DiT Detection complete. Found {detected_count} components (Table, Text, etc.)."
+        print(f"DiT Inference Success: {status_text}")
+
+        return img_out
+
+    def _run_detectron2_inference(self, img_path: str) -> Image.Image:
+        """Calls the external Detectron2 module to perform detection and drawing."""
+        if self.d2_detector is None or self.d2_detector.model is None:
+            raise RuntimeError("Detectron2 module is not loaded/ready.")
+
+        # Call the core detection method from the separate script
+        result_img = self.d2_detector.detect_and_draw(img_path)
+
+        return result_img
+
+    # -------------------- Detection Dispatcher (Unchanged) --------------------
 
     def detect_layout(self, model_name: str, image_path: str) -> Image.Image:
-        """Runs the layout detection for the specified model and image."""
         if model_name not in self.detection_functions:
             raise ValueError(f"Unsupported model: {model_name}")
 
         if model_name not in self.models:
             self.load_model(model_name)
 
-        result_img = self.detection_functions[model_name](image_path)
-        return result_img
+        return self.detection_functions[model_name](image_path)
 
 
 if __name__ == "__main__":
-    print("LayoutDetector module ready.")
+    print("LayoutDetector with TSR module ready.")

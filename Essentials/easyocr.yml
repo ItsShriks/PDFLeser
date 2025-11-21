@@ -11,6 +11,7 @@ dependencies:
   - ncurses=6.5=hee39554_0
   - openssl=3.0.17=h4ee41c1_0
   - pip=25.2=pyhc872135_0
+  - psutil=7.0.0=py39h254cc4a_0
   - python=3.9.23=h99c0cbc_0
   - readline=8.3=h0b18652_0
   - setuptools=78.1.1=py39hca03da5_0

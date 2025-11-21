@@ -192,10 +192,8 @@ class LayoutDetectionApp(QMainWindow):
         # --- Input Controls ---
         self.model_path_label = QLabel("Model:")
         # UPDATED placeholder/initial text to include DocTR_DB
-        self.model_path_edit = QLineEdit("DocTR_DB")
-        self.model_path_edit.setPlaceholderText(
-            "Enter path or DETR/Yolo11/Yolo8/PaddleOCR/DocTR_DB"
-        )
+        self.model_path_edit = QLineEdit("DiT")
+        self.model_path_edit.setPlaceholderText("Enter path or DETR/Yolo11/Yolo8/")
         self.model_button = QPushButton("Browse Model")
         self.model_button.setShortcut(QKeySequence(Qt.Modifier.CTRL | Qt.Key.Key_M))
 
@@ -402,7 +400,6 @@ class LayoutDetectionApp(QMainWindow):
             label.setText(f"Zoom: {factor * 100:.0f}%")
 
     def _show_shortcuts_dialog(self):
-        # UPDATED dialog text to include DocTR_DB
         shortcut_text = f"""
         <html>
         <head><style>
@@ -429,20 +426,20 @@ class LayoutDetectionApp(QMainWindow):
         </ul>
 
         <h3>Model Configuration Directions</h3>
-        <p>In the "Model" input box, you can use:</p>
-        <ul>
-            <li>
-                <b>Predefined Models:</b> Enter one of the following names directly:
-                <span class="models">DETR</span>, <span class="models">Yolo11</span>, <span class="models">Yolo8</span>, <span class="models">PaddleOCR</span>, or <span class="models">DocTR_DB</span>.
-            </li>
-            <li>
-                <b>Custom Model:</b> Enter the <b>full path</b> to your custom YOLO weight file or use the "Browse Model" button.
-            </li>
-        </ul>
-        <p>Output images will be saved in the <code>{OUTPUT_FOLDER_NAME}</code> subfolder within your repo.</p>
+                <p>In the "Model" input box, you can use:</p>
+                <ul>
+                    <li>
+                        <b>Predefined Models:</b> Enter one of the following names directly:
+                        <span class="models">DETR</span>, <span class="models">Yolo11</span>, <span class="models">Yolo8</span>, <span class="models">TSR</span>, <span class="models">LayoutLMv3</span>, <span class="models">DiT</span>, or <span class="models">Detectron2</span>.
+                    </li>
+                    <li>
+                        <b>Custom Model:</b> Enter the <b>full path</b> to your custom YOLO weight file or use the "Browse Model" button.
+                    </li>
+                </ul>
+                <p>Output images will be saved in the <code>{OUTPUT_FOLDER_NAME}</code> subfolder within your repo.</p>
 
-        </body>
-        </html>
+                </body>
+                </html>
         """
         msg = QMessageBox()
         msg.setWindowTitle("Keyboard Shortcuts & Model Info")
@@ -537,13 +534,15 @@ class LayoutDetectionApp(QMainWindow):
 
     def _check_run_prerequisites(self):
         model_input = self.model_path_edit.text().strip()
-        # UPDATED valid_predefined models to include DocTR_DB
+
         valid_predefined = model_input in [
             "DETR",
             "Yolo11",
             "Yolo8",
-            "PaddleOCR",
-            "DocTR_DB",
+            "TSR",
+            "LayoutLMv3",
+            "DiT",
+            "Detectron2",
         ]
         valid_custom_path = Path(model_input).is_file() if model_input else False
 
@@ -638,7 +637,7 @@ class LayoutDetectionApp(QMainWindow):
                     )
             else:
                 # This calls your layout_detector.py function
-                # This handles DETR, Yolo11, Yolo8, PaddleOCR, and DocTR_DB
+                # This handles DETR, Yolo11, Yolo8 and TSR
                 result_pil_img: Image.Image = self.detector.detect_layout(
                     self.current_model_type, img_path
                 )
