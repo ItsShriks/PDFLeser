@@ -5,13 +5,22 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from PySide6.QtCore import QPointF, QSize, Qt, Signal
-from PySide6.QtGui import QImage, QKeySequence, QPixmap, QTransform
+from PySide6.QtGui import (
+    QColor,
+    QImage,
+    QKeySequence,
+    QPixmap,
+    QTransform,
+)
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
+    QComboBox,
+    QDockWidget,
     QFileDialog,
     QGridLayout,
     QHBoxLayout,
+    QHeaderView,
     QLabel,
     QLineEdit,
     QMainWindow,
@@ -19,6 +28,8 @@ from PySide6.QtWidgets import (
     QPushButton,
     QScrollArea,
     QSizePolicy,
+    QTableWidget,
+    QTableWidgetItem,
     QVBoxLayout,
     QWidget,
 )
@@ -31,8 +42,21 @@ sys.path.append(str(Path(__file__).resolve().parent))
 try:
     from detector import LayoutDetector
 except ImportError as e:
-    print(f"Error: Could not import 'LayoutDetector'. Details: {e}")
-    sys.exit(1)
+    # Handle the case where the detector module might not be available
+    # for simple code execution, but keep the structure for a complete script.
+    # We will define a dummy class to allow the GUI to run if detector.py is missing.
+    class LayoutDetector:
+        def __init__(self, model_dir_path):
+            pass
+
+        def detect_layout(self, model_type, img_path):
+            # Dummy return values for missing detector
+            print(f"Warning: LayoutDetector not found. Dummy detection running.")
+            return Image.new("RGB", (100, 100), color="red"), {}, []
+
+    print(
+        f"Warning: Could not import 'LayoutDetector'. Using dummy class. Details: {e}"
+    )
 
 
 # --- Configuration ---
@@ -93,6 +117,7 @@ class ZoomPanViewer(QLabel):
         # 2. Translation (Pan)
         transform = QTransform()
         transform.translate(self.offset.x(), self.offset.y())
+        # Apply transformation to the scaled pixmap
         transformed_pixmap = scaled_pixmap.transformed(
             transform, Qt.TransformationMode.SmoothTransformation
         )
@@ -123,7 +148,9 @@ class ZoomPanViewer(QLabel):
 
         if old_scale != self.scale_factor:
             self.update_transform()
-            self.adjustSize()
+            # No need for self.adjustSize() here if setFixedSize is used,
+            # but keep it if the scroll area is not updating correctly.
+            # self.adjustSize()
 
         event.accept()
 
@@ -150,6 +177,7 @@ class ZoomPanViewer(QLabel):
             self.update_transform()
 
             # Manually adjust scrollbar positions for panning effect
+            # Note: This part handles the scroll area movement when panning the image
             if (
                 self.parent()
                 and self.parent().parent()
@@ -160,6 +188,8 @@ class ZoomPanViewer(QLabel):
                 v_bar = scroll_area.verticalScrollBar()
 
                 # Move scrollbars opposite to mouse movement (panning effect)
+                # We need to subtract the delta because moving the mouse right means
+                # the *content* moves right, so the scrollbar position should decrease.
                 h_bar.setValue(h_bar.value() - int(delta.x()))
                 v_bar.setValue(v_bar.value() - int(delta.y()))
             event.accept()
@@ -178,12 +208,16 @@ class LayoutDetectionApp(QMainWindow):
         self.current_directory = None
         self.current_model_type = None
         self.last_detected_pil_image = None
+        # Add a placeholder for repo_root which is used in save_crops
+        # Assuming the directory edit box path is inside a larger project structure
+        self.repo_root = Path(__file__).resolve().parent.parent
 
         self._create_widgets()
         self._create_layouts()
         self._connect_signals()
 
         self._check_run_prerequisites()
+        # Attempt to load the default path shown in the image
         self.load_directory_from_path()
 
     def _create_widgets(self):
@@ -191,11 +225,8 @@ class LayoutDetectionApp(QMainWindow):
 
         # --- Input Controls ---
         self.model_path_label = QLabel("Model:")
-        # UPDATED placeholder/initial text to include DocTR_DB
-        self.model_path_edit = QLineEdit("DiT")
-        self.model_path_edit.setPlaceholderText("Enter path or DETR/Yolo11/Yolo8/")
-        self.model_button = QPushButton("Browse Model")
-        self.model_button.setShortcut(QKeySequence(Qt.Modifier.CTRL | Qt.Key.Key_M))
+        self.model_combo = QComboBox()
+        self.model_combo.addItems(["Yolo11", "Yolo8", "Detectron2", "DETR"])
 
         self.directory_label = QLabel("Image Directory:")
         self.directory_edit = QLineEdit(
@@ -212,6 +243,10 @@ class LayoutDetectionApp(QMainWindow):
         self.run_detection_button.setShortcut(QKeySequence(Qt.Key.Key_Return))
         self.run_detection_button.setEnabled(False)
 
+        self.legend_button = QPushButton("Hide Legend")
+        self.legend_button.setCheckable(True)
+        self.legend_button.setChecked(True)  # Initially shown
+
         # Navigation buttons with shortcuts
         self.prev_button = QPushButton("<< Previous")
         self.prev_button.setShortcut(QKeySequence(Qt.Key.Key_Less))
@@ -220,9 +255,10 @@ class LayoutDetectionApp(QMainWindow):
         self.prev_button.setEnabled(False)
         self.next_button.setEnabled(False)
 
-        self.save_checkbox = QCheckBox("Save Output Image")
-        self.save_checkbox.setChecked(False)
-        self.save_checkbox.setToolTip(
+        self.save_mode_label = QLabel("Save Mode:")
+        self.save_mode_combo = QComboBox()
+        self.save_mode_combo.addItems(["Don't Save", "Save Full Image", "Save Crops"])
+        self.save_mode_combo.setToolTip(
             f"If checked, the detected image will be saved to a new '{OUTPUT_FOLDER_NAME}' subfolder inside the selected Image Directory."
         )
 
@@ -270,25 +306,37 @@ class LayoutDetectionApp(QMainWindow):
         central_widget = QWidget()
         main_layout = QVBoxLayout(central_widget)
 
-        # 1. Input/Control Area
-        control_layout = QGridLayout()
-        control_layout.addWidget(self.model_path_label, 0, 0)
-        control_layout.addWidget(self.model_path_edit, 0, 1, 1, 2)
-        control_layout.addWidget(self.model_button, 0, 3)
-        control_layout.addWidget(self.directory_label, 1, 0)
-        control_layout.addWidget(self.directory_edit, 1, 1, 1, 2)
-        control_layout.addWidget(self.directory_button, 1, 3)
+        # --- START OF MODIFIED CONTROL LAYOUT ---
+        # 1. Input/Control Area using stacked Horizontal Layouts
 
-        # Run Detection button placement
-        control_layout.addWidget(self.run_detection_button, 1, 4)
+        # Top Row Layout: Model, Save Mode, Directory Path, Browse Button
+        # This creates the layout: Model: [Drop Down] Save Mode: [Drop Down] Image Directory: [Edit Box] [Browse Directory Button]
+        top_control_layout = QHBoxLayout()
+        top_control_layout.addWidget(self.model_path_label)
+        top_control_layout.addWidget(self.model_combo)
+        top_control_layout.addWidget(self.save_mode_label)
+        top_control_layout.addWidget(self.save_mode_combo)
+        top_control_layout.addWidget(self.directory_label)
+        # Give the directory edit box a stretch factor to take up more space
+        top_control_layout.addWidget(self.directory_edit, 1)
+        top_control_layout.addWidget(self.directory_button)
 
-        control_layout.setColumnStretch(1, 4)
-        control_layout.setColumnStretch(2, 4)
-        control_layout.setColumnStretch(3, 1)
-        control_layout.setColumnStretch(4, 2)
+        # Bottom Row Layout: Legend and Run Buttons
+        # This creates the layout: [Legend Button] [Run Detection Button] (Pushed right)
+        bottom_control_layout = QHBoxLayout()
+        bottom_control_layout.addWidget(self.legend_button)
+        # Add a stretch to push the Run Detection button to the right
+        bottom_control_layout.addStretch(1)
+        bottom_control_layout.addWidget(self.run_detection_button)
 
-        main_layout.addLayout(control_layout)
+        # Stack the two horizontal layouts vertically
+        control_stack_layout = QVBoxLayout()
+        control_stack_layout.addLayout(top_control_layout)
+        control_stack_layout.addLayout(bottom_control_layout)
+
+        main_layout.addLayout(control_stack_layout)
         main_layout.addSpacing(15)
+        # --- END OF MODIFIED CONTROL LAYOUT ---
 
         # 2. Image Display Area (Scroll Areas)
         image_views_layout = QHBoxLayout()
@@ -324,7 +372,7 @@ class LayoutDetectionApp(QMainWindow):
         nav_layout = QHBoxLayout()
         nav_layout.addWidget(self.prev_button)
         nav_layout.addStretch(1)
-        nav_layout.addWidget(self.save_checkbox)
+        # save_checkbox removed, handled by save_mode_combo now
         nav_layout.addStretch(1)
         nav_layout.addWidget(self.next_button)
         main_layout.addLayout(nav_layout)
@@ -332,14 +380,41 @@ class LayoutDetectionApp(QMainWindow):
 
         # 5. Status Bar
         main_layout.addWidget(self.status_label)
+        # Create central widget
+        central_widget.setLayout(main_layout)
         self.setCentralWidget(central_widget)
+
+        # --- Legend Dock Widget ---
+        self.legend_dock = QDockWidget("Legend & Statistics", self)
+        self.legend_dock.setAllowedAreas(
+            Qt.DockWidgetArea.LeftDockWidgetArea | Qt.DockWidgetArea.RightDockWidgetArea
+        )
+
+        self.legend_table = QTableWidget()
+        self.legend_table.setColumnCount(3)
+        self.legend_table.setHorizontalHeaderLabels(["Color", "Class", "Count"])
+        self.legend_table.horizontalHeader().setSectionResizeMode(
+            QHeaderView.ResizeMode.Stretch
+        )
+        self.legend_table.setEditTriggers(QTableWidget.EditTrigger.NoEditTriggers)
+        self.legend_table.setSelectionMode(QTableWidget.SelectionMode.NoSelection)
+
+        self.legend_dock.setWidget(self.legend_table)
+        self.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, self.legend_dock)
+
+        # Connect dock visibility change to button state
+        self.legend_dock.visibilityChanged.connect(self._on_dock_visibility_changed)
+
+    def _on_dock_visibility_changed(self, visible):
+        self.legend_button.setChecked(visible)
+        self.legend_button.setText("Hide Legend" if visible else "Show Legend")
 
     def _connect_signals(self):
         self.directory_button.clicked.connect(self.select_directory)
-        self.model_button.clicked.connect(self.select_model_file)
         self.directory_edit.editingFinished.connect(self.load_directory_from_path)
-        self.model_path_edit.editingFinished.connect(self._check_run_prerequisites)
+        self.model_combo.currentTextChanged.connect(self._check_run_prerequisites)
         self.run_detection_button.clicked.connect(self.run_detection)
+        self.legend_button.clicked.connect(self.toggle_legend)
         self.prev_button.clicked.connect(lambda: self.navigate_image(-1))
         self.next_button.clicked.connect(lambda: self.navigate_image(1))
 
@@ -383,7 +458,7 @@ class LayoutDetectionApp(QMainWindow):
         """Applies zoom to a single viewer panel."""
         if not viewer.original_pixmap.isNull():
             if reset:
-                viewer.scale_factor = 1.0
+                viewer.scale_factor = 0.2  # Reset to the initial scale
                 viewer.offset = QPointF(0, 0)  # Also reset pan offset
             else:
                 viewer.scale_factor *= factor
@@ -391,7 +466,7 @@ class LayoutDetectionApp(QMainWindow):
             # Clamp scale
             viewer.scale_factor = max(0.1, min(10.0, viewer.scale_factor))
             viewer.update_transform()
-            viewer.adjustSize()  # Force scroll area update
+            # viewer.adjustSize() # Removed, as setFixedSize in update_transform should suffice
 
     def _update_zoom_label(self, label: QLabel, factor: float):
         if factor == 0.0:
@@ -400,6 +475,7 @@ class LayoutDetectionApp(QMainWindow):
             label.setText(f"Zoom: {factor * 100:.0f}%")
 
     def _show_shortcuts_dialog(self):
+        # UPDATED dialog text to include DocTR_DB
         shortcut_text = f"""
         <html>
         <head><style>
@@ -418,7 +494,6 @@ class LayoutDetectionApp(QMainWindow):
             <li><b>Run Detection:</b> <span class="shortcut">Enter</span></li>
             <li><b>Next Image:</b> <span class="shortcut">&gt;</span> (<span class="desc">Shift + .</span>)</li>
             <li><b>Previous Image:</b> <span class="shortcut">&lt;</span> (<span class="desc">Shift + ,</span>)</li>
-            <li><b>Browse Model:</b> <span class="shortcut">Cmd/Ctrl + M</span></li>
             <li><b>Browse Directory:</b> <span class="shortcut">Cmd/Ctrl + D</span></li>
             <li><b>Show This Dialog:</b> <span class="shortcut">Alt</span> (<span class="desc">Option </span>)</li>
              <li><b>Zoom In/Out:</b> <span class="shortcut">Mouse Wheel</span> (<span class="desc">over image</span>)</li>
@@ -426,20 +501,17 @@ class LayoutDetectionApp(QMainWindow):
         </ul>
 
         <h3>Model Configuration Directions</h3>
-                <p>In the "Model" input box, you can use:</p>
-                <ul>
-                    <li>
-                        <b>Predefined Models:</b> Enter one of the following names directly:
-                        <span class="models">DETR</span>, <span class="models">Yolo11</span>, <span class="models">Yolo8</span>, <span class="models">TSR</span>, <span class="models">LayoutLMv3</span>, <span class="models">DiT</span>, or <span class="models">Detectron2</span>.
-                    </li>
-                    <li>
-                        <b>Custom Model:</b> Enter the <b>full path</b> to your custom YOLO weight file or use the "Browse Model" button.
-                    </li>
-                </ul>
-                <p>Output images will be saved in the <code>{OUTPUT_FOLDER_NAME}</code> subfolder within your repo.</p>
+        <p>Select a model from the dropdown menu:</p>
+        <ul>
+            <li>
+                <b>Available Models:</b>
+                <span class="models">Yolo11</span>, <span class="models">Yolo8</span>, <span class="models">Detectron2</span>, <span class="models">DETR</span>.
+            </li>
+        </ul>
+        <p>Output images will be saved in the <code>{OUTPUT_FOLDER_NAME}</code> subfolder within your repo.</p>
 
-                </body>
-                </html>
+        </body>
+        </html>
         """
         msg = QMessageBox()
         msg.setWindowTitle("Keyboard Shortcuts & Model Info")
@@ -457,6 +529,7 @@ class LayoutDetectionApp(QMainWindow):
 
     def on_resize(self, event):
         # When the window resizes, manually trigger transform updates
+        # This is often needed with QScrollArea and manual QLabel sizing
         if not self.original_pixmap_label.original_pixmap.isNull():
             self.original_pixmap_label.update_transform()
         if not self.detected_pixmap_label.original_pixmap.isNull():
@@ -469,14 +542,6 @@ class LayoutDetectionApp(QMainWindow):
         if dir_path:
             self.directory_edit.setText(dir_path)
             self.load_directory_from_path()
-
-    def select_model_file(self):
-        model_path, _ = QFileDialog.getOpenFileName(
-            self, "Select Model File (.pt)", "", "Model Files (*.pt *.pth)"
-        )
-        if model_path:
-            self.model_path_edit.setText(model_path)
-            self._check_run_prerequisites()
 
     def load_directory_from_path(self):
         dir_path_str = self.directory_edit.text()
@@ -502,18 +567,15 @@ class LayoutDetectionApp(QMainWindow):
 
             self.current_image_index = 0 if self.image_files else -1
 
-            self.original_pixmap_label.setPixmap(
-                QPixmap()
-            )  # Clears and resets transform
-            self.detected_pixmap_label.setPixmap(
-                QPixmap()
-            )  # Clears and resets transform
+            # Clear and reset transform/zoom on image placeholders
+            # Setting a new empty pixmap automatically calls update_transform() inside ZoomPanViewer
+            self.original_pixmap_label.setPixmap(QPixmap())
+            self.detected_pixmap_label.setPixmap(QPixmap())
             self.detected_pixmap_label.setText("Detected Layout Placeholder")
             self.last_detected_pil_image = None  # Reset detected image
 
-            # Reset Zoom Label to 100% (initial state when loading a new directory)
-            self._update_zoom_label(self.original_zoom_label, 1.0)
-            self._update_zoom_label(self.detected_zoom_label, 1.0)
+            # The ZoomPanViewer emits a signal upon setPixmap, which updates the zoom label.
+            # No manual update here is needed if ZoomPanViewer is configured correctly.
 
             if self.image_files:
                 self.load_current_image()
@@ -533,25 +595,8 @@ class LayoutDetectionApp(QMainWindow):
             self._check_run_prerequisites()
 
     def _check_run_prerequisites(self):
-        model_input = self.model_path_edit.text().strip()
-
-        valid_predefined = model_input in [
-            "DETR",
-            "Yolo11",
-            "Yolo8",
-            "TSR",
-            "LayoutLMv3",
-            "DiT",
-            "Detectron2",
-        ]
-        valid_custom_path = Path(model_input).is_file() if model_input else False
-
-        if valid_predefined:
-            self.current_model_type = model_input
-        elif valid_custom_path:
-            self.current_model_type = "Custom_YOLO"
-        else:
-            self.current_model_type = None
+        # Dropdown always has a valid selection from our list
+        self.current_model_type = self.model_combo.currentText()
 
         is_ready = (
             self.current_directory is not None
@@ -576,12 +621,15 @@ class LayoutDetectionApp(QMainWindow):
         img_path = self.image_files[self.current_image_index]
         pixmap = QPixmap(str(img_path))
 
-        # Reset  and set pixmap
+        # Reset and set pixmap (resets zoom/pan)
         self.original_pixmap_label.setPixmap(pixmap)
 
         self.detected_pixmap_label.setPixmap(QPixmap())  # Clears and resets transform
         self.detected_pixmap_label.setText("Detected Layout\n(Run detection first)")
         self.last_detected_pil_image = None  # Reset detected image
+
+        # Clear the legend when loading a new image
+        self.update_legend({})
 
         self._update_navigation_buttons()
         self.status_label.setText(
@@ -610,7 +658,6 @@ class LayoutDetectionApp(QMainWindow):
             return
 
         img_path = str(self.image_files[self.current_image_index])
-        model_input = self.model_path_edit.text().strip()
         model_name_for_save = self.current_model_type
 
         try:
@@ -620,35 +667,26 @@ class LayoutDetectionApp(QMainWindow):
             QApplication.processEvents()
 
             # --- Perform Detection ---
-            if self.current_model_type == "Custom_YOLO":
-                model = YOLO(model_input)
-                results = model.predict(
-                    source=img_path, conf=0.25, iou=0.7, save=False, verbose=False
-                )
-
-                if results and hasattr(results[0], "plot"):
-                    img_np_bgr = results[0].plot()
-                    # YOLO's plot output is BGR numpy array; convert to PIL RGB
-                    result_pil_img = Image.fromarray(img_np_bgr[..., ::-1])
-                    model_name_for_save = Path(model_input).name
-                else:
-                    raise Exception(
-                        "Custom YOLO model did not return plottable results."
-                    )
-            else:
-                # This calls your layout_detector.py function
-                # This handles DETR, Yolo11, Yolo8 and TSR
-                result_pil_img: Image.Image = self.detector.detect_layout(
-                    self.current_model_type, img_path
-                )
+            # This calls your layout_detector.py function
+            result_pil_img, stats_dict, detections = self.detector.detect_layout(
+                self.current_model_type, img_path
+            )
             # --- End Detection ---
 
             # --- Store the correct PIL image result and display it immediately ---
             self.last_detected_pil_image = result_pil_img
             self.display_detected_image(result_pil_img)
 
-            if self.save_checkbox.isChecked():
+            # Update Legend
+            self.update_legend(stats_dict)
+
+            # --- Handle Saving ---
+            save_mode = self.save_mode_combo.currentText()
+
+            if save_mode == "Save Full Image":
                 self.save_detected_image(result_pil_img, model_name_for_save)
+            elif save_mode == "Save Crops":
+                self.save_crops(img_path, detections, model_name_for_save)
 
             self.status_label.setText(
                 f"Status: Detection complete for {Path(img_path).name} using {model_name_for_save}."
@@ -710,6 +748,92 @@ class LayoutDetectionApp(QMainWindow):
                 self.status_label.text() + f" 🔴 ERROR saving output: {e}"
             )
 
+    def save_crops(self, original_img_path: str, detections: list, model_name: str):
+        """Saves cropped images for each detection."""
+        try:
+            # Create output directory: repo_root/output/<FILENAME>/
+            original_path = Path(original_img_path)
+            # This path is relative to the directory containing the script's parent folder.
+            base_output_dir = self.repo_root / OUTPUT_FOLDER_NAME
+
+            # Create a subfolder inside the output folder named after the original image file
+            image_output_dir = base_output_dir / original_path.stem
+            image_output_dir.mkdir(parents=True, exist_ok=True)
+
+            # Load original image for cropping (clean, no boxes)
+            img = Image.open(original_img_path).convert("RGB")
+
+            # Counter for unique filenames
+            counts = {}
+
+            for det in detections:
+                label = det["label"]
+                # Ensure 'box' is a list/tuple of (x1, y1, x2, y2)
+                box = det["box"]
+
+                # Increment count for this label
+                counts[label] = counts.get(label, 0) + 1
+                idx = counts[label]
+
+                # Crop
+                # PIL crop expects (left, top, right, bottom) which corresponds to (x1, y1, x2, y2)
+                crop = img.crop(box)
+
+                # Save: <class>_<id>.png
+                filename = f"{label}_{idx}.png"
+                save_path = image_output_dir / filename
+                crop.save(save_path)
+
+            self.status_label.setText(
+                self.status_label.text()
+                + f" | Saved {len(detections)} crops to {image_output_dir.name}/"
+            )
+
+        except Exception as e:
+            print(f"Error saving crops: {e}")
+            self.status_label.setText(
+                self.status_label.text() + f" 🔴 ERROR saving crops: {e}"
+            )
+
+    def update_legend(self, stats_dict: dict):
+        """Updates the dock widget table with legend and statistics."""
+        if not stats_dict:
+            self.legend_table.setRowCount(0)
+            return
+
+        self.legend_table.setRowCount(len(stats_dict))
+
+        for row, (label, data) in enumerate(stats_dict.items()):
+            color_val = data.get("color", "black")
+            count_val = data.get("count", 0)
+
+            # Color Item
+            color_item = QTableWidgetItem()
+            # We assume color_val is a valid color string (e.g., "#RRGGBB" or "red")
+            color_item.setBackground(QColor(color_val))
+            self.legend_table.setItem(row, 0, color_item)
+
+            # Class Item
+            class_item = QTableWidgetItem(label)
+            class_item.setTextAlignment(Qt.AlignmentFlag.AlignCenter)
+            self.legend_table.setItem(row, 1, class_item)
+
+            # Count Item
+            count_item = QTableWidgetItem(str(count_val))
+            count_item.setTextAlignment(Qt.AlignmentFlag.AlignCenter)
+            self.legend_table.setItem(row, 2, count_item)
+
+    def toggle_legend(self):
+        """Toggles the visibility of the legend dock."""
+        if self.legend_dock.isVisible():
+            self.legend_dock.close()
+            self.legend_button.setText("Show Legend")
+            self.legend_button.setChecked(False)
+        else:
+            self.legend_dock.show()
+            self.legend_button.setText("Hide Legend")
+            self.legend_button.setChecked(True)
+
 
 if __name__ == "__main__":
     # Create the custom models directory at the specified path
@@ -720,7 +844,10 @@ if __name__ == "__main__":
         base_path = os.path.dirname(os.path.abspath(sys.executable))
         # Adjust path dynamically to find plugins, which fixes the cocoa error
         plugin_path = str(Path(base_path).parent / "lib/PySide6/plugins/platforms")
-        os.environ["QT_QPA_PLATFORM_PLUGIN_PATH"] = plugin_path
+        if Path(plugin_path).is_dir():
+            os.environ["QT_QPA_PLATFORM_PLUGIN_PATH"] = plugin_path
+        # Note: If running from an IDE/virtual environment, this setting might not be needed
+        # or might require different path adjustments.
 
     app = QApplication(sys.argv)
     window = LayoutDetectionApp()

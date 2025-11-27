@@ -4,9 +4,16 @@ import layoutparser as lp
 import numpy as np
 from PIL import Image, ImageDraw
 
+from pathlib import Path
+
 # Configuration for the LayoutParser Detectron2 Model
+# Resolve local config path
+MODULE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = MODULE_DIR.parent
+CONFIG_PATH = PROJECT_ROOT / "Models" / "config_mask_rcnn_R_50_FPN_3x.yml"
+
 D2_CONFIG = {
-    "config_path": "lp://PubLayNet/maskrcnn_R_50_FPN_3x/config",
+    "config_path": str(CONFIG_PATH),
     "label_map": {0: "Text", 1: "Title", 2: "List", 3: "Table", 4: "Figure"},
     "extra_config": ["MODEL.ROI_HEADS.SCORE_THRESH_TEST", 0.8],
 }
