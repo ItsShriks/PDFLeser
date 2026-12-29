@@ -70,7 +70,19 @@ OCR accuracy has not been measured yet. Common errors include text over logos or
 
 ## Ensemble model
 
-The ensemble runs several detectors on the same page and merges their boxes, so one model can cover what another misses. There are two versions:
+The ensemble runs several detectors on the same page and merges their boxes, so one model can cover what another misses.
+
+**What it can do**
+
+- **Find page elements:** text, titles, lists, tables and figures
+- **Combine models:** merge overlapping boxes from different detectors into one result
+- **Read the text:** run Tesseract on the detected regions, in German and English by default
+- **Fill gaps:** use OCR and gap detection to add areas the detectors missed
+- **Adapt to the document:** choose a preset for clean, complex or form-like pages, or set the thresholds yourself
+- **Export results:** save JSON with positions, scores and text, a plain text file, cropped regions or an annotated image
+- **Use your own model:** plug in custom YOLO weights, or run a single detector on its own
+
+These features are split across two versions:
 
 | | [`ensemble.py`](src/ensemble.py) | [`ensemble_detection.py`](src/ensemble_detection.py) |
 |---|---|---|
@@ -93,8 +105,6 @@ flowchart LR
 *How `ensemble.py` works.*
 
 Both R-CNN models use a ResNet-50 FPN backbone trained on PubLayNet, which has five classes: text, title, list, table and figure.
-
-The ensemble **has not been benchmarked** on the invoice dataset yet, so the scores above are for the fine-tuned YOLO11n alone.
 
 ## Setup
 
@@ -119,7 +129,7 @@ conda env create -f Essentials/yolo.yml
 conda activate yolo
 ```
 
-The Conda files were exported on macOS, so other systems may need different package builds. The ensemble also needs Tesseract with German language data (on macOS: `brew install tesseract tesseract-lang`).
+The Conda files were exported on macOS, so other systems may need different package builds. The ensemble uses Detectron2, which may not work on macOS, so Linux is recommended for it. It also needs Tesseract with German language data (on Ubuntu: `sudo apt-get install tesseract-ocr tesseract-ocr-deu`).
 
 ### Pretrained models
 
@@ -211,7 +221,7 @@ Padh_Lo/
 
 ## Known limitations
 
-- **Ensemble accuracy:** the ensemble has not been measured on the invoice dataset.
+- **Ensemble accuracy:** the ensemble has not been measured on the invoice dataset. The scores under [Results](#results) are for the fine-tuned YOLO11n alone.
 - **Merged classes:** `ensemble.py` translates YOLO classes to the five PubLayNet classes so that boxes can be merged. Some detail is lost; for example, page headers, footers and captions all become "Text".
 - **DETR:** the desktop viewer needs the DETR model in `Models/detr`, which is not in the release.
 
