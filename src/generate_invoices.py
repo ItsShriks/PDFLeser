@@ -169,7 +169,7 @@ for template_file in html_files:
         else:
             # Generate normal PDF
             # pdf_file = output_folder / f"invoice_{file_index}.pdf"
-            pdf_file = output_folder / f"{template_file.stem}_invoice_{file_index}.png"
+            pdf_file = output_folder / f"{template_file.stem}_invoice_{file_index}.pdf"
             HTML(string=html_content).write_pdf(
                 pdf_file, stylesheets=[CSS(string="@page { size: A4; margin: 20mm }")]
             )

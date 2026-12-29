@@ -11,6 +11,32 @@ import torch
 from PIL import Image
 from ultralytics import YOLO
 
+from layout_models import (
+    PUBLAYNET_MASK_RCNN,
+    ensure_config,
+    find_yolo11_weights,
+    weights_config,
+)
+
+# YOLO models use other class names than PubLayNet. Translate them so that boxes
+# from both models can be merged. Names not listed here are kept unchanged.
+YOLO_TO_PUBLAYNET = {
+    # DocLayNet classes (pretrained models)
+    "caption": "Text",
+    "footnote": "Text",
+    "formula": "Text",
+    "list-item": "List",
+    "page-footer": "Text",
+    "page-header": "Text",
+    "picture": "Figure",
+    "section-header": "Title",
+    "table": "Table",
+    "text": "Text",
+    "title": "Title",
+    # Invoice dataset (fine-tuned models); also has "table"
+    "section": "Text",
+}
+
 
 class DocumentLayoutExtractor:
     """
@@ -96,8 +122,9 @@ class DocumentLayoutExtractor:
             print("Loading Mask R-CNN R50-FPN-3x model...")
             try:
                 self.mask_rcnn = lp.Detectron2LayoutModel(
-                    "lp://PubLayNet/mask_rcnn_R_50_FPN_3x/config",
+                    ensure_config(PUBLAYNET_MASK_RCNN),
                     extra_config=[
+                        *weights_config(PUBLAYNET_MASK_RCNN),
                         "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
                         score_threshold,
                         "MODEL.ROI_HEADS.NMS_THRESH_TEST",
@@ -303,9 +330,9 @@ class DocumentLayoutExtractor:
                     if score >= self.score_threshold:
                         x1, y1, x2, y2 = box
 
-                        # Map class to label (adjust based on your YOLO training)
-                        # If YOLO is trained on PubLayNet, use same mapping
-                        label = self.label_map.get(cls, f"Class_{cls}")
+                        # Use the model's own class names, translated to PubLayNet
+                        name = result.names[int(cls)]
+                        label = YOLO_TO_PUBLAYNET.get(name.lower(), name)
 
                         block = lp.TextBlock(
                             block=lp.Rectangle(x1, y1, x2, y2),
@@ -818,9 +845,9 @@ Training YOLO11 on PubLayNet:
     model_select.add_argument(
         "--yolo-model",
         type=str,
-        default="Models/yolo11n_doc_layout.pt",
+        default=None,
         metavar="PATH",
-        help="Path to custom YOLO11 model (default: uses yolo11n_doc_layout.pt)",
+        help="Path to YOLO11 model (default: YOLO11 document-layout model in Models/)",
     )
     model_select.add_argument(
         "--only-yolo", action="store_true", help="Use only YOLO11 model (no Mask R-CNN)"
@@ -1063,7 +1090,7 @@ if __name__ == "__main__":
         extractor = DocumentLayoutExtractor(
             score_threshold=args.score_threshold,
             nms_threshold=args.nms_threshold,
-            yolo_model_path=args.yolo_model,
+            yolo_model_path=args.yolo_model or str(find_yolo11_weights()),
             use_yolo=use_yolo,
             use_maskrcnn=use_maskrcnn,
             tesseract_cmd=args.tesseract_cmd,

@@ -4,18 +4,22 @@ import layoutparser as lp
 import numpy as np
 from PIL import Image, ImageDraw
 
-from pathlib import Path
+from layout_models import (
+    PUBLAYNET_MASK_RCNN,
+    config_path,
+    ensure_config,
+    weights_config,
+)
 
 # Configuration for the LayoutParser Detectron2 Model
-# Resolve local config path
-MODULE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = MODULE_DIR.parent
-CONFIG_PATH = PROJECT_ROOT / "Models" / "config_mask_rcnn_R_50_FPN_3x.yml"
-
 D2_CONFIG = {
-    "config_path": str(CONFIG_PATH),
+    "config_path": str(config_path(PUBLAYNET_MASK_RCNN)),
     "label_map": {0: "Text", 1: "Title", 2: "List", 3: "Table", 4: "Figure"},
-    "extra_config": ["MODEL.ROI_HEADS.SCORE_THRESH_TEST", 0.8],
+    "extra_config": [
+        "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
+        0.8,
+        *weights_config(PUBLAYNET_MASK_RCNN),
+    ],
 }
 
 # Define a consistent color map for visualization
@@ -41,7 +45,7 @@ class Detectron2Detector:
         try:
             # Note: We use lp.models.Detectron2LayoutModel for robust import path
             self.model = lp.models.Detectron2LayoutModel(
-                config_path=D2_CONFIG["config_path"],
+                config_path=ensure_config(PUBLAYNET_MASK_RCNN),
                 label_map=D2_CONFIG["label_map"],
                 extra_config=D2_CONFIG["extra_config"],
             )

@@ -10,6 +10,8 @@ from PIL import Image, ImageDraw, ImageFont
 from transformers import AutoImageProcessor, DetrForSegmentation
 from ultralytics import YOLO
 
+from layout_models import find_yolo11_weights
+
 warnings.filterwarnings("ignore", category=UserWarning, module="torch")
 
 # --------------------------
@@ -120,8 +122,7 @@ class LayoutDetector:
         print("DETR model loaded. ")
 
     def _load_yolo11_model(self):
-        yolo11_model_name = "yolo11n_doc_layout.pt"
-        yolo11_path = self.MODEL_DIR / yolo11_model_name
+        yolo11_path = find_yolo11_weights(self.MODEL_DIR)
         print("Loading YOLOv11 model from:", yolo11_path)
 
         if not yolo11_path.exists():

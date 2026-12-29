@@ -4,6 +4,8 @@ import layoutparser as lp
 import numpy as np
 from PIL import Image
 
+from layout_models import PUBLAYNET_MASK_RCNN, ensure_config, weights_config
+
 # Detectron2 model configuration is handled in detector.py
 
 
@@ -15,9 +17,13 @@ def load_detectron2_model():
     # The actual model instance will be created only once in the detector.
     config_params = {
         # Using a Fast R-CNN model fine-tuned on PubLayNet
-        "config_path": "lp://PubLayNet/maskrcnn_R_50_FPN_3x/config",
+        "config_path": ensure_config(PUBLAYNET_MASK_RCNN),
         "label_map": {0: "Text", 1: "Title", 2: "List", 3: "Table", 4: "Figure"},
-        "extra_config": ["MODEL.ROI_HEADS.SCORE_THRESH_TEST", 0.8],
+        "extra_config": [
+            "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
+            0.8,
+            *weights_config(PUBLAYNET_MASK_RCNN),
+        ],
     }
     return config_params
 

@@ -24,6 +24,13 @@ import layoutparser as lp
 import numpy as np
 import pytesseract
 
+from layout_models import (
+    PUBLAYNET_FASTER_RCNN,
+    PUBLAYNET_MASK_RCNN,
+    ensure_config,
+    weights_config,
+)
+
 # Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -79,18 +86,8 @@ PRESETS = {
 }
 
 
-from pathlib import Path
-
-# Resolve local config paths
-MODULE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = MODULE_DIR.parent
-MASK_CONFIG_PATH = PROJECT_ROOT / "Models" / "config_mask_rcnn_R_50_FPN_3x.yml"
-FAST_CONFIG_PATH = PROJECT_ROOT / "Models" / "config_faster_rcnn_R_50_FPN_3x.yml"
-
 def ensemble_detection(
     image: np.ndarray,
-    mask_config: str = str(MASK_CONFIG_PATH),
-    fast_config: str = str(FAST_CONFIG_PATH),
     score_thresh: float = 0.2,
     nms_thresh: float = 0.1,
     label_map: Optional[dict] = None,
@@ -101,8 +98,6 @@ def ensemble_detection(
 
     Args:
         image: RGB numpy image (H,W,3)
-        mask_config: layoutparser config path for mask model
-        fast_config: layoutparser config path for faster model
         score_thresh: detection score threshold to set in extra_config
         nms_thresh: NMS threshold for detections
         label_map: optional label map dict
@@ -122,11 +117,15 @@ def ensemble_detection(
     ]
     # Initialize models
     mask_model = lp.Detectron2LayoutModel(
-        config_path=mask_config, extra_config=extra_cfg, label_map=label_map
+        config_path=ensure_config(PUBLAYNET_MASK_RCNN),
+        extra_config=extra_cfg + weights_config(PUBLAYNET_MASK_RCNN),
+        label_map=label_map,
     )
 
     fast_model = lp.Detectron2LayoutModel(
-        config_path=fast_config, extra_config=extra_cfg, label_map=label_map
+        config_path=ensure_config(PUBLAYNET_FASTER_RCNN),
+        extra_config=extra_cfg + weights_config(PUBLAYNET_FASTER_RCNN),
+        label_map=label_map,
     )
     # Get predictions (layoutparser returns lp.Layout)
     mask_layout: lp.Layout = mask_model.detect(image)

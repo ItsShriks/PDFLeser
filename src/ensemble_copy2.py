@@ -6,6 +6,13 @@ import matplotlib.patches as patches
 import matplotlib.pyplot as plt
 import numpy as np
 
+from layout_models import (
+    PUBLAYNET_FASTER_RCNN,
+    PUBLAYNET_MASK_RCNN,
+    ensure_config,
+    weights_config,
+)
+
 
 class DocumentLayoutExtractor:
     """
@@ -27,8 +34,9 @@ class DocumentLayoutExtractor:
         # Initialize Mask R-CNN model
         print("Loading Mask R-CNN R50-FPN-3x model...")
         self.mask_rcnn = lp.Detectron2LayoutModel(
-            "lp://PubLayNet/mask_rcnn_R_50_FPN_3x/config",
+            ensure_config(PUBLAYNET_MASK_RCNN),
             extra_config=[
+                *weights_config(PUBLAYNET_MASK_RCNN),
                 "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
                 score_threshold,
                 "MODEL.ROI_HEADS.NMS_THRESH_TEST",
@@ -40,8 +48,9 @@ class DocumentLayoutExtractor:
         # Initialize Faster R-CNN model
         print("Loading Faster R-CNN R50-FPN-3x model...")
         self.faster_rcnn = lp.Detectron2LayoutModel(
-            "lp://PubLayNet/faster_rcnn_R_50_FPN_3x/config",
+            ensure_config(PUBLAYNET_FASTER_RCNN),
             extra_config=[
+                *weights_config(PUBLAYNET_FASTER_RCNN),
                 "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
                 score_threshold,
                 "MODEL.ROI_HEADS.NMS_THRESH_TEST",

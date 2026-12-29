@@ -21,20 +21,22 @@ except ImportError:
     exit(1)
 
 
+from layout_models import ensure_config, weights_config
+
 # Available pre-trained models
 AVAILABLE_MODELS = {
     "publaynet_fast": {
-        "path": "lp://PubLayNet/faster_rcnn_R_50_FPN_3x/config",
+        "path": "PubLayNet/faster_rcnn_R_50_FPN_3x",
         "labels": {0: "Text", 1: "Title", 2: "List", 3: "Table", 4: "Figure"},
         "description": "Fast, good for scientific papers (default, may miss invoice elements)",
     },
     "publaynet_accurate": {
-        "path": "lp://PubLayNet/mask_rcnn_X_101_32x8d_FPN_3x/config",
+        "path": "PubLayNet/mask_rcnn_X_101_32x8d_FPN_3x",
         "labels": {0: "Text", 1: "Title", 2: "List", 3: "Table", 4: "Figure"},
         "description": "Most accurate for scientific papers, slower",
     },
     "primalayout": {
-        "path": "lp://PrimaLayout/mask_rcnn_R_50_FPN_3x/config",
+        "path": "PrimaLayout/mask_rcnn_R_50_FPN_3x",
         "labels": {
             0: "TextRegion",
             1: "ImageRegion",
@@ -46,12 +48,12 @@ AVAILABLE_MODELS = {
         "description": "BEST for invoices/business documents - historical & modern layouts",
     },
     "tablebank": {
-        "path": "lp://TableBank/faster_rcnn_R_50_FPN_3x/config",
+        "path": "TableBank/faster_rcnn_R_50_FPN_3x",
         "labels": {0: "Table"},
         "description": "Specialized for table detection only",
     },
     "newspaper": {
-        "path": "lp://NewspaperNavigator/faster_rcnn_R_50_FPN_3x/config",
+        "path": "NewspaperNavigator/faster_rcnn_R_50_FPN_3x",
         "labels": {
             0: "Photograph",
             1: "Illustration",
@@ -142,9 +144,10 @@ class LayoutDetector:
         device = get_optimal_device()
 
         model = Detectron2LayoutModel(
-            config_path=model_config["path"],
+            config_path=ensure_config(model_config["path"]),
             label_map=model_config["labels"],
             extra_config=[
+                *weights_config(model_config["path"]),
                 "MODEL.DEVICE",
                 device,
                 "MODEL.ROI_HEADS.SCORE_THRESH_TEST",
