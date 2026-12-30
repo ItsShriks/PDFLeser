@@ -62,7 +62,7 @@ except ImportError as e:
 # --- Configuration ---
 SUPPORTED_IMAGE_EXTENSIONS = [".png", ".jpeg", ".jpg"]
 
-# Paths relative to the script's location (/Users/shrikar/Padh_Lo/src)
+# Paths relative to the script's location
 # Project root is '..' from the 'src' directory
 MODEL_DIR_PATH = Path(__file__).resolve().parent.parent / "Models"
 OUTPUT_FOLDER_NAME = (

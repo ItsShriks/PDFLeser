@@ -4,7 +4,7 @@ from ultralytics import YOLO
 def main():
     parser = argparse.ArgumentParser(description="YOLOv11 Inference Script", formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     parser.add_argument(
-        '--model', type=str, default='/Users/shrikar/Padh_Lo/output/runs/detect/template_v1/weights/best.pt',
+        '--model', type=str, default='output/runs/detect/template_v1/weights/best.pt',
         help="Path to trained YOLO model weights (.pt/.pb)"
     )
     parser.add_argument(

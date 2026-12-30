@@ -31,12 +31,7 @@ def save_to_txt(text, output_path):
 
 def get_output_path(file_path):
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    repo_root = script_dir
-    while os.path.basename(repo_root) != "Padh_Lo":
-        parent = os.path.dirname(repo_root)
-        if parent == repo_root:
-            raise RuntimeError("Could not find Padh_Lo directory in path hierarchy")
-        repo_root = parent
+    repo_root = os.path.dirname(script_dir)
     output_dir = os.path.join(repo_root, "output")
     os.makedirs(output_dir, exist_ok=True)
     base_name = os.path.splitext(os.path.basename(file_path))[0]

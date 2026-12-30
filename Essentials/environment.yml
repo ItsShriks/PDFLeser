@@ -1,4 +1,4 @@
-name: padh_lo
+name: beleglens
 channels:
   - defaults
 dependencies:

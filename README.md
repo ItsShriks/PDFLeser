@@ -1,8 +1,8 @@
-# Padh_Lo
+# BelegLens
 
 Invoice layout detection and OCR for German-language invoices.
 
-Padh_Lo generates synthetic invoices, trains a YOLO11 detector to find their sections and tables, combines several layout models into an ensemble, and reads the text with OCR.
+BelegLens generates synthetic invoices, trains a YOLO11 detector to find their sections and tables, combines several layout models into an ensemble, and reads the text with OCR.
 
 > 🚧 This project is under active development.
 
@@ -109,8 +109,8 @@ Both R-CNN models use a ResNet-50 FPN backbone trained on PubLayNet, which has f
 ## Setup
 
 ```bash
-git clone https://github.com/ItsShriks/Padh_Lo.git
-cd Padh_Lo
+git clone https://github.com/ItsShriks/BelegLens.git
+cd BelegLens
 ```
 
 Each part of the project has its own environment:
@@ -133,10 +133,10 @@ The Conda files were exported on macOS, so other systems may need different pack
 
 ### Pretrained models
 
-The ensemble and the desktop viewer look for models in a `Models/` folder. Download them from the [Layout Detection release](https://github.com/ItsShriks/Padh_Lo/releases/tag/Models), for example with the GitHub CLI:
+The ensemble and the desktop viewer look for models in a `Models/` folder. Download them from the [Layout Detection release](https://github.com/ItsShriks/BelegLens/releases/tag/Models), for example with the GitHub CLI:
 
 ```bash
-gh release download Models --repo ItsShriks/Padh_Lo --dir Models
+gh release download Models --repo ItsShriks/BelegLens --dir Models
 ```
 
 The Mask R-CNN and Faster R-CNN weights (about 350 MB and 330 MB) are downloaded from [LayoutParser on Hugging Face](https://huggingface.co/layoutparser/detectron2) the first time they are used.
@@ -209,7 +209,7 @@ Labels are in YOLO format, and the classes are defined in [`dataset/Project.yaml
 ## Project structure
 
 ```text
-Padh_Lo/
+BelegLens/
 ├── dataset/       Invoices, YOLO labels and Swiss invoice samples
 ├── Essentials/    Environment files and notes
 ├── output/        Training runs, OCR text and annotated images
