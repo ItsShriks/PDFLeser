@@ -1,4 +1,4 @@
-name: beleglens
+name: pdfleser
 channels:
   - defaults
 dependencies:

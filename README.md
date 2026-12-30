@@ -1,8 +1,8 @@
-# BelegLens
+# PDFLeser
 
-Invoice layout detection and OCR for German-language invoices.
+**PDFLeser** (German for "PDF reader") extracts text and layout from German invoices, in PDF or image form.
 
-BelegLens generates synthetic invoices, trains a YOLO11 detector to find their sections and tables, combines several layout models into an ensemble, and reads the text with OCR.
+It reads the text with OCR and uses a fine-tuned YOLO11 model or an ensemble of layout models to find sections and tables. It also includes the tools used to generate the synthetic training invoices. Text extraction works on PDFs and images; layout detection works on images.
 
 > 🚧 This project is under active development.
 
@@ -10,10 +10,11 @@ BelegLens generates synthetic invoices, trains a YOLO11 detector to find their s
 
 ## Highlights
 
+- **Text extraction:** reads German invoices from PDF, PNG or JPEG files and saves the text
 - **Synthetic data:** 500 annotated invoices from 50 HTML templates
 - **Fine-tuned YOLO11n:** 0.977 mAP@50 on invoice templates it never saw in training
 - **Ensemble detection:** YOLO11, Mask R-CNN and Faster R-CNN, with Tesseract as a text fallback
-- **OCR:** batch text extraction with EasyOCR, plus Tesseract, docTR and PaddleOCR scripts
+- **Batch OCR:** whole folders of images with EasyOCR, plus Tesseract, docTR and PaddleOCR scripts
 - **Desktop viewer:** a PySide6 app for comparing models side by side
 
 ## Results
@@ -109,8 +110,8 @@ Both R-CNN models use a ResNet-50 FPN backbone trained on PubLayNet, which has f
 ## Setup
 
 ```bash
-git clone https://github.com/ItsShriks/BelegLens.git
-cd BelegLens
+git clone https://github.com/ItsShriks/PDFLeser.git
+cd PDFLeser
 ```
 
 Each part of the project has its own environment:
@@ -120,7 +121,7 @@ Each part of the project has its own environment:
 | Generate invoices | `Essentials/environment.yml` | `Essentials/requirements.txt` |
 | Train and run YOLO | `Essentials/yolo.yml` | `Essentials/requirements_yolo.txt` |
 | EasyOCR | `Essentials/easyocr.yml` | – |
-| Ensemble and desktop viewer | `Essentials/qtgui.yml` | – |
+| Text extraction, ensemble and desktop viewer | `Essentials/qtgui.yml` | – |
 
 For example:
 
@@ -133,10 +134,10 @@ The Conda files were exported on macOS, so other systems may need different pack
 
 ### Pretrained models
 
-The ensemble and the desktop viewer look for models in a `Models/` folder. Download them from the [Layout Detection release](https://github.com/ItsShriks/BelegLens/releases/tag/Models), for example with the GitHub CLI:
+The ensemble and the desktop viewer look for models in a `Models/` folder. Download them from the [Layout Detection release](https://github.com/ItsShriks/PDFLeser/releases/tag/Models), for example with the GitHub CLI:
 
 ```bash
-gh release download Models --repo ItsShriks/BelegLens --dir Models
+gh release download Models --repo ItsShriks/PDFLeser --dir Models
 ```
 
 The Mask R-CNN and Faster R-CNN weights (about 350 MB and 330 MB) are downloaded from [LayoutParser on Hugging Face](https://huggingface.co/layoutparser/detectron2) the first time they are used.
@@ -144,6 +145,14 @@ The Mask R-CNN and Faster R-CNN weights (about 350 MB and 330 MB) are downloaded
 ## Usage
 
 Run all commands from the project folder. Add `-h` to a command-line script to see its options.
+
+### Extract text from a PDF or image
+
+```bash
+python src/extractor.py path/to/invoice.pdf
+```
+
+The text is saved in the `output/` folder. German is the default language; use `--lang` to change it. This needs Tesseract with German language data, and PDFs also need [Poppler](https://poppler.freedesktop.org/).
 
 ### Generate invoices
 
@@ -209,7 +218,7 @@ Labels are in YOLO format, and the classes are defined in [`dataset/Project.yaml
 ## Project structure
 
 ```text
-BelegLens/
+PDFLeser/
 ├── dataset/       Invoices, YOLO labels and Swiss invoice samples
 ├── Essentials/    Environment files and notes
 ├── output/        Training runs, OCR text and annotated images
